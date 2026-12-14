@@ -1,0 +1,105 @@
+{
+  "slug": "verizon-travelpass-vs-esim-europe",
+  "category": "Carrier Roaming",
+  "title": "Verizon TravelPass ($12/day) vs Europe & UK Travel eSIM (Dec 2026 - Jan 2027)",
+  "dests": [
+    "europe",
+    "gb"
+  ],
+  "primaryDest": "europe",
+  "carrier": "Verizon TravelPass ($12/day = $84/week, $120 for 10 days)",
+  "summary": "Replace Verizon's $12/day TravelPass across France, Italy, Germany, Spain, Switzerland, and the UK with one verified multi-country Europe eSIM from $4.49 to $15.",
+  "liveUrl": "https://esimcompare.co/best-esim/europe",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 5.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 9.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 50,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 39,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 7.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    },
+    {
+      "provider": "eSIMello",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 8.56,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 13.49,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    },
+    {
+      "provider": "Ubigi",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 9,
+      "promo": "Code SNOWY (15% off through Jan 4, 2027)",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    }
+  ]
+}

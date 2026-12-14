@@ -1,0 +1,109 @@
+{
+  "slug": "att-travelpass-vs-esim-europe",
+  "category": "Carrier Roaming",
+  "title": "AT&T International Day Pass ($12/day) vs Multi-Country Europe eSIM (Dec 2026 - Jan 2027)",
+  "dests": [
+    "europe",
+    "gb",
+    "fr",
+    "it",
+    "es",
+    "de"
+  ],
+  "primaryDest": "europe",
+  "carrier": "AT&T International Day Pass ($12/day = $84/week, $120 for 10 days)",
+  "summary": "One Europe regional eSIM covers 30+ EU/UK/EEA countries from under $5 to $15, cutting AT&T's $84 to $120 roaming bill by 85% to 94%.",
+  "liveUrl": "https://esimcompare.co/best-esim/europe",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "Spain",
+      "dest_slug": "es",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 4.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/es"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Germany",
+      "dest_slug": "de",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/de"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Germany",
+      "dest_slug": "de",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 5.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/de"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Italy",
+      "dest_slug": "it",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 5.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/it"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 5.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "France",
+      "dest_slug": "fr",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 9.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/fr"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "France",
+      "dest_slug": "fr",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 6.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/fr"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 9.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    }
+  ]
+}

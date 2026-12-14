@@ -1,0 +1,107 @@
+{
+  "slug": "lang-es-mejor-esim-navidad-ano-nuevo-2026-2027",
+  "category": "Espanol",
+  "title": "Mejor eSIM de Viaje para Navidad y Ano Nuevo (Dic 2026 - Ene 2027): Japon, Europa, EE.UU. y Mexico",
+  "dests": [
+    "jp",
+    "europe",
+    "us",
+    "mx"
+  ],
+  "primaryDest": "es",
+  "carrier": "Roaming internacional fuera de la UE cuesta 6 a 12 USD por dia",
+  "summary": "Compara tarifas verificadas en USD entre mas de 153.000 planes eSIM para viajes de Navidad y Fin de Ano con codigos de descuento verificados (ESIMCOMPARE 15% en Yesim y Nomad).",
+  "liveUrl": "https://esimcompare.co/es",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 7.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 11.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United States",
+      "dest_slug": "us",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 8.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/us"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 13.49,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    },
+    {
+      "provider": "eSIMello",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 9.4,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 9.49,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    }
+  ]
+}

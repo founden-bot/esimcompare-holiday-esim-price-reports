@@ -1,0 +1,107 @@
+{
+  "slug": "tmobile-international-roaming-vs-esim-holiday-2026",
+  "category": "Carrier Roaming",
+  "title": "T-Mobile International Pass ($35-$50) vs Travel eSIM for Dec 2026 - Jan 2027",
+  "dests": [
+    "jp",
+    "europe",
+    "th",
+    "gb"
+  ],
+  "primaryDest": "global",
+  "carrier": "T-Mobile International Pass ($35 for 5 GB/10d or $50 for 15 GB/30d; base roaming throttled to 256 kbps)",
+  "summary": "Base T-Mobile roaming drops to 256 kbps once your 5 GB allowance ends (or immediately on Essentials plans), and International Passes cost $35 to $50. Verified travel eSIMs deliver full 5G/LTE speed for $4.49 to $17.60.",
+  "liveUrl": "https://esimcompare.co/travelpass-vs-esim",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "GIGAGO",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": 15,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 8.9,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 5.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 9.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 6.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 11,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 7.49,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/th"
+    }
+  ]
+}

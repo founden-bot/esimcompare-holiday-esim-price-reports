@@ -1,0 +1,104 @@
+{
+  "slug": "london-heathrow-gatwick-airport-sim-vs-esim",
+  "category": "Airport SIM vs eSIM",
+  "title": "London Heathrow (LHR) & Gatwick (LGW) Airport SIM vs UK Travel eSIM (2026-2027)",
+  "dests": [
+    "gb"
+  ],
+  "primaryDest": "gb",
+  "carrier": "Heathrow terminal SIM vending machines charge £25-£40 ($32-$50) on arrival",
+  "summary": "Verified UK 5G/LTE eSIMs start at $2.75 (1 GB) to $10.99 (10 GB / 30 days) and activate the moment you land at LHR or LGW.",
+  "liveUrl": "https://esimcompare.co/best-esim/gb",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 5.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 9.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 50,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 39,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "eSIMello",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 8.56,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "Ubigi",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 9,
+      "promo": "Code SNOWY (15% off through Jan 4, 2027)",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "USIMS",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 10,
+      "price_usd": 9,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 14.12,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 3,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 2.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    }
+  ]
+}

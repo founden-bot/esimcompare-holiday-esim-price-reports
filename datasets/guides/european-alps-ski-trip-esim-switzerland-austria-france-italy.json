@@ -1,0 +1,108 @@
+{
+  "slug": "european-alps-ski-trip-esim-switzerland-austria-france-italy",
+  "category": "Holiday Trip Guides",
+  "title": "European Alps Ski Trip eSIM: Switzerland, Austria, France & Italy (Dec 2026 - Jan 2027)",
+  "dests": [
+    "ch",
+    "at",
+    "fr",
+    "it",
+    "europe"
+  ],
+  "primaryDest": "ch",
+  "carrier": "Switzerland is excluded from many UK/EU roaming bundles, triggering surprise £5-$12/day charges",
+  "summary": "Make sure your Europe eSIM explicitly includes Switzerland (Swisscom/Sunrise) alongside Austria, France, and Italy before crossing border ski resorts.",
+  "liveUrl": "https://esimcompare.co/best-esim/ch",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "Austria",
+      "dest_slug": "at",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 6.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/at"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Austria",
+      "dest_slug": "at",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 4.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/at"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Switzerland",
+      "dest_slug": "ch",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/ch"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Italy",
+      "dest_slug": "it",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 5.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/it"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "France",
+      "dest_slug": "fr",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 9.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/fr"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "France",
+      "dest_slug": "fr",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 6.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/fr"
+    },
+    {
+      "provider": "Ubigi",
+      "destination": "Switzerland",
+      "dest_slug": "ch",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 7,
+      "promo": "Code SNOWY (15% off through Jan 4, 2027)",
+      "live_url": "https://esimcompare.co/best-esim/ch"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    }
+  ]
+}

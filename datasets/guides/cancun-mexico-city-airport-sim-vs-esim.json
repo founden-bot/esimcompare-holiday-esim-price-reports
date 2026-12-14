@@ -1,0 +1,104 @@
+{
+  "slug": "cancun-mexico-city-airport-sim-vs-esim",
+  "category": "Airport SIM vs eSIM",
+  "title": "Cancun (CUN) & Mexico City (MEX) Airport SIM vs Travel eSIM (Dec 2026 - Jan 2027)",
+  "dests": [
+    "mx"
+  ],
+  "primaryDest": "mx",
+  "carrier": "Cancun Terminal 3/4 tourist SIM booths charge $30-$45 USD on arrival",
+  "summary": "Land in Cancun, Cabo, or CDMX already connected on Telcel/AT&T Mexico with verified USD eSIMs from $3.99 (1 GB) to $26.40 (10 GB / 30d).",
+  "liveUrl": "https://esimcompare.co/best-esim/mx",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "Maya Mobile",
+      "destination": "Mexico",
+      "dest_slug": "mx",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 19.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/mx"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Mexico",
+      "dest_slug": "mx",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 13.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/mx"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "Mexico",
+      "dest_slug": "mx",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 22,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/mx"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Mexico",
+      "dest_slug": "mx",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 22.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/mx"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "Mexico",
+      "dest_slug": "mx",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 15.5,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/mx"
+    },
+    {
+      "provider": "Airalo",
+      "destination": "Mexico",
+      "dest_slug": "mx",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 23.5,
+      "promo": "Code NEWTOAIRALO15 / MYFIRSTAIRALO (15% off first eSIM)",
+      "live_url": "https://esimcompare.co/best-esim/mx"
+    },
+    {
+      "provider": "Sim Local",
+      "destination": "Mexico",
+      "dest_slug": "mx",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 24,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/mx"
+    },
+    {
+      "provider": "Airalo",
+      "destination": "Mexico",
+      "dest_slug": "mx",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 17,
+      "promo": "Code NEWTOAIRALO15 / MYFIRSTAIRALO (15% off first eSIM)",
+      "live_url": "https://esimcompare.co/best-esim/mx"
+    }
+  ]
+}

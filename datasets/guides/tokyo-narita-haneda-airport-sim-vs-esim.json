@@ -1,0 +1,104 @@
+{
+  "slug": "tokyo-narita-haneda-airport-sim-vs-esim",
+  "category": "Airport SIM vs eSIM",
+  "title": "Tokyo Narita (NRT) & Haneda (HND) Airport SIM Counter vs Pre-Installed eSIM (2026-2027)",
+  "dests": [
+    "jp"
+  ],
+  "primaryDest": "jp",
+  "carrier": "Airport SIM counters at NRT/HND typically charge $25-$45 for 7-15 day visitor SIMs + queue time",
+  "summary": "Skip Narita and Haneda vending/counter markups and install a Japan eSIM before boarding: verified 5 GB to 10 GB USD plans run $6.99 to $17.60 on Docomo/SoftBank/KDDI.",
+  "liveUrl": "https://esimcompare.co/best-esim/jp",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 11.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "eSIMello",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 9.4,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 9.49,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 3,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 3.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "Simbye",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 11.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 12,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "Sim Local",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 19,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    }
+  ]
+}

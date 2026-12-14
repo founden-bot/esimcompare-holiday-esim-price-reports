@@ -1,0 +1,107 @@
+{
+  "slug": "uk-europe-christmas-markets-multi-country-esim",
+  "category": "Holiday Trip Guides",
+  "title": "UK & Europe Christmas Markets Multi-Country eSIM Comparison (Dec 2026 - Jan 2027)",
+  "dests": [
+    "europe",
+    "gb",
+    "de",
+    "at"
+  ],
+  "primaryDest": "europe",
+  "carrier": "Post-Brexit UK carriers charge £2.50-£7/day in the EU; US carriers charge $12/day",
+  "summary": "One Europe+UK regional eSIM keeps Google Maps, rail passes, and contactless banking live across London, Munich, Vienna, Prague, and Paris from $4.49.",
+  "liveUrl": "https://esimcompare.co/best-esim/europe",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "Austria",
+      "dest_slug": "at",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 6.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/at"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Austria",
+      "dest_slug": "at",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 4.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/at"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Germany",
+      "dest_slug": "de",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/de"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Germany",
+      "dest_slug": "de",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 5.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/de"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 5.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 9.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "United Kingdom",
+      "dest_slug": "gb",
+      "data_gb": 50,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 39,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/gb"
+    }
+  ]
+}

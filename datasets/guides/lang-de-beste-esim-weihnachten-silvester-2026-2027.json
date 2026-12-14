@@ -1,0 +1,107 @@
+{
+  "slug": "lang-de-beste-esim-weihnachten-silvester-2026-2027",
+  "category": "Deutsch",
+  "title": "Beste Reise-eSIM fur Weihnachten & Silvester (Dez 2026 - Jan 2027): Japan, USA, Thailand, Schweiz",
+  "dests": [
+    "jp",
+    "us",
+    "th",
+    "ch"
+  ],
+  "primaryDest": "de",
+  "carrier": "Roaming ausserhalb der EU (USA, Japan, Thailand, teils Schweiz) kostet oft 5 bis 15 EUR/Tag",
+  "summary": "Unabhangiger Preisvergleich aus 153.037 verifizierten USD-eSIM-Tarifen mit aktiven Gutscheincodes (ESIMCOMPARE 15% bei Yesim & Nomad, SNOWY 15% bei Ubigi).",
+  "liveUrl": "https://esimcompare.co/de",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "Switzerland",
+      "dest_slug": "ch",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/ch"
+    },
+    {
+      "provider": "GIGAGO",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": 15,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 8.9,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 6.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "Ubigi",
+      "destination": "Switzerland",
+      "dest_slug": "ch",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 7,
+      "promo": "Code SNOWY (15% off through Jan 4, 2027)",
+      "live_url": "https://esimcompare.co/best-esim/ch"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 11,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 7.49,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 11.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "lang-nl-beste-esim-kerstvakantie-oud-en-nieuw-2026-2027",
+  "category": "Nederlands",
+  "title": "Beste Reis-eSIM voor Kerstvakantie & Oud en Nieuw (Dec 2026 - Jan 2027): Japan, VS, Thailand, Curaçao/Cariben",
+  "dests": [
+    "jp",
+    "us",
+    "th",
+    "caribbean"
+  ],
+  "primaryDest": "nl",
+  "carrier": "Buiten-EU bundels bij KPN/Odido/Vodafone kosten vaak EUR 15-40 voor beperkte data",
+  "summary": "Vergelijk 153.037 geverifieerde USD eSIM-bundels voor kerst- en winterreizen inclusief kortingscodes (ESIMCOMPARE 15% korting bij Yesim en Nomad).",
+  "liveUrl": "https://esimcompare.co/nl",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "GIGAGO",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": 15,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 8.9,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 6.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 11,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 7.49,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/th"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 11.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United States",
+      "dest_slug": "us",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 8.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/us"
+    },
+    {
+      "provider": "Airalo",
+      "destination": "Thailand",
+      "dest_slug": "th",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 9,
+      "promo": "Code NEWTOAIRALO15 / MYFIRSTAIRALO (15% off first eSIM)",
+      "live_url": "https://esimcompare.co/best-esim/th"
+    }
+  ]
+}

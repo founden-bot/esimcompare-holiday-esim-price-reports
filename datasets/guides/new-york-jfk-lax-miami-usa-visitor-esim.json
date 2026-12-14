@@ -1,0 +1,104 @@
+{
+  "slug": "new-york-jfk-lax-miami-usa-visitor-esim",
+  "category": "Airport SIM vs eSIM",
+  "title": "USA Visitor eSIM for JFK, LAX & Miami Arrivals (UK/EU/CA/AU Holiday Travellers 2026-2027)",
+  "dests": [
+    "us"
+  ],
+  "primaryDest": "us",
+  "carrier": "UK/EU carrier US roaming costs £6-£8/day or EUR 10-15/day ($60-$110/week)",
+  "summary": "Compare verified USA visitor eSIM plans on AT&T and T-Mobile 5G networks from $3.41 (1 GB) to $11.99 (10 GB / 30 days) before flying to New York, LA, Orlando, or Miami.",
+  "liveUrl": "https://esimcompare.co/best-esim/us",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "United States",
+      "dest_slug": "us",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 8.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/us"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "United States",
+      "dest_slug": "us",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 14.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/us"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "United States",
+      "dest_slug": "us",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 10.4,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/us"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "United States",
+      "dest_slug": "us",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 11.49,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/us"
+    },
+    {
+      "provider": "Simbye",
+      "destination": "United States",
+      "dest_slug": "us",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 11.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/us"
+    },
+    {
+      "provider": "Ubigi",
+      "destination": "United States",
+      "dest_slug": "us",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 12,
+      "promo": "Code SNOWY (15% off through Jan 4, 2027)",
+      "live_url": "https://esimcompare.co/best-esim/us"
+    },
+    {
+      "provider": "eSIMello",
+      "destination": "United States",
+      "dest_slug": "us",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 12.08,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/us"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "United States",
+      "dest_slug": "us",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 18.91,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/us"
+    }
+  ]
+}

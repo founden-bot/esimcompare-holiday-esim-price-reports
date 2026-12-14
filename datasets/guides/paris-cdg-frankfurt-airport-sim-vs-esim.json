@@ -1,0 +1,106 @@
+{
+  "slug": "paris-cdg-frankfurt-airport-sim-vs-esim",
+  "category": "Airport SIM vs eSIM",
+  "title": "Paris CDG & Frankfurt (FRA) Airport SIM vs Europe Travel eSIM (Dec 2026 - Jan 2027)",
+  "dests": [
+    "fr",
+    "de",
+    "europe"
+  ],
+  "primaryDest": "europe",
+  "carrier": "CDG/FRA Relay & telecom kiosks charge EUR 30-50 ($33-$55) for tourist SIM packs",
+  "summary": "A single Europe regional eSIM works across France, Germany, Italy, Spain, and Switzerland from $4.49 (5 GB) to $15.00 (10 GB / 30 days).",
+  "liveUrl": "https://esimcompare.co/best-esim/europe",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "Germany",
+      "dest_slug": "de",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/de"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Germany",
+      "dest_slug": "de",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 5.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/de"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "France",
+      "dest_slug": "fr",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 9.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/fr"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "France",
+      "dest_slug": "fr",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 6.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/fr"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Europe",
+      "dest_slug": "europe",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 7.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/europe"
+    },
+    {
+      "provider": "Ubigi",
+      "destination": "France",
+      "dest_slug": "fr",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 8,
+      "promo": "Code SNOWY (15% off through Jan 4, 2027)",
+      "live_url": "https://esimcompare.co/best-esim/fr"
+    },
+    {
+      "provider": "Ubigi",
+      "destination": "Germany",
+      "dest_slug": "de",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 8,
+      "promo": "Code SNOWY (15% off through Jan 4, 2027)",
+      "live_url": "https://esimcompare.co/best-esim/de"
+    }
+  ]
+}

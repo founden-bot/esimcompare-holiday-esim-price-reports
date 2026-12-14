@@ -1,0 +1,409 @@
+{
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "total_guides": 26,
+  "total_catalog_plans": 153037,
+  "guides": [
+    {
+      "slug": "att-travelpass-vs-esim-japan",
+      "category": "Carrier Roaming",
+      "title": "AT&T International Day Pass ($12/day) vs Travel eSIM in Japan (Dec 2026 - Jan 2027)",
+      "dests": [
+        "jp"
+      ],
+      "primaryDest": "jp",
+      "carrier": "AT&T International Day Pass ($12/day = $84/week, $120 for 10 days)",
+      "summary": "AT&T charges $12/day in Japan (capped at 10 days / $120 per billing cycle). Verified 5 GB to 10 GB Japan travel eSIMs start under $7 to $18, saving $77 to $105+ on a Christmas or New Year trip.",
+      "liveUrl": "https://esimcompare.co/best-esim/jp",
+      "count": 8,
+      "cheapest": "$7.49 (CloudOn)"
+    },
+    {
+      "slug": "att-travelpass-vs-esim-europe",
+      "category": "Carrier Roaming",
+      "title": "AT&T International Day Pass ($12/day) vs Multi-Country Europe eSIM (Dec 2026 - Jan 2027)",
+      "dests": [
+        "europe",
+        "gb",
+        "fr",
+        "it",
+        "es",
+        "de"
+      ],
+      "primaryDest": "europe",
+      "carrier": "AT&T International Day Pass ($12/day = $84/week, $120 for 10 days)",
+      "summary": "One Europe regional eSIM covers 30+ EU/UK/EEA countries from under $5 to $15, cutting AT&T's $84 to $120 roaming bill by 85% to 94%.",
+      "liveUrl": "https://esimcompare.co/best-esim/europe",
+      "count": 8,
+      "cheapest": "$4.99 (CloudOn)"
+    },
+    {
+      "slug": "att-travelpass-vs-esim-mexico-caribbean",
+      "category": "Carrier Roaming",
+      "title": "AT&T Roaming vs Travel eSIM in the Caribbean & Mexico (Dec 2026 - Jan 2027)",
+      "dests": [
+        "caribbean",
+        "mx"
+      ],
+      "primaryDest": "caribbean",
+      "carrier": "AT&T International Day Pass ($12/day in Caribbean islands = $84/week)",
+      "summary": "While select AT&T plans include Mexico, Caribbean islands trigger $12/day International Day Pass ($84/week). Regional Caribbean and Mexico eSIMs save up to $70+ per traveller.",
+      "liveUrl": "https://esimcompare.co/best-esim/caribbean",
+      "count": 8,
+      "cheapest": "$19.99 (Maya Mobile)"
+    },
+    {
+      "slug": "att-travelpass-vs-esim-uk-thailand",
+      "category": "Carrier Roaming",
+      "title": "AT&T International Day Pass vs Travel eSIM in the UK & Thailand (Dec 2026 - Jan 2027)",
+      "dests": [
+        "gb",
+        "th"
+      ],
+      "primaryDest": "th",
+      "carrier": "AT&T International Day Pass ($12/day = $84/week)",
+      "summary": "Both the United Kingdom and Thailand incur $12/day on AT&T International Day Pass. Verified 5 GB to 10 GB travel eSIMs cost $4.49 to $11.99, saving over $72 per week.",
+      "liveUrl": "https://esimcompare.co/best-esim/th",
+      "count": 8,
+      "cheapest": "$8.90 (GIGAGO)"
+    },
+    {
+      "slug": "verizon-travelpass-vs-esim-japan",
+      "category": "Carrier Roaming",
+      "title": "Verizon TravelPass ($12/day) vs Japan Travel eSIM (Dec 2026 - Jan 2027)",
+      "dests": [
+        "jp"
+      ],
+      "primaryDest": "jp",
+      "carrier": "Verizon TravelPass ($12/day = $84/week, $168 for 14 days)",
+      "summary": "Verizon TravelPass bills $12 every 24 hours in Japan ($168 for a 2-week winter trip) with 2 GB/day high-speed cap. A 10 GB to unlimited Japan eSIM costs $11.99 to $17.60.",
+      "liveUrl": "https://esimcompare.co/best-esim/jp",
+      "count": 8,
+      "cheapest": "$7.49 (CloudOn)"
+    },
+    {
+      "slug": "verizon-travelpass-vs-esim-europe",
+      "category": "Carrier Roaming",
+      "title": "Verizon TravelPass ($12/day) vs Europe & UK Travel eSIM (Dec 2026 - Jan 2027)",
+      "dests": [
+        "europe",
+        "gb"
+      ],
+      "primaryDest": "europe",
+      "carrier": "Verizon TravelPass ($12/day = $84/week, $120 for 10 days)",
+      "summary": "Replace Verizon's $12/day TravelPass across France, Italy, Germany, Spain, Switzerland, and the UK with one verified multi-country Europe eSIM from $4.49 to $15.",
+      "liveUrl": "https://esimcompare.co/best-esim/europe",
+      "count": 8,
+      "cheapest": "$5.99 (CloudOn)"
+    },
+    {
+      "slug": "verizon-travelpass-vs-esim-caribbean-mexico",
+      "category": "Carrier Roaming",
+      "title": "Verizon TravelPass ($12/day) vs Caribbean & Mexico Holiday eSIM (Dec 2026 - Jan 2027)",
+      "dests": [
+        "caribbean",
+        "mx"
+      ],
+      "primaryDest": "mx",
+      "carrier": "Verizon TravelPass ($12/day in Caribbean; $6-$12/day on older plans in Mexico)",
+      "summary": "Avoid $12/day TravelPass charges across Aruba, Bahamas, Barbados, Dominican Republic, Jamaica, and Mexico with instant QR eSIMs verified in USD.",
+      "liveUrl": "https://esimcompare.co/best-esim/mx",
+      "count": 8,
+      "cheapest": "$19.99 (Maya Mobile)"
+    },
+    {
+      "slug": "tmobile-international-roaming-vs-esim-holiday-2026",
+      "category": "Carrier Roaming",
+      "title": "T-Mobile International Pass ($35-$50) vs Travel eSIM for Dec 2026 - Jan 2027",
+      "dests": [
+        "jp",
+        "europe",
+        "th",
+        "gb"
+      ],
+      "primaryDest": "global",
+      "carrier": "T-Mobile International Pass ($35 for 5 GB/10d or $50 for 15 GB/30d; base roaming throttled to 256 kbps)",
+      "summary": "Base T-Mobile roaming drops to 256 kbps once your 5 GB allowance ends (or immediately on Essentials plans), and International Passes cost $35 to $50. Verified travel eSIMs deliver full 5G/LTE speed for $4.49 to $17.60.",
+      "liveUrl": "https://esimcompare.co/travelpass-vs-esim",
+      "count": 8,
+      "cheapest": "$8.90 (GIGAGO)"
+    },
+    {
+      "slug": "tokyo-narita-haneda-airport-sim-vs-esim",
+      "category": "Airport SIM vs eSIM",
+      "title": "Tokyo Narita (NRT) & Haneda (HND) Airport SIM Counter vs Pre-Installed eSIM (2026-2027)",
+      "dests": [
+        "jp"
+      ],
+      "primaryDest": "jp",
+      "carrier": "Airport SIM counters at NRT/HND typically charge $25-$45 for 7-15 day visitor SIMs + queue time",
+      "summary": "Skip Narita and Haneda vending/counter markups and install a Japan eSIM before boarding: verified 5 GB to 10 GB USD plans run $6.99 to $17.60 on Docomo/SoftBank/KDDI.",
+      "liveUrl": "https://esimcompare.co/best-esim/jp",
+      "count": 8,
+      "cheapest": "$7.49 (CloudOn)"
+    },
+    {
+      "slug": "london-heathrow-gatwick-airport-sim-vs-esim",
+      "category": "Airport SIM vs eSIM",
+      "title": "London Heathrow (LHR) & Gatwick (LGW) Airport SIM vs UK Travel eSIM (2026-2027)",
+      "dests": [
+        "gb"
+      ],
+      "primaryDest": "gb",
+      "carrier": "Heathrow terminal SIM vending machines charge £25-£40 ($32-$50) on arrival",
+      "summary": "Verified UK 5G/LTE eSIMs start at $2.75 (1 GB) to $10.99 (10 GB / 30 days) and activate the moment you land at LHR or LGW.",
+      "liveUrl": "https://esimcompare.co/best-esim/gb",
+      "count": 8,
+      "cheapest": "$5.99 (CloudOn)"
+    },
+    {
+      "slug": "cancun-mexico-city-airport-sim-vs-esim",
+      "category": "Airport SIM vs eSIM",
+      "title": "Cancun (CUN) & Mexico City (MEX) Airport SIM vs Travel eSIM (Dec 2026 - Jan 2027)",
+      "dests": [
+        "mx"
+      ],
+      "primaryDest": "mx",
+      "carrier": "Cancun Terminal 3/4 tourist SIM booths charge $30-$45 USD on arrival",
+      "summary": "Land in Cancun, Cabo, or CDMX already connected on Telcel/AT&T Mexico with verified USD eSIMs from $3.99 (1 GB) to $26.40 (10 GB / 30d).",
+      "liveUrl": "https://esimcompare.co/best-esim/mx",
+      "count": 8,
+      "cheapest": "$19.99 (Maya Mobile)"
+    },
+    {
+      "slug": "bangkok-suvarnabhumi-airport-sim-vs-esim",
+      "category": "Airport SIM vs eSIM",
+      "title": "Bangkok Suvarnabhumi (BKK) & Phuket (HKT) Airport SIM vs Thailand eSIM (2026-2027)",
+      "dests": [
+        "th"
+      ],
+      "primaryDest": "th",
+      "carrier": "BKK arrival tourist SIM kiosks require passport registration + 20-45 min holiday queues",
+      "summary": "Pre-install a Thailand eSIM before flying into BKK or HKT: verified 5 GB to 10 GB plans cost $4.49 to $9.99 with instant data at baggage claim.",
+      "liveUrl": "https://esimcompare.co/best-esim/th",
+      "count": 8,
+      "cheapest": "$8.90 (GIGAGO)"
+    },
+    {
+      "slug": "paris-cdg-frankfurt-airport-sim-vs-esim",
+      "category": "Airport SIM vs eSIM",
+      "title": "Paris CDG & Frankfurt (FRA) Airport SIM vs Europe Travel eSIM (Dec 2026 - Jan 2027)",
+      "dests": [
+        "fr",
+        "de",
+        "europe"
+      ],
+      "primaryDest": "europe",
+      "carrier": "CDG/FRA Relay & telecom kiosks charge EUR 30-50 ($33-$55) for tourist SIM packs",
+      "summary": "A single Europe regional eSIM works across France, Germany, Italy, Spain, and Switzerland from $4.49 (5 GB) to $15.00 (10 GB / 30 days).",
+      "liveUrl": "https://esimcompare.co/best-esim/europe",
+      "count": 8,
+      "cheapest": "$7.49 (CloudOn)"
+    },
+    {
+      "slug": "new-york-jfk-lax-miami-usa-visitor-esim",
+      "category": "Airport SIM vs eSIM",
+      "title": "USA Visitor eSIM for JFK, LAX & Miami Arrivals (UK/EU/CA/AU Holiday Travellers 2026-2027)",
+      "dests": [
+        "us"
+      ],
+      "primaryDest": "us",
+      "carrier": "UK/EU carrier US roaming costs £6-£8/day or EUR 10-15/day ($60-$110/week)",
+      "summary": "Compare verified USA visitor eSIM plans on AT&T and T-Mobile 5G networks from $3.41 (1 GB) to $11.99 (10 GB / 30 days) before flying to New York, LA, Orlando, or Miami.",
+      "liveUrl": "https://esimcompare.co/best-esim/us",
+      "count": 8,
+      "cheapest": "$8.99 (CloudOn)"
+    },
+    {
+      "slug": "bali-dps-dubai-dxb-airport-sim-vs-esim",
+      "category": "Airport SIM vs eSIM",
+      "title": "Bali (DPS) & Dubai (DXB) Airport SIM vs Pre-Installed Holiday eSIM (2026-2027)",
+      "dests": [
+        "id",
+        "ae"
+      ],
+      "primaryDest": "id",
+      "carrier": "Bali DPS kiosks charge IDR 350k-500k + IMEI/passport registration queues; Dubai DXB free 1 GB expires fast",
+      "summary": "Arrive in Bali or Dubai ready for Grab/Careem with verified USD eSIMs starting at $4.49 (5 GB) to $11.99 (10 GB / 30 days).",
+      "liveUrl": "https://esimcompare.co/best-esim/id",
+      "count": 8,
+      "cheapest": "$6.99 (CloudOn)"
+    },
+    {
+      "slug": "caribbean-cruise-island-hopping-esim-2026-2027",
+      "category": "Holiday Trip Guides",
+      "title": "Caribbean Cruise & Multi-Island Holiday eSIM Guide (Dec 2026 - Jan 2027)",
+      "dests": [
+        "caribbean"
+      ],
+      "primaryDest": "caribbean",
+      "carrier": "Ship Wi-Fi ($20-$35/day) + $12/day port roaming adds $150-$250 on a 7-night cruise",
+      "summary": "Use a single regional Caribbean eSIM in every port (Bahamas, Jamaica, Barbados, Aruba, St. Lucia, Dominican Republic, Cayman Islands) to stay online ashore without $12/day roaming.",
+      "liveUrl": "https://esimcompare.co/best-esim/caribbean",
+      "count": 7,
+      "cheapest": "$70.72 (eSIMello)"
+    },
+    {
+      "slug": "european-alps-ski-trip-esim-switzerland-austria-france-italy",
+      "category": "Holiday Trip Guides",
+      "title": "European Alps Ski Trip eSIM: Switzerland, Austria, France & Italy (Dec 2026 - Jan 2027)",
+      "dests": [
+        "ch",
+        "at",
+        "fr",
+        "it",
+        "europe"
+      ],
+      "primaryDest": "ch",
+      "carrier": "Switzerland is excluded from many UK/EU roaming bundles, triggering surprise £5-$12/day charges",
+      "summary": "Make sure your Europe eSIM explicitly includes Switzerland (Swisscom/Sunrise) alongside Austria, France, and Italy before crossing border ski resorts.",
+      "liveUrl": "https://esimcompare.co/best-esim/ch",
+      "count": 8,
+      "cheapest": "$6.49 (CloudOn)"
+    },
+    {
+      "slug": "japan-winter-ski-shinkansen-esim-2026-2027",
+      "category": "Holiday Trip Guides",
+      "title": "Japan Winter Ski (Niseko/Hakuba) & Shinkansen Travel eSIM Guide (Dec 2026 - Jan 2027)",
+      "dests": [
+        "jp"
+      ],
+      "primaryDest": "jp",
+      "carrier": "Pocket WiFi rentals ($7-$10/day + airport pickup/return) vs $6.99-$17.60 single-device eSIM",
+      "summary": "Compare verified Japan eSIM plans on NTT Docomo and SoftBank 5G for reliable coverage on the Shinkansen, Hokkaido ski lifts, and Tokyo/Kyoto transit.",
+      "liveUrl": "https://esimcompare.co/best-esim/jp",
+      "count": 8,
+      "cheapest": "$7.49 (CloudOn)"
+    },
+    {
+      "slug": "thailand-islands-bangkok-new-year-esim-2026-2027",
+      "category": "Holiday Trip Guides",
+      "title": "Thailand New Year Trip eSIM: Bangkok, Chiang Mai, Phuket & Koh Samui (2026-2027)",
+      "dests": [
+        "th"
+      ],
+      "primaryDest": "th",
+      "carrier": "AT&T / Verizon roaming costs $84-$168 for a 1-2 week Thailand winter escape",
+      "summary": "Verified 5 GB to 10 GB Thailand eSIMs run $4.49 to $9.99 on AIS/DTAC/TrueMove H, ideal for Grab rides, ferries, and remote work.",
+      "liveUrl": "https://esimcompare.co/best-esim/th",
+      "count": 8,
+      "cheapest": "$8.90 (GIGAGO)"
+    },
+    {
+      "slug": "mexico-cancun-cabo-cdmx-winter-esim-2026-2027",
+      "category": "Holiday Trip Guides",
+      "title": "Mexico Winter Holiday eSIM: Cancun, Tulum, Los Cabos & Mexico City (2026-2027)",
+      "dests": [
+        "mx"
+      ],
+      "primaryDest": "mx",
+      "carrier": "Resort Wi-Fi dead zones + $12/day non-US roaming charges",
+      "summary": "Compare verified USD Mexico eSIM plans from $3.99 (1 GB) to $27.99 (unlimited) with hotspot support for beaches, cenotes, and Uber in CDMX.",
+      "liveUrl": "https://esimcompare.co/best-esim/mx",
+      "count": 8,
+      "cheapest": "$19.99 (Maya Mobile)"
+    },
+    {
+      "slug": "uk-europe-christmas-markets-multi-country-esim",
+      "category": "Holiday Trip Guides",
+      "title": "UK & Europe Christmas Markets Multi-Country eSIM Comparison (Dec 2026 - Jan 2027)",
+      "dests": [
+        "europe",
+        "gb",
+        "de",
+        "at"
+      ],
+      "primaryDest": "europe",
+      "carrier": "Post-Brexit UK carriers charge £2.50-£7/day in the EU; US carriers charge $12/day",
+      "summary": "One Europe+UK regional eSIM keeps Google Maps, rail passes, and contactless banking live across London, Munich, Vienna, Prague, and Paris from $4.49.",
+      "liveUrl": "https://esimcompare.co/best-esim/europe",
+      "count": 8,
+      "cheapest": "$6.49 (CloudOn)"
+    },
+    {
+      "slug": "lang-es-mejor-esim-navidad-ano-nuevo-2026-2027",
+      "category": "Espanol",
+      "title": "Mejor eSIM de Viaje para Navidad y Ano Nuevo (Dic 2026 - Ene 2027): Japon, Europa, EE.UU. y Mexico",
+      "dests": [
+        "jp",
+        "europe",
+        "us",
+        "mx"
+      ],
+      "primaryDest": "es",
+      "carrier": "Roaming internacional fuera de la UE cuesta 6 a 12 USD por dia",
+      "summary": "Compara tarifas verificadas en USD entre mas de 153.000 planes eSIM para viajes de Navidad y Fin de Ano con codigos de descuento verificados (ESIMCOMPARE 15% en Yesim y Nomad).",
+      "liveUrl": "https://esimcompare.co/es",
+      "count": 8,
+      "cheapest": "$7.49 (CloudOn)"
+    },
+    {
+      "slug": "lang-fr-meilleure-esim-vacances-noel-2026-2027",
+      "category": "Francais",
+      "title": "Meilleure eSIM Voyage Noel & Nouvel An (Dec 2026 - Jan 2027): Japon, USA, Thailande, Europe",
+      "dests": [
+        "jp",
+        "us",
+        "th",
+        "europe"
+      ],
+      "primaryDest": "fr",
+      "carrier": "Pass roaming operateurs francais hors UE: 25 a 35 EUR pour quelques Go",
+      "summary": "Comparatif ouvert CC BY 4.0 de plus de 153 000 forfaits eSIM verifies en USD pour vos voyages de fin d'annee, avec codes promo actifs (ESIMCOMPARE -15% chez Yesim et Nomad).",
+      "liveUrl": "https://esimcompare.co/fr",
+      "count": 8,
+      "cheapest": "$8.90 (GIGAGO)"
+    },
+    {
+      "slug": "lang-de-beste-esim-weihnachten-silvester-2026-2027",
+      "category": "Deutsch",
+      "title": "Beste Reise-eSIM fur Weihnachten & Silvester (Dez 2026 - Jan 2027): Japan, USA, Thailand, Schweiz",
+      "dests": [
+        "jp",
+        "us",
+        "th",
+        "ch"
+      ],
+      "primaryDest": "de",
+      "carrier": "Roaming ausserhalb der EU (USA, Japan, Thailand, teils Schweiz) kostet oft 5 bis 15 EUR/Tag",
+      "summary": "Unabhangiger Preisvergleich aus 153.037 verifizierten USD-eSIM-Tarifen mit aktiven Gutscheincodes (ESIMCOMPARE 15% bei Yesim & Nomad, SNOWY 15% bei Ubigi).",
+      "liveUrl": "https://esimcompare.co/de",
+      "count": 8,
+      "cheapest": "$7.49 (CloudOn)"
+    },
+    {
+      "slug": "lang-nl-beste-esim-kerstvakantie-oud-en-nieuw-2026-2027",
+      "category": "Nederlands",
+      "title": "Beste Reis-eSIM voor Kerstvakantie & Oud en Nieuw (Dec 2026 - Jan 2027): Japan, VS, Thailand, Curaçao/Cariben",
+      "dests": [
+        "jp",
+        "us",
+        "th",
+        "caribbean"
+      ],
+      "primaryDest": "nl",
+      "carrier": "Buiten-EU bundels bij KPN/Odido/Vodafone kosten vaak EUR 15-40 voor beperkte data",
+      "summary": "Vergelijk 153.037 geverifieerde USD eSIM-bundels voor kerst- en winterreizen inclusief kortingscodes (ESIMCOMPARE 15% korting bij Yesim en Nomad).",
+      "liveUrl": "https://esimcompare.co/nl",
+      "count": 8,
+      "cheapest": "$8.90 (GIGAGO)"
+    },
+    {
+      "slug": "lang-pt-melhor-esim-viagem-natal-ano-novo-2026-2027",
+      "category": "Portugues",
+      "title": "Melhor eSIM Internacional para Natal e Ano Novo (Dez 2026 - Jan 2027): EUA, Europa, Japao e Caribe",
+      "dests": [
+        "us",
+        "europe",
+        "jp",
+        "caribbean"
+      ],
+      "primaryDest": "pt",
+      "carrier": "Roaming internacional de operadoras custa R$ 30-60/dia ou $12/dia fora do plano",
+      "summary": "Tabela comparativa aberta com precos verificados em USD de 153.037 planos eSIM e cupons ativos (ESIMCOMPARE 15% na Yesim e Nomad).",
+      "liveUrl": "https://esimcompare.co/pt",
+      "count": 8,
+      "cheapest": "$7.49 (CloudOn)"
+    }
+  ]
+}

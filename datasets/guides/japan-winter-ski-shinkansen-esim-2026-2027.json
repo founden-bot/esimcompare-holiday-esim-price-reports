@@ -1,0 +1,104 @@
+{
+  "slug": "japan-winter-ski-shinkansen-esim-2026-2027",
+  "category": "Holiday Trip Guides",
+  "title": "Japan Winter Ski (Niseko/Hakuba) & Shinkansen Travel eSIM Guide (Dec 2026 - Jan 2027)",
+  "dests": [
+    "jp"
+  ],
+  "primaryDest": "jp",
+  "carrier": "Pocket WiFi rentals ($7-$10/day + airport pickup/return) vs $6.99-$17.60 single-device eSIM",
+  "summary": "Compare verified Japan eSIM plans on NTT Docomo and SoftBank 5G for reliable coverage on the Shinkansen, Hokkaido ski lifts, and Tokyo/Kyoto transit.",
+  "liveUrl": "https://esimcompare.co/best-esim/jp",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 11.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "eSIMello",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 9.4,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 9.49,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 3,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 3.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "Simbye",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 11.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 12,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "Sim Local",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 19,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    }
+  ]
+}

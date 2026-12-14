@@ -1,0 +1,93 @@
+{
+  "slug": "caribbean-cruise-island-hopping-esim-2026-2027",
+  "category": "Holiday Trip Guides",
+  "title": "Caribbean Cruise & Multi-Island Holiday eSIM Guide (Dec 2026 - Jan 2027)",
+  "dests": [
+    "caribbean"
+  ],
+  "primaryDest": "caribbean",
+  "carrier": "Ship Wi-Fi ($20-$35/day) + $12/day port roaming adds $150-$250 on a 7-night cruise",
+  "summary": "Use a single regional Caribbean eSIM in every port (Bahamas, Jamaica, Barbados, Aruba, St. Lucia, Dominican Republic, Cayman Islands) to stay online ashore without $12/day roaming.",
+  "liveUrl": "https://esimcompare.co/best-esim/caribbean",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "eSIMello",
+      "destination": "Caribbean",
+      "dest_slug": "caribbean",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 70.72,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/caribbean"
+    },
+    {
+      "provider": "eSIMello",
+      "destination": "Caribbean",
+      "dest_slug": "caribbean",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 107.1,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/caribbean"
+    },
+    {
+      "provider": "Esimi",
+      "destination": "Caribbean",
+      "dest_slug": "caribbean",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 10,
+      "price_usd": 76.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/caribbean"
+    },
+    {
+      "provider": "eSIMello",
+      "destination": "Caribbean",
+      "dest_slug": "caribbean",
+      "data_gb": 3,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 23.47,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/caribbean"
+    },
+    {
+      "provider": "Quibity",
+      "destination": "Caribbean",
+      "dest_slug": "caribbean",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 86.4,
+      "promo": "Code ESIMCOMPARE (5% off)",
+      "live_url": "https://esimcompare.co/best-esim/caribbean"
+    },
+    {
+      "provider": "Esimi",
+      "destination": "Caribbean",
+      "dest_slug": "caribbean",
+      "data_gb": 3,
+      "unlimited": false,
+      "validity_days": 10,
+      "price_usd": 25.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/caribbean"
+    },
+    {
+      "provider": "Quibity",
+      "destination": "Caribbean",
+      "dest_slug": "caribbean",
+      "data_gb": 3,
+      "unlimited": false,
+      "validity_days": 15,
+      "price_usd": 31.1,
+      "promo": "Code ESIMCOMPARE (5% off)",
+      "live_url": "https://esimcompare.co/best-esim/caribbean"
+    }
+  ]
+}

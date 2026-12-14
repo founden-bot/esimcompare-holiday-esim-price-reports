@@ -1,0 +1,105 @@
+{
+  "slug": "bali-dps-dubai-dxb-airport-sim-vs-esim",
+  "category": "Airport SIM vs eSIM",
+  "title": "Bali (DPS) & Dubai (DXB) Airport SIM vs Pre-Installed Holiday eSIM (2026-2027)",
+  "dests": [
+    "id",
+    "ae"
+  ],
+  "primaryDest": "id",
+  "carrier": "Bali DPS kiosks charge IDR 350k-500k + IMEI/passport registration queues; Dubai DXB free 1 GB expires fast",
+  "summary": "Arrive in Bali or Dubai ready for Grab/Careem with verified USD eSIMs starting at $4.49 (5 GB) to $11.99 (10 GB / 30 days).",
+  "liveUrl": "https://esimcompare.co/best-esim/id",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "Indonesia",
+      "dest_slug": "id",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 6.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/id"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Indonesia",
+      "dest_slug": "id",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 12.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/id"
+    },
+    {
+      "provider": "eSIMello",
+      "destination": "Indonesia",
+      "dest_slug": "id",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 9.4,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/id"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Indonesia",
+      "dest_slug": "id",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 9.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/id"
+    },
+    {
+      "provider": "GIGAGO",
+      "destination": "Indonesia",
+      "dest_slug": "id",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 10,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/id"
+    },
+    {
+      "provider": "Simbye",
+      "destination": "Indonesia",
+      "dest_slug": "id",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 11.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/id"
+    },
+    {
+      "provider": "GIGAGO",
+      "destination": "Indonesia",
+      "dest_slug": "id",
+      "data_gb": 3,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 3.9,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/id"
+    },
+    {
+      "provider": "GIGAGO",
+      "destination": "Indonesia",
+      "dest_slug": "id",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 19.9,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/id"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "att-travelpass-vs-esim-japan",
+  "category": "Carrier Roaming",
+  "title": "AT&T International Day Pass ($12/day) vs Travel eSIM in Japan (Dec 2026 - Jan 2027)",
+  "dests": [
+    "jp"
+  ],
+  "primaryDest": "jp",
+  "carrier": "AT&T International Day Pass ($12/day = $84/week, $120 for 10 days)",
+  "summary": "AT&T charges $12/day in Japan (capped at 10 days / $120 per billing cycle). Verified 5 GB to 10 GB Japan travel eSIMs start under $7 to $18, saving $77 to $105+ on a Christmas or New Year trip.",
+  "liveUrl": "https://esimcompare.co/best-esim/jp",
+  "updated_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "plans": [
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 7.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 11.99,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "eSIMello",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 9.4,
+      "promo": "Code ESIMCOMPARE10 (10% off)",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "MeSIM",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 7,
+      "price_usd": 9.49,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "CloudOn",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 3,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 3.49,
+      "promo": "Code ESIMCOMPARE",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "Simbye",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 11.99,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": 10,
+      "unlimited": false,
+      "validity_days": 30,
+      "price_usd": 12,
+      "promo": "Code ESIMCOMPARE (15% off)",
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    },
+    {
+      "provider": "Sim Local",
+      "destination": "Japan",
+      "dest_slug": "jp",
+      "data_gb": null,
+      "unlimited": true,
+      "validity_days": 7,
+      "price_usd": 19,
+      "promo": null,
+      "live_url": "https://esimcompare.co/best-esim/jp"
+    }
+  ]
+}
