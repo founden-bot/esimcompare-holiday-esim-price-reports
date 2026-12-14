@@ -1,0 +1,26 @@
+tier,destination,provider,data_amount,validity_days,price_usd,price_per_gb_usd,unlimited,throttled_after,network,last_seen,esimcompare_plan_url
+1 GB+ (7d+),Canada,Roamify,1 GB,7,1.97,1.97,false,,"Bell Mobility, Telus Mobility, SaskTel",2026-12-11,https://esimcompare.co/programs/roamify-ca-1gb-7d
+1 GB+ (7d+),Canada,Corelinx,1 GB,7,2.59,2.59,false,,"Bell, Freedom Mobile, Rogers, SaskTel, Telus",2026-12-10,https://esimcompare.co/programs/corelinx-ca-1gb-7d
+1 GB+ (7d+),Canada,EVASIM,1 GB,7,2.81,2.81,false,,,2026-12-11,https://esimcompare.co/programs/evasim-ca-1gb-7d
+1 GB+ (7d+),Canada,Rewild,1 GB,7,2.82,2.82,false,,,2026-12-11,https://esimcompare.co/programs/rewild-ca-1gb-7d
+1 GB+ (7d+),Canada,shibaSIM,1 GB,7,2.89,2.89,false,,Rogers Wireless,2026-12-10,https://esimcompare.co/programs/shibasim-ca-1gb-7d
+5 GB+ (7-30d),Canada,Simvito,5 GB,30,6.49,1.30,false,,Rogers,2026-12-10,https://esimcompare.co/programs/simvito-ca-5gb-30d
+5 GB+ (7-30d),Canada,shibaSIM,5 GB,7,7.19,1.44,false,,,2026-12-10,https://esimcompare.co/programs/shibasim-ca-5gb-7d
+5 GB+ (7-30d),Canada,Roamify,5 GB,15,7.47,1.49,false,,"Bell Mobility, Telus Mobility, SaskTel",2026-12-11,https://esimcompare.co/programs/roamify-ca-5gb-15d
+5 GB+ (7-30d),Canada,Rewild,5 GB,30,8.01,1.60,false,,,2026-12-11,https://esimcompare.co/programs/rewild-ca-5gb-30d
+5 GB+ (7-30d),Canada,Inbox eSIM,5 GB,30,8.39,1.68,false,,Rogers Wireless,2026-11-25,https://esimcompare.co/programs/inboxesim-ca-5gb-30d
+10 GB+ (15-30d),Canada,Simvito,10 GB,30,8.99,0.90,false,,"Bell, Telus",2026-12-10,https://esimcompare.co/programs/simvito-ca-10gb-30d
+10 GB+ (15-30d),Canada,Rewild,10 GB,30,11.02,1.10,false,,,2026-12-11,https://esimcompare.co/programs/rewild-ca-10gb-30d
+10 GB+ (15-30d),Canada,Horizon eSIM,10 GB,30,13.67,1.37,false,,"Bell, Freedom, Sasktel, Telus, Videotron",2026-12-10,https://esimcompare.co/programs/horizonesim-ca-10gb-30d
+10 GB+ (15-30d),Canada,shibaSIM,10 GB,15,13.79,1.38,false,,,2026-12-10,https://esimcompare.co/programs/shibasim-ca-10gb-15d
+10 GB+ (15-30d),Canada,Roamify,10 GB,15,13.97,1.40,false,,"Bell Mobility, Telus Mobility, SaskTel",2026-12-11,https://esimcompare.co/programs/roamify-ca-10gb-15d
+20 GB+ (30d),Canada,Simvito,20 GB,30,13.36,0.67,false,,"Bell, Telus",2026-12-10,https://esimcompare.co/programs/simvito-ca-20gb-30d
+20 GB+ (30d),Canada,Rewild,20 GB,30,19.05,0.95,false,,,2026-12-11,https://esimcompare.co/programs/rewild-ca-20gb-30d
+20 GB+ (30d),Canada,Breeze,20 GB,30,23.99,1.20,false,,,2026-12-13,https://esimcompare.co/programs/breeze-ca-20gb-30d
+20 GB+ (30d),Canada,Yatelo,20 GB,30,24.99,1.25,false,,Rogers Wireless,2026-12-10,https://esimcompare.co/programs/yatelo-ca-20gb-30d
+20 GB+ (30d),Canada,shibaSIM,20 GB,30,26.19,1.31,false,,Rogers Wireless,2026-12-10,https://esimcompare.co/programs/shibasim-ca-20gb-30d
+Unlimited (7-15d),Canada,Roamtell,Unlimited,7,12.90,,true,"0.5 GB/day at full speed, then 128 kbps",Bell,2026-12-09,https://esimcompare.co/programs/roamtell-ca-unlimited-7d
+Unlimited (7-15d),Canada,Simvito,Unlimited,7,18.99,,true,"3 GB/day at full speed, then 128 kbps","Bell, Telus",2026-12-10,https://esimcompare.co/programs/simvito-ca-unlimited-7d
+Unlimited (7-15d),Canada,GigSky,Unlimited,7,19.47,,true,"3.5 GB/day at full speed, then 500 kbps","Rogers, Videotron",2026-12-10,https://esimcompare.co/programs/gigsky-ca-unlimited-7d
+Unlimited (7-15d),Canada,Maya Mobile,Unlimited,7,19.99,,true,"5 GB/day at full speed, then 3 Mbps","Rogers Wireless, Bell, TELUS, SaskTel",2026-12-10,https://esimcompare.co/programs/maya-ca-unlimited-7d
+Unlimited (7-15d),Canada,Tutu eSIM,Unlimited,7,20.19,,true,"2 GB/day at full speed, then 128 kbps",,2026-12-10,https://esimcompare.co/programs/tutuesim-ca-unlimited-7d

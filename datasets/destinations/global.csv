@@ -1,0 +1,22 @@
+tier,destination,provider,data_amount,validity_days,price_usd,price_per_gb_usd,unlimited,throttled_after,network,last_seen,esimcompare_plan_url
+1 GB+ (7d+),Global (Worldwide Multi-Country),Corelinx,1 GB,7,1.71,1.71,false,,54 countries,2026-12-10,https://esimcompare.co/programs/corelinx-global-1gb-7d
+1 GB+ (7d+),Global (Worldwide Multi-Country),Roamify,1 GB,7,1.97,1.97,false,,96 countries,2026-12-11,https://esimcompare.co/programs/roamify-global-1gb-7d
+1 GB+ (7d+),Global (Worldwide Multi-Country),Simvito,1 GB,7,2.65,2.65,false,,54 countries,2026-12-10,https://esimcompare.co/programs/simvito-global-1gb-7d
+1 GB+ (7d+),Global (Worldwide Multi-Country),Atlas eSIM,1 GB,7,3.36,3.36,false,,66 countries,2026-12-10,https://esimcompare.co/programs/atlasesim-global-1gb-7d
+5 GB+ (7-30d),Global (Worldwide Multi-Country),Corelinx,5 GB,7,4.41,0.88,false,,54 countries,2026-12-10,https://esimcompare.co/programs/corelinx-global-5gb-7d
+5 GB+ (7-30d),Global (Worldwide Multi-Country),Simvito,5 GB,7,4.45,0.89,false,,54 countries,2026-12-10,https://esimcompare.co/programs/simvito-global-5gb-7d
+5 GB+ (7-30d),Global (Worldwide Multi-Country),Roamify,5 GB,15,6.97,1.39,false,,96 countries,2026-12-11,https://esimcompare.co/programs/roamify-global-5gb-15d
+10 GB+ (15-30d),Global (Worldwide Multi-Country),Simvito,10 GB,15,6.80,0.68,false,,54 countries,2026-12-10,https://esimcompare.co/programs/simvito-global-10gb-15d
+10 GB+ (15-30d),Global (Worldwide Multi-Country),Corelinx,10 GB,15,7.80,0.78,false,,54 countries,2026-12-10,https://esimcompare.co/programs/corelinx-global-10gb-15d
+10 GB+ (15-30d),Global (Worldwide Multi-Country),Roamify,10 GB,15,13.47,1.35,false,,96 countries,2026-12-11,https://esimcompare.co/programs/roamify-global-10gb-15d
+10 GB+ (15-30d),Global (Worldwide Multi-Country),Roamtell,10 GB,15,13.90,1.39,false,,67 countries,2026-12-09,https://esimcompare.co/programs/roamtell-global-10gb-15d
+10 GB+ (15-30d),Global (Worldwide Multi-Country),eSIM Army,10 GB,15,13.99,1.40,false,,67 countries,2026-12-11,https://esimcompare.co/programs/esimarmy-global-10gb-15d
+20 GB+ (30d),Global (Worldwide Multi-Country),Simvito,20 GB,30,13.30,0.67,false,,54 countries,2026-12-10,https://esimcompare.co/programs/simvito-global-20gb-30d
+20 GB+ (30d),Global (Worldwide Multi-Country),Corelinx,20 GB,30,15.47,0.77,false,,54 countries,2026-12-10,https://esimcompare.co/programs/corelinx-global-20gb-30d
+20 GB+ (30d),Global (Worldwide Multi-Country),Roamtell,20 GB,30,25.90,1.29,false,,67 countries,2026-12-09,https://esimcompare.co/programs/roamtell-global-20gb-30d
+20 GB+ (30d),Global (Worldwide Multi-Country),Roamify,20 GB,30,26.47,1.32,false,,96 countries,2026-12-11,https://esimcompare.co/programs/roamify-global-20gb-30d
+20 GB+ (30d),Global (Worldwide Multi-Country),eSIM Army,20 GB,30,26.99,1.35,false,,67 countries,2026-12-11,https://esimcompare.co/programs/esimarmy-global-20gb-30d
+Unlimited (7-15d),Global (Worldwide Multi-Country),Simvito,Unlimited,7,10.11,,true,"3 GB/day at full speed, then 128 kbps",54 countries,2026-12-10,https://esimcompare.co/programs/simvito-global-unlimited-7d
+Unlimited (7-15d),Global (Worldwide Multi-Country),Corelinx,Unlimited,7,11.70,,true,"3 GB/day at full speed, then 128 kbps",54 countries,2026-12-10,https://esimcompare.co/programs/corelinx-global-unlimited-7d
+Unlimited (7-15d),Global (Worldwide Multi-Country),Roamtell,Unlimited,10,12.90,,true,"0.5 GB/day at full speed, then 128 kbps",67 countries,2026-12-09,https://esimcompare.co/programs/roamtell-global-unlimited-10d
+Unlimited (7-15d),Global (Worldwide Multi-Country),Maya Mobile,Unlimited,7,19.99,,true,"5 GB/day at full speed, then 3 Mbps",167 countries,2026-12-10,https://esimcompare.co/programs/maya-global-unlimited-7d

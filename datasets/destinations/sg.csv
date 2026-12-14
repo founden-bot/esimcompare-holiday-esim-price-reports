@@ -1,0 +1,24 @@
+tier,destination,provider,data_amount,validity_days,price_usd,price_per_gb_usd,unlimited,throttled_after,network,last_seen,esimcompare_plan_url
+1 GB+ (7d+),Singapore,Corelinx,1 GB,7,0.86,0.86,false,,StarHub,2026-12-10,https://esimcompare.co/programs/corelinx-sg-1gb-7d
+1 GB+ (7d+),Singapore,Horizon eSIM,1 GB,7,1.04,1.04,false,,Singtel Singapore,2026-12-10,https://esimcompare.co/programs/horizonesim-sg-1gb-7d
+1 GB+ (7d+),Singapore,EVASIM,1 GB,7,1.08,1.08,false,,,2026-12-11,https://esimcompare.co/programs/evasim-sg-1gb-7d
+1 GB+ (7d+),Singapore,FLOO eSIM,1 GB,7,1.10,1.10,false,,,2026-12-11,https://esimcompare.co/programs/floo-sg-1gb-7d
+1 GB+ (7d+),Singapore,eSIM4Travel,1 GB,7,1.20,1.20,false,,Singtel,2026-12-11,https://esimcompare.co/programs/esim4travel-sg-1gb-7d
+5 GB+ (7-30d),Singapore,Corelinx,5 GB,7,1.96,0.39,false,,"SIMBA, StarHub",2026-12-10,https://esimcompare.co/programs/corelinx-sg-5gb-7d
+5 GB+ (7-30d),Singapore,Simvito,5 GB,7,2.80,0.56,false,"5 GB at full speed, then 128 kbps",StarHub,2026-12-10,https://esimcompare.co/programs/simvito-sg-5gb-7d
+5 GB+ (7-30d),Singapore,Rewild,5 GB,30,2.90,0.58,false,,"Simba, Singtel, Starhub",2026-12-11,https://esimcompare.co/programs/rewild-sg-5gb-30d
+10 GB+ (15-30d),Singapore,Corelinx,10 GB,15,3.24,0.32,false,,"SIMBA, StarHub",2026-12-10,https://esimcompare.co/programs/corelinx-sg-10gb-15d
+10 GB+ (15-30d),Singapore,Simvito,10 GB,15,3.65,0.36,false,"10 GB at full speed, then 128 kbps",StarHub,2026-12-10,https://esimcompare.co/programs/simvito-sg-10gb-15d
+10 GB+ (15-30d),Singapore,Rewild,10 GB,30,4.01,0.40,false,,"Simba, Singtel, Starhub",2026-12-11,https://esimcompare.co/programs/rewild-sg-10gb-30d
+10 GB+ (15-30d),Singapore,eSIM Army,10 GB,15,4.49,0.45,false,,"M1, Singtel",2026-12-11,https://esimcompare.co/programs/esimarmy-sg-10gb-15d
+10 GB+ (15-30d),Singapore,shibaSIM,10 GB,20,4.69,0.47,false,,"Simba, Starhub",2026-12-10,https://esimcompare.co/programs/shibasim-sg-10gb-20d
+20 GB+ (30d),Singapore,Simvito,20 GB,30,5.40,0.27,false,"20 GB at full speed, then 128 kbps","M1, Singtel",2026-12-10,https://esimcompare.co/programs/simvito-sg-20gb-30d
+20 GB+ (30d),Singapore,Rewild,20 GB,30,5.54,0.28,false,,"Simba, Singtel, Starhub",2026-12-11,https://esimcompare.co/programs/rewild-sg-20gb-30d
+20 GB+ (30d),Singapore,eSIM Army,20 GB,30,5.99,0.30,false,,"M1, Singtel",2026-12-11,https://esimcompare.co/programs/esimarmy-sg-20gb-30d
+20 GB+ (30d),Singapore,Corelinx,20 GB,30,6.12,0.31,false,,"SIMBA, StarHub",2026-12-10,https://esimcompare.co/programs/corelinx-sg-20gb-30d
+20 GB+ (30d),Singapore,shibaSIM,20 GB,30,6.49,0.32,false,,"Simba, Starhub",2026-12-10,https://esimcompare.co/programs/shibasim-sg-20gb-30d
+Unlimited (7-15d),Singapore,Simvito,Unlimited,7,4.20,,true,"3 GB/day at full speed, then 128 kbps","M1, Singtel",2026-12-10,https://esimcompare.co/programs/simvito-sg-unlimited-7d
+Unlimited (7-15d),Singapore,Corelinx,Unlimited,7,4.70,,true,"3 GB/day at full speed, then 128 kbps","SIMBA, StarHub",2026-12-10,https://esimcompare.co/programs/corelinx-sg-unlimited-7d
+Unlimited (7-15d),Singapore,eSIM Army,Unlimited,7,4.99,,true,"3 GB/day at full speed, then 128 kbps","M1, Singtel",2026-12-11,https://esimcompare.co/programs/esimarmy-sg-unlimited-7d
+Unlimited (7-15d),Singapore,shibaSIM,Unlimited,7,5.29,,true,"3 GB/day at full speed, then 128 kbps","Simba, Starhub",2026-12-10,https://esimcompare.co/programs/shibasim-sg-unlimited-7d
+Unlimited (7-15d),Singapore,Yatelo,Unlimited,7,6.79,,true,"2 GB/day at full speed, then 384 kbps","Starhub, Singtel",2026-12-10,https://esimcompare.co/programs/yatelo-sg-unlimited-7d

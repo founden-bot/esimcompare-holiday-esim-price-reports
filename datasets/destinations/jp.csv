@@ -1,0 +1,24 @@
+tier,destination,provider,data_amount,validity_days,price_usd,price_per_gb_usd,unlimited,throttled_after,network,last_seen,esimcompare_plan_url
+1 GB+ (7d+),Japan,eSIM4Travel,1 GB,7,0.77,0.77,false,,"Softbank, KDDI",2026-12-11,https://esimcompare.co/programs/esim4travel-jp-1gb-7d
+1 GB+ (7d+),Japan,EVASIM,1 GB,7,1.30,1.30,false,,,2026-12-11,https://esimcompare.co/programs/evasim-jp-1gb-7d
+1 GB+ (7d+),Japan,FLOO eSIM,1 GB,7,1.40,1.40,false,,,2026-12-11,https://esimcompare.co/programs/floo-jp-1gb-7d
+1 GB+ (7d+),Japan,Rovero,1 GB,7,1.40,1.40,false,,NTT docomo,2026-12-11,https://esimcompare.co/programs/rovero-jp-1gb-7d
+1 GB+ (7d+),Japan,Corelinx,1 GB,7,1.47,1.47,false,,"KDDI, SoftBank",2026-12-10,https://esimcompare.co/programs/corelinx-jp-1gb-7d
+5 GB+ (7-30d),Japan,Simvito,5 GB,30,3.45,0.69,false,,"KDDI, SoftBank",2026-12-10,https://esimcompare.co/programs/simvito-jp-5gb-30d
+5 GB+ (7-30d),Japan,Corelinx,5 GB,7,3.46,0.69,false,,"KDDI, SoftBank",2026-12-10,https://esimcompare.co/programs/corelinx-jp-5gb-7d
+5 GB+ (7-30d),Japan,shibaSIM,5 GB,10,3.79,0.76,false,,"KDDI, SOFTBANK",2026-12-10,https://esimcompare.co/programs/shibasim-jp-5gb-10d
+5 GB+ (7-30d),Japan,Billion Connect,5 GB,7,3.80,0.76,false,,"NTT DoCoMo, IIJmio",2026-12-10,https://esimcompare.co/programs/billionconnect-jp-5gb-7d
+10 GB+ (15-30d),Japan,Simvito,10 GB,15,5.35,0.53,false,,"KDDI, SoftBank",2026-12-10,https://esimcompare.co/programs/simvito-jp-10gb-15d
+10 GB+ (15-30d),Japan,Corelinx,10 GB,15,6.14,0.61,false,,NTT Docomo,2026-12-10,https://esimcompare.co/programs/corelinx-jp-10gb-15d
+10 GB+ (15-30d),Japan,shibaSIM,10 GB,15,6.29,0.63,false,,NTT Docomo,2026-12-10,https://esimcompare.co/programs/shibasim-jp-10gb-15d
+10 GB+ (15-30d),Japan,Rewild,10 GB,30,6.46,0.65,false,,"Docomo, KDDI au, Rakuten, SoftBank",2026-12-11,https://esimcompare.co/programs/rewild-jp-10gb-30d
+20 GB+ (30d),Japan,Simvito,20 GB,30,9.00,0.45,false,,"KDDI, SoftBank",2026-12-10,https://esimcompare.co/programs/simvito-jp-20gb-30d
+20 GB+ (30d),Japan,Rewild,20 GB,30,10.59,0.53,false,,"Docomo, KDDI au, Rakuten, SoftBank",2026-12-11,https://esimcompare.co/programs/rewild-jp-20gb-30d
+20 GB+ (30d),Japan,shibaSIM,20 GB,30,11.09,0.55,false,,NTT Docomo,2026-12-10,https://esimcompare.co/programs/shibasim-jp-20gb-30d
+20 GB+ (30d),Japan,Inbox eSIM,20 GB,30,11.29,0.56,false,,NTT docomo,2026-11-25,https://esimcompare.co/programs/inboxesim-jp-20gb-30d
+20 GB+ (30d),Japan,CloudOn,20 GB,30,11.49,0.57,false,,"Softbank, KDDI, Rakuten",2026-12-10,https://esimcompare.co/programs/cloudon-jp-20gb-30d
+Unlimited (7-15d),Japan,Travel eSIM,Unlimited,7,4.99,,true,"0.488 GB/day at full speed, then 128 kbps","KDDI, SoftBank",2026-12-10,https://esimcompare.co/programs/travelesim-jp-unlimited-7d
+Unlimited (7-15d),Japan,shibaSIM,Unlimited,7,7.19,,true,"3 GB/day at full speed, then 200 kbps",NTT Docomo,2026-12-10,https://esimcompare.co/programs/shibasim-jp-unlimited-7d
+Unlimited (7-15d),Japan,Billion Connect,Unlimited,7,7.48,,true,"2 GB/day at full speed, then 128 kbps",SoftBank,2026-12-10,https://esimcompare.co/programs/billionconnect-jp-unlimited-7d
+Unlimited (7-15d),Japan,eSIMX,Unlimited,7,7.90,,true,"2 GB/day at full speed, then 128 kbps",Softbank,2026-12-10,https://esimcompare.co/programs/esimx-jp-unlimited-7d
+Unlimited (7-15d),Japan,Corelinx,Unlimited,7,9.23,,true,"3 GB/day at full speed, then 256 kbps",Docomo,2026-12-10,https://esimcompare.co/programs/corelinx-jp-unlimited-7d

@@ -1,0 +1,26 @@
+tier,destination,provider,data_amount,validity_days,price_usd,price_per_gb_usd,unlimited,throttled_after,network,last_seen,esimcompare_plan_url
+1 GB+ (7d+),United Arab Emirates (Dubai),Horizon eSIM,1 GB,7,1.83,1.83,false,,"DU UAE, etisalat by e&",2026-12-10,https://esimcompare.co/programs/horizonesim-ae-1gb-7d
+1 GB+ (7d+),United Arab Emirates (Dubai),Roamify,1 GB,7,1.97,1.97,false,,"DU, Etisalat",2026-12-11,https://esimcompare.co/programs/roamify-ae-1gb-7d
+1 GB+ (7d+),United Arab Emirates (Dubai),Yatelo,1 GB,7,1.99,1.99,false,,Du,2026-12-10,https://esimcompare.co/programs/yatelo-ae-1gb-7d
+1 GB+ (7d+),United Arab Emirates (Dubai),Seyyah Mobile,1 GB,7,2.29,2.29,false,,Du,2026-12-10,https://esimcompare.co/programs/seyyah-ae-1gb-7d
+1 GB+ (7d+),United Arab Emirates (Dubai),eSIM4Travel,1 GB,7,2.50,2.50,false,,DU,2026-12-11,https://esimcompare.co/programs/esim4travel-ae-1gb-7d
+5 GB+ (7-30d),United Arab Emirates (Dubai),Simvito,5 GB,7,6.30,1.26,false,,"Etisalat, du",2026-12-10,https://esimcompare.co/programs/simvito-ae-5gb-7d
+5 GB+ (7-30d),United Arab Emirates (Dubai),Roamify,5 GB,15,6.47,1.29,false,,"DU, Etisalat",2026-12-11,https://esimcompare.co/programs/roamify-ae-5gb-15d
+5 GB+ (7-30d),United Arab Emirates (Dubai),Seyyah Mobile,5 GB,30,6.79,1.36,false,,Du,2026-12-10,https://esimcompare.co/programs/seyyah-ae-5gb-30d
+5 GB+ (7-30d),United Arab Emirates (Dubai),Rewild,5 GB,30,7.28,1.46,false,,"du, Etisalat",2026-12-11,https://esimcompare.co/programs/rewild-ae-5gb-30d
+5 GB+ (7-30d),United Arab Emirates (Dubai),shibaSIM,5 GB,7,7.89,1.58,false,,DU UAE,2026-12-10,https://esimcompare.co/programs/shibasim-ae-5gb-7d
+10 GB+ (15-30d),United Arab Emirates (Dubai),Seyyah Mobile,10 GB,30,10.49,1.05,false,,Du,2026-12-10,https://esimcompare.co/programs/seyyah-ae-10gb-30d
+10 GB+ (15-30d),United Arab Emirates (Dubai),Simvito,10 GB,30,10.80,1.08,false,,du,2026-12-10,https://esimcompare.co/programs/simvito-ae-10gb-30d
+10 GB+ (15-30d),United Arab Emirates (Dubai),Rewild,10 GB,30,11.23,1.12,false,,"du, Etisalat",2026-12-11,https://esimcompare.co/programs/rewild-ae-10gb-30d
+10 GB+ (15-30d),United Arab Emirates (Dubai),Roamify,10 GB,15,11.97,1.20,false,,"DU, Etisalat",2026-12-11,https://esimcompare.co/programs/roamify-ae-10gb-15d
+10 GB+ (15-30d),United Arab Emirates (Dubai),shibaSIM,10 GB,15,13.59,1.36,false,,DU UAE,2026-12-10,https://esimcompare.co/programs/shibasim-ae-10gb-15d
+20 GB+ (30d),United Arab Emirates (Dubai),Simvito,20 GB,30,19.15,0.96,false,,"Etisalat, du",2026-12-10,https://esimcompare.co/programs/simvito-ae-20gb-30d
+20 GB+ (30d),United Arab Emirates (Dubai),Seyyah Mobile,20 GB,30,20.79,1.04,false,,Du,2026-12-10,https://esimcompare.co/programs/seyyah-ae-20gb-30d
+20 GB+ (30d),United Arab Emirates (Dubai),Rewild,20 GB,30,23.03,1.15,false,,"du, Etisalat",2026-12-11,https://esimcompare.co/programs/rewild-ae-20gb-30d
+20 GB+ (30d),United Arab Emirates (Dubai),Roamify,20 GB,30,24.47,1.22,false,,"DU, Etisalat",2026-12-11,https://esimcompare.co/programs/roamify-ae-20gb-30d
+20 GB+ (30d),United Arab Emirates (Dubai),CloudOn,20 GB,30,24.49,1.22,false,,Etisalat,2026-12-10,https://esimcompare.co/programs/cloudon-ae-20gb-30d
+Unlimited (7-15d),United Arab Emirates (Dubai),Roamtell,Unlimited,10,15.90,,true,"0.5 GB/day at full speed, then 128 kbps",du,2026-12-09,https://esimcompare.co/programs/roamtell-ae-unlimited-10d
+Unlimited (7-15d),United Arab Emirates (Dubai),Ezigo,Unlimited,7,16.55,,true,"2 GB/day at full speed, then 384 kbps",,2026-10-22,https://esimcompare.co/programs/ezigo-ae-unlimited-7d
+Unlimited (7-15d),United Arab Emirates (Dubai),Simvito,Unlimited,7,18.51,,true,"3 GB/day at full speed, then 128 kbps",du,2026-12-10,https://esimcompare.co/programs/simvito-ae-unlimited-7d
+Unlimited (7-15d),United Arab Emirates (Dubai),eSIMX,Unlimited,7,19.80,,true,"2 GB/day at full speed, then 128 kbps",DU,2026-12-10,https://esimcompare.co/programs/esimx-ae-unlimited-7d
+Unlimited (7-15d),United Arab Emirates (Dubai),Maya Mobile,Unlimited,7,19.99,,true,"5 GB/day at full speed, then 3 Mbps",du,2026-12-10,https://esimcompare.co/programs/maya-ae-unlimited-7d

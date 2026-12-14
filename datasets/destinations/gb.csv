@@ -1,0 +1,26 @@
+tier,destination,provider,data_amount,validity_days,price_usd,price_per_gb_usd,unlimited,throttled_after,network,last_seen,esimcompare_plan_url
+1 GB+ (7d+),United Kingdom,Horizon eSIM,1 GB,7,0.72,0.72,false,,"O2 UK, Vodafone UK",2026-12-10,https://esimcompare.co/programs/horizonesim-gb-1gb-7d
+1 GB+ (7d+),United Kingdom,Corelinx,1 GB,7,0.90,0.90,false,,"O2, EE, Three",2026-12-10,https://esimcompare.co/programs/corelinx-gb-1gb-7d
+1 GB+ (7d+),United Kingdom,Roamify,1 GB,7,0.97,0.97,false,,"O2 (UK), EE",2026-12-11,https://esimcompare.co/programs/roamify-gb-1gb-7d
+1 GB+ (7d+),United Kingdom,EVASIM,1 GB,7,1.08,1.08,false,,,2026-12-11,https://esimcompare.co/programs/evasim-gb-1gb-7d
+1 GB+ (7d+),United Kingdom,FLOO eSIM,1 GB,7,1.14,1.14,false,,,2026-12-11,https://esimcompare.co/programs/floo-gb-1gb-7d
+5 GB+ (7-30d),United Kingdom,Horizon eSIM,5 GB,30,2.63,0.53,false,,"O2 UK, Vodafone UK",2026-12-10,https://esimcompare.co/programs/horizonesim-gb-5gb-30d
+5 GB+ (7-30d),United Kingdom,Rewild,5 GB,30,2.77,0.55,false,,"3, EE, O2, Vodafone",2026-12-11,https://esimcompare.co/programs/rewild-gb-5gb-30d
+5 GB+ (7-30d),United Kingdom,Roamify,5 GB,15,2.97,0.59,false,,"O2 (UK), EE",2026-12-11,https://esimcompare.co/programs/roamify-gb-5gb-15d
+5 GB+ (7-30d),United Kingdom,Simvito,5 GB,15,2.98,0.60,false,,Three,2026-12-10,https://esimcompare.co/programs/simvito-gb-5gb-15d
+5 GB+ (7-30d),United Kingdom,CloudOn,5 GB,30,3.49,0.70,false,,"O2 (UK), EE, 3",2026-12-10,https://esimcompare.co/programs/cloudon-gb-5gb-30d
+10 GB+ (15-30d),United Kingdom,Rewild,10 GB,30,4.33,0.43,false,,"3, EE, O2, Vodafone",2026-12-11,https://esimcompare.co/programs/rewild-gb-10gb-30d
+10 GB+ (15-30d),United Kingdom,Simvito,10 GB,30,4.42,0.44,false,,Three,2026-12-10,https://esimcompare.co/programs/simvito-gb-10gb-30d
+10 GB+ (15-30d),United Kingdom,Seyyah Mobile,10 GB,30,4.79,0.48,false,,"O2, T-Mobile UK, 3",2026-12-10,https://esimcompare.co/programs/seyyah-gb-10gb-30d
+10 GB+ (15-30d),United Kingdom,Roamify,10 GB,15,4.97,0.50,false,,"O2 (UK), EE",2026-12-11,https://esimcompare.co/programs/roamify-gb-10gb-15d
+10 GB+ (15-30d),United Kingdom,Yatelo,10 GB,30,4.99,0.50,false,,"O2, T-Mobile UK, 3",2026-12-10,https://esimcompare.co/programs/yatelo-gb-10gb-30d
+20 GB+ (30d),United Kingdom,Simvito,20 GB,30,7.60,0.38,false,,Three,2026-12-10,https://esimcompare.co/programs/simvito-gb-20gb-30d
+20 GB+ (30d),United Kingdom,Rewild,20 GB,30,8.48,0.42,false,,"3, EE, O2, Vodafone",2026-12-11,https://esimcompare.co/programs/rewild-gb-20gb-30d
+20 GB+ (30d),United Kingdom,Roamify,20 GB,30,8.97,0.45,false,,"O2 (UK), EE",2026-12-11,https://esimcompare.co/programs/roamify-gb-20gb-30d
+20 GB+ (30d),United Kingdom,Seyyah Mobile,20 GB,30,8.99,0.45,false,,"O2, T-Mobile UK, 3",2026-12-10,https://esimcompare.co/programs/seyyah-gb-20gb-30d
+20 GB+ (30d),United Kingdom,Yatelo,20 GB,30,9.49,0.47,false,,"O2, T-Mobile UK, 3",2026-12-10,https://esimcompare.co/programs/yatelo-gb-20gb-30d
+Unlimited (7-15d),United Kingdom,Simvito,Unlimited,7,6.44,,true,"3 GB/day at full speed, then 128 kbps",,2026-12-10,https://esimcompare.co/programs/simvito-gb-unlimited-7d
+Unlimited (7-15d),United Kingdom,Seyyah Mobile,Unlimited,7,6.49,,true,"2 GB/day at full speed, then 512 kbps","EE, Three, Vodafone",2026-12-10,https://esimcompare.co/programs/seyyah-gb-unlimited-7d
+Unlimited (7-15d),United Kingdom,eSIMX,Unlimited,7,7.80,,true,"2 GB/day at full speed, then 128 kbps","Vodafone UK, EE, O2-UK",2026-12-10,https://esimcompare.co/programs/esimx-gb-unlimited-7d
+Unlimited (7-15d),United Kingdom,SimOwl,Unlimited,7,7.99,,true,"500 MB at full speed in total, then up to 5 Mbps; 512 kbps after about 25 GB; at most 30 GB in total, then the plan ends.","EE UK, H3G UK, O2 UK, Vodafone UK",2026-12-09,https://esimcompare.co/programs/simowl-gb-unlimited-7d
+Unlimited (7-15d),United Kingdom,Ezigo,Unlimited,7,9.39,,true,"3 GB/day at full speed, then 384 kbps",,2026-10-22,https://esimcompare.co/programs/ezigo-gb-unlimited-7d

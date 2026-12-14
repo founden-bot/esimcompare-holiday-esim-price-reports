@@ -1,0 +1,272 @@
+dest_slug,destination,carrier_id,carrier_label,offer_name,currency,carrier_7d_native,carrier_7d_usd,esim_5gb_7d_usd,esim_5gb_7d_provider,savings_7d_usd,savings_7d_pct,carrier_14d_usd,esim_10gb_14d_usd,savings_14d_usd,carrier_pricing_checked,comparison_url
+jp,Japan,us:AT&T,AT&T (US),International Day Pass,USD,84,84,3.45,Simvito,80.55,96,120,5.35,114.65,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,us:Verizon,Verizon (US),TravelPass,USD,84,84,3.45,Simvito,80.55,96,100,5.35,94.65,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,3.45,Simvito,46.55,93,75,5.35,69.65,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,uk:EE,EE (UK),"Zone 3 24-Hour Pass / Zone 3 Daily Charge (£8 per day used, 500 MB)",GBP,56,72.7,3.45,Simvito,69.25,95,145.4,5.35,140.05,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,3.45,Simvito,34.2,91,75.3,5.35,69.95,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,3.45,Simvito,69.25,95,145.4,5.35,140.05,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,de:Telekom,Telekom (Germany),SurfPass Japan M (Travel & Surf Datenpass),EUR,15.95,17.27,3.45,Simvito,13.82,80,17.27,5.35,11.92,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,de:Vodafone,Vodafone (Germany),ReisePaket World Woche,EUR,69.98,75.77,3.45,Simvito,72.32,95,113.65,5.35,108.3,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,3.45,Simvito,45.24,93,81.15,5.35,75.8,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,ca:Rogers,Rogers (Canada),"Asia Travel Pass, 7 days",CAD,55,38.57,3.45,Simvito,35.12,91,49.09,5.35,43.74,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,ca:Bell,Bell (Canada),Asia 14-day Travel Pass,CAD,75,52.6,3.45,Simvito,49.15,93,52.6,5.35,47.25,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,au:Telstra,Telstra (Australia),International Day Pass,AUD,70,46.32,3.45,Simvito,42.87,93,92.63,5.35,87.28,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,au:Optus,Optus (Australia),Optus Daily Roaming,AUD,35,23.16,3.45,Simvito,19.71,85,46.32,5.35,40.97,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,3.45,Simvito,29,89,37.88,5.35,32.53,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,es:Movistar,Movistar (Spain),Tarifa de roaming Zona 3 (pago por uso),EUR,61952,67075.43,3.45,Simvito,67071.98,100,134150.86,5.35,134145.51,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,3.45,Simvito,18.19,84,32.47,5.35,27.12,2026-12-14,https://esimcompare.co/best-esim/jp
+jp,Japan,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: Japan bundel 5 GB,EUR,14.99,16.23,3.45,Simvito,12.78,79,27.06,5.35,21.71,2026-12-14,https://esimcompare.co/best-esim/jp
+us,United States,uk:Vodafone,Vodafone (UK),Zone C daily charge (automatic),GBP,56,72.7,3.12,Simvito,69.58,96,145.4,4.89,140.51,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,3.12,Simvito,35.83,92,64.91,4.89,60.02,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,18,23.37,3.12,Simvito,20.25,87,46.74,4.89,41.85,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,uk:Three,Three (UK),"Go Roam Around the World daily charge (automatic, 24 hours)",GBP,56,72.7,3.12,Simvito,69.58,96,145.4,4.89,140.51,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,de:Telekom,Telekom (Germany),SurfPass USA M (Travel & Surf Datenpass),EUR,15.95,17.27,3.12,Simvito,14.15,82,17.27,4.89,12.38,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,de:Vodafone,Vodafone (Germany),EasyTravel Woche,EUR,21.99,23.81,3.12,Simvito,20.69,87,47.62,4.89,42.73,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,3.12,Simvito,45.57,94,81.15,4.89,76.26,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,ca:Rogers,Rogers (Canada),"US Travel Pass, 7 days",CAD,50,35.06,3.12,Simvito,31.94,91,42.08,4.89,37.19,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,ca:Bell,Bell (Canada),U.S. 14-day Travel Pass,CAD,60,42.08,3.12,Simvito,38.96,93,42.08,4.89,37.19,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,au:Telstra,Telstra (Australia),International Day Pass,AUD,70,46.32,3.12,Simvito,43.2,93,92.63,4.89,87.74,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,au:Optus,Optus (Australia),Optus Daily Roaming,AUD,35,23.16,3.12,Simvito,20.04,87,46.32,4.89,41.43,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,fr:Orange,Orange (France),"Pass USA/Canada Internet illimité, 3 jours",EUR,29.97,32.45,3.12,Simvito,29.33,90,37.88,4.89,32.99,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,es:Movistar,Movistar (Spain),Tarifa diaria EEUU (se cobra solo los días con consumo de datos),EUR,42.35,45.85,3.12,Simvito,42.73,93,91.7,4.89,86.81,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,it:TIM,TIM (Italy),TIM in Viaggio Pass,EUR,19.99,21.64,3.12,Simvito,18.52,86,21.64,4.89,16.75,2026-12-14,https://esimcompare.co/best-esim/us
+us,United States,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: VS/Canada bundel 15 GB,EUR,24.99,27.06,3.12,Simvito,23.94,88,27.06,4.89,22.17,2026-12-14,https://esimcompare.co/best-esim/us
+gb,United Kingdom,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.63,Horizon eSIM,81.37,97,120,4.33,115.67,2026-12-14,https://esimcompare.co/best-esim/gb
+gb,United Kingdom,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.63,Horizon eSIM,81.37,97,100,4.33,95.67,2026-12-14,https://esimcompare.co/best-esim/gb
+gb,United Kingdom,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,2.63,Horizon eSIM,47.37,95,75,4.33,70.67,2026-12-14,https://esimcompare.co/best-esim/gb
+gb,United Kingdom,ca:Rogers,Rogers (Canada),"Europe Travel Pass, 7 days",CAD,55,38.57,2.63,Horizon eSIM,35.94,93,49.09,4.33,44.76,2026-12-14,https://esimcompare.co/best-esim/gb
+gb,United Kingdom,ca:Bell,Bell (Canada),Europe 7-day Travel Pass,CAD,70,49.09,2.63,Horizon eSIM,46.46,95,52.6,4.33,48.27,2026-12-14,https://esimcompare.co/best-esim/gb
+gb,United Kingdom,au:Telstra,Telstra (Australia),International Day Pass,AUD,70,46.32,2.63,Horizon eSIM,43.69,94,92.63,4.33,88.3,2026-12-14,https://esimcompare.co/best-esim/gb
+gb,United Kingdom,au:Optus,Optus (Australia),Optus Daily Roaming,AUD,35,23.16,2.63,Horizon eSIM,20.53,89,46.32,4.33,41.99,2026-12-14,https://esimcompare.co/best-esim/gb
+gb,United Kingdom,it:TIM,TIM (Italy),TIM in Viaggio Pass,EUR,19.99,21.64,2.63,Horizon eSIM,19.01,88,21.64,4.33,17.31,2026-12-14,https://esimcompare.co/best-esim/gb
+europe,Europe,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.97,Roamify,81.03,96,120,4.97,115.03,2026-12-14,https://esimcompare.co/best-esim/europe
+europe,Europe,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.97,Roamify,81.03,96,100,4.97,95.03,2026-12-14,https://esimcompare.co/best-esim/europe
+europe,Europe,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,2.97,Roamify,47.03,94,75,4.97,70.03,2026-12-14,https://esimcompare.co/best-esim/europe
+europe,Europe,uk:Vodafone,Vodafone (UK),8-day European Roaming pass,GBP,16,20.77,2.97,Roamify,17.8,86,27.26,4.97,22.29,2026-12-14,https://esimcompare.co/best-esim/europe
+europe,Europe,uk:EE,EE (UK),7-Day EU Pass,GBP,16.5,21.42,2.97,Roamify,18.45,86,38.95,4.97,33.98,2026-12-14,https://esimcompare.co/best-esim/europe
+europe,Europe,uk:Three,Three (UK),"Go Roam in Europe daily charge (automatic, 24 hours)",GBP,19.25,24.99,2.97,Roamify,22.02,88,49.98,4.97,45.01,2026-12-14,https://esimcompare.co/best-esim/europe
+europe,Europe,ca:Rogers,Rogers (Canada),"Europe Travel Pass, 7 days",CAD,55,38.57,2.97,Roamify,35.6,92,49.09,4.97,44.12,2026-12-14,https://esimcompare.co/best-esim/europe
+europe,Europe,ca:Bell,Bell (Canada),Europe 7-day Travel Pass,CAD,70,49.09,2.97,Roamify,46.12,94,52.6,4.97,47.63,2026-12-14,https://esimcompare.co/best-esim/europe
+europe,Europe,au:Telstra,Telstra (Australia),International Day Pass,AUD,70,46.32,2.97,Roamify,43.35,94,92.63,4.97,87.66,2026-12-14,https://esimcompare.co/best-esim/europe
+europe,Europe,au:Optus,Optus (Australia),Optus Daily Roaming,AUD,35,23.16,2.97,Roamify,20.19,87,46.32,4.97,41.35,2026-12-14,https://esimcompare.co/best-esim/europe
+th,Thailand,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.91,Corelinx,81.09,97,120,4.85,115.15,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.91,Corelinx,81.09,97,100,4.85,95.15,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,2.91,Corelinx,47.09,94,75,4.85,70.15,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,uk:Vodafone,Vodafone (UK),Zone D daily charge (automatic),GBP,56,72.7,2.91,Corelinx,69.79,96,145.4,4.85,140.55,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,2.91,Corelinx,36.04,93,64.91,4.85,60.06,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,2.91,Corelinx,34.74,92,75.3,4.85,70.45,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,2.91,Corelinx,69.79,96,145.4,4.85,140.55,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,de:Telekom,Telekom (Germany),SurfPass Thailand M (Travel & Surf Datenpass),EUR,15.95,17.27,2.91,Corelinx,14.36,83,17.27,4.85,12.42,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,de:Vodafone,Vodafone (Germany),EasyTravel Woche,EUR,21.99,23.81,2.91,Corelinx,20.9,88,47.62,4.85,42.77,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,2.91,Corelinx,45.78,94,81.15,4.85,76.3,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,ca:Rogers,Rogers (Canada),"Asia Travel Pass, 7 days",CAD,55,38.57,2.91,Corelinx,35.66,92,49.09,4.85,44.24,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,ca:Bell,Bell (Canada),Asia 14-day Travel Pass,CAD,75,52.6,2.91,Corelinx,49.69,94,52.6,4.85,47.75,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,au:Telstra,Telstra (Australia),International Day Pass,AUD,70,46.32,2.91,Corelinx,43.41,94,92.63,4.85,87.78,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,au:Optus,Optus (Australia),Optus Daily Roaming,AUD,35,23.16,2.91,Corelinx,20.25,87,46.32,4.85,41.47,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,2.91,Corelinx,29.54,91,37.88,4.85,33.03,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,es:Movistar,Movistar (Spain),Tarifa de roaming Zona 3 (pago por uso),EUR,61952,67075.43,2.91,Corelinx,67072.52,100,134150.86,4.85,134146.01,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,2.91,Corelinx,18.73,87,32.47,4.85,27.62,2026-12-14,https://esimcompare.co/best-esim/th
+th,Thailand,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: Thailand bundel 10 GB,EUR,9.99,10.82,2.91,Corelinx,7.91,73,10.82,4.85,5.97,2026-12-14,https://esimcompare.co/best-esim/th
+mx,Mexico,us:Verizon,Verizon (US),TravelPass,USD,42,42,5.1,Simvito,36.9,88,84,9.85,74.15,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,uk:Vodafone,Vodafone (UK),Zone C daily charge (automatic),GBP,56,72.7,5.1,Simvito,67.6,93,145.4,9.85,135.55,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,5.1,Simvito,33.85,87,64.91,9.85,55.06,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,18,23.37,5.1,Simvito,18.27,78,46.74,9.85,36.89,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,5.1,Simvito,67.6,93,145.4,9.85,135.55,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,de:Telekom,Telekom (Germany),SurfPass Mexiko M (Travel & Surf Datenpass),EUR,15.95,17.27,5.1,Simvito,12.17,70,32.21,9.85,22.36,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,de:Vodafone,Vodafone (Germany),ReisePaket World Woche,EUR,69.98,75.77,5.1,Simvito,70.67,93,113.65,9.85,103.8,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,5.1,Simvito,43.59,90,81.15,9.85,71.3,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,ca:Rogers,Rogers (Canada),"Caribbean & Mexico Travel Pass, 7 days",CAD,55,38.57,5.1,Simvito,33.47,87,49.09,9.85,39.24,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,ca:Bell,Bell (Canada),Caribbean and Mexico 14-day Travel Pass,CAD,70,49.09,5.1,Simvito,43.99,90,49.09,9.85,39.24,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,5.1,Simvito,27.35,84,37.88,9.85,28.03,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,es:Movistar,Movistar (Spain),Tarifa de roaming Zona 3 (pago por uso),EUR,61952,67075.43,5.1,Simvito,67070.33,100,134150.86,9.85,134141.01,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,5.1,Simvito,16.54,76,32.47,9.85,22.62,2026-12-14,https://esimcompare.co/best-esim/mx
+mx,Mexico,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: Mexico bundel 10 GB,EUR,19.99,21.64,5.1,Simvito,16.54,76,21.64,9.85,11.79,2026-12-14,https://esimcompare.co/best-esim/mx
+caribbean,Caribbean,us:AT&T,AT&T (US),International Day Pass,USD,84,84,21.76,Rewild,62.24,74,120,40.78,79.22,2026-12-14,https://esimcompare.co/best-esim/caribbean
+caribbean,Caribbean,us:Verizon,Verizon (US),TravelPass,USD,84,84,21.76,Rewild,62.24,74,168,40.78,127.22,2026-12-14,https://esimcompare.co/best-esim/caribbean
+do,Dominican Republic,us:AT&T,AT&T (US),International Day Pass,USD,84,84,7.45,Rewild,76.55,91,120,12.52,107.48,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,us:Verizon,Verizon (US),TravelPass,USD,84,84,7.45,Rewild,76.55,91,100,12.52,87.48,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,7.45,Rewild,42.55,85,75,12.52,62.48,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,7.45,Rewild,31.5,81,64.91,12.52,52.39,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,7.45,Rewild,30.2,80,75.3,12.52,62.78,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,7.45,Rewild,65.25,90,145.4,12.52,132.88,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,de:Telekom,Telekom (Germany),SurfPass karibische Inseln M (Travel & Surf Datenpass),EUR,15.95,17.27,7.45,Rewild,9.82,57,34.54,12.52,22.02,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,de:Vodafone,Vodafone (Germany),ReisePaket World Woche,EUR,69.98,75.77,7.45,Rewild,68.32,90,113.65,12.52,101.13,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,7.45,Rewild,41.24,85,81.15,12.52,68.63,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,ca:Rogers,Rogers (Canada),"Caribbean & Mexico Travel Pass, 7 days",CAD,55,38.57,7.45,Rewild,31.12,81,49.09,12.52,36.57,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,ca:Bell,Bell (Canada),Caribbean and Mexico 14-day Travel Pass,CAD,70,49.09,7.45,Rewild,41.64,85,49.09,12.52,36.57,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,7.45,Rewild,25,77,37.88,12.52,25.36,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,es:Movistar,Movistar (Spain),Tarifa de roaming Zona 3 (pago por uso),EUR,61952,67075.43,7.45,Rewild,67067.98,100,134150.86,12.52,134138.34,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,7.45,Rewild,14.19,66,32.47,12.52,19.95,2026-12-14,https://esimcompare.co/best-esim/do
+do,Dominican Republic,nl:KPN,KPN (Netherlands),KPN Data Only Bundel 2.000 MB,EUR,59.97,64.93,7.45,Rewild,57.48,89,108.22,12.52,95.7,2026-12-14,https://esimcompare.co/best-esim/do
+bs,Bahamas,us:AT&T,AT&T (US),International Day Pass,USD,84,84,15.64,Rewild,68.36,81,120,22.74,97.26,2026-12-14,https://esimcompare.co/best-esim/bs
+bs,Bahamas,us:Verizon,Verizon (US),TravelPass,USD,84,84,15.64,Rewild,68.36,81,100,22.74,77.26,2026-12-14,https://esimcompare.co/best-esim/bs
+bs,Bahamas,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,15.64,Rewild,34.36,69,75,22.74,52.26,2026-12-14,https://esimcompare.co/best-esim/bs
+bs,Bahamas,uk:EE,EE (UK),"Zone 3 24-Hour Pass / Zone 3 Daily Charge (£8 per day used, 500 MB)",GBP,56,72.7,15.64,Rewild,57.06,78,145.4,22.74,122.66,2026-12-14,https://esimcompare.co/best-esim/bs
+bs,Bahamas,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,15.64,Rewild,22.01,58,75.3,22.74,52.56,2026-12-14,https://esimcompare.co/best-esim/bs
+bs,Bahamas,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,15.64,Rewild,57.06,78,145.4,22.74,122.66,2026-12-14,https://esimcompare.co/best-esim/bs
+bs,Bahamas,ca:Rogers,Rogers (Canada),"Caribbean & Mexico Travel Pass, 7 days",CAD,55,38.57,15.64,Rewild,22.93,59,49.09,22.74,26.35,2026-12-14,https://esimcompare.co/best-esim/bs
+bs,Bahamas,ca:Bell,Bell (Canada),Caribbean and Mexico 14-day Travel Pass,CAD,70,49.09,15.64,Rewild,33.45,68,49.09,22.74,26.35,2026-12-14,https://esimcompare.co/best-esim/bs
+jm,Jamaica,us:AT&T,AT&T (US),International Day Pass,USD,84,84,15.64,Rewild,68.36,81,120,22.57,97.43,2026-12-14,https://esimcompare.co/best-esim/jm
+jm,Jamaica,us:Verizon,Verizon (US),TravelPass,USD,84,84,15.64,Rewild,68.36,81,100,22.57,77.43,2026-12-14,https://esimcompare.co/best-esim/jm
+jm,Jamaica,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,15.64,Rewild,34.36,69,75,22.57,52.43,2026-12-14,https://esimcompare.co/best-esim/jm
+jm,Jamaica,uk:EE,EE (UK),"Zone 3 24-Hour Pass / Zone 3 Daily Charge (£8 per day used, 500 MB)",GBP,56,72.7,15.64,Rewild,57.06,78,145.4,22.57,122.83,2026-12-14,https://esimcompare.co/best-esim/jm
+jm,Jamaica,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,15.64,Rewild,22.01,58,75.3,22.57,52.73,2026-12-14,https://esimcompare.co/best-esim/jm
+jm,Jamaica,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,15.64,Rewild,57.06,78,145.4,22.57,122.83,2026-12-14,https://esimcompare.co/best-esim/jm
+jm,Jamaica,ca:Rogers,Rogers (Canada),"Caribbean & Mexico Travel Pass, 7 days",CAD,55,38.57,15.64,Rewild,22.93,59,49.09,22.57,26.52,2026-12-14,https://esimcompare.co/best-esim/jm
+jm,Jamaica,ca:Bell,Bell (Canada),Caribbean and Mexico 14-day Travel Pass,CAD,70,49.09,15.64,Rewild,33.45,68,49.09,22.57,26.52,2026-12-14,https://esimcompare.co/best-esim/jm
+bb,Barbados,us:AT&T,AT&T (US),International Day Pass,USD,84,84,15.64,Rewild,68.36,81,120,26.73,93.27,2026-12-14,https://esimcompare.co/best-esim/bb
+bb,Barbados,us:Verizon,Verizon (US),TravelPass,USD,84,84,15.64,Rewild,68.36,81,100,26.73,73.27,2026-12-14,https://esimcompare.co/best-esim/bb
+bb,Barbados,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,15.64,Rewild,34.36,69,75,26.73,48.27,2026-12-14,https://esimcompare.co/best-esim/bb
+bb,Barbados,uk:EE,EE (UK),"Zone 3 24-Hour Pass / Zone 3 Daily Charge (£8 per day used, 500 MB)",GBP,56,72.7,15.64,Rewild,57.06,78,145.4,26.73,118.67,2026-12-14,https://esimcompare.co/best-esim/bb
+bb,Barbados,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,15.64,Rewild,22.01,58,75.3,26.73,48.57,2026-12-14,https://esimcompare.co/best-esim/bb
+bb,Barbados,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,15.64,Rewild,57.06,78,145.4,26.73,118.67,2026-12-14,https://esimcompare.co/best-esim/bb
+bb,Barbados,ca:Rogers,Rogers (Canada),"Caribbean & Mexico Travel Pass, 7 days",CAD,55,38.57,15.64,Rewild,22.93,59,49.09,26.73,22.36,2026-12-14,https://esimcompare.co/best-esim/bb
+bb,Barbados,ca:Bell,Bell (Canada),Caribbean and Mexico 14-day Travel Pass,CAD,70,49.09,15.64,Rewild,33.45,68,49.09,26.73,22.36,2026-12-14,https://esimcompare.co/best-esim/bb
+fr,France,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.52,Horizon eSIM,81.48,97,120,4.06,115.94,2026-12-14,https://esimcompare.co/best-esim/fr
+fr,France,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.52,Horizon eSIM,81.48,97,168,4.06,163.94,2026-12-14,https://esimcompare.co/best-esim/fr
+it,Italy,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.63,Horizon eSIM,81.37,97,120,4.37,115.63,2026-12-14,https://esimcompare.co/best-esim/it
+it,Italy,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.63,Horizon eSIM,81.37,97,168,4.37,163.63,2026-12-14,https://esimcompare.co/best-esim/it
+es,Spain,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.77,Rewild,81.23,97,120,4.29,115.71,2026-12-14,https://esimcompare.co/best-esim/es
+es,Spain,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.77,Rewild,81.23,97,168,4.29,163.71,2026-12-14,https://esimcompare.co/best-esim/es
+de,Germany,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.63,Horizon eSIM,81.37,97,120,4.16,115.84,2026-12-14,https://esimcompare.co/best-esim/de
+de,Germany,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.63,Horizon eSIM,81.37,97,168,4.16,163.84,2026-12-14,https://esimcompare.co/best-esim/de
+ca,Canada,us:Verizon,Verizon (US),TravelPass,USD,42,42,6.49,Simvito,35.51,85,84,8.99,75.01,2026-12-14,https://esimcompare.co/best-esim/ca
+ca,Canada,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,6.49,Simvito,32.46,83,64.91,8.99,55.92,2026-12-14,https://esimcompare.co/best-esim/ca
+ca,Canada,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,18,23.37,6.49,Simvito,16.88,72,46.74,8.99,37.75,2026-12-14,https://esimcompare.co/best-esim/ca
+ca,Canada,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,6.49,Simvito,66.21,91,145.4,8.99,136.41,2026-12-14,https://esimcompare.co/best-esim/ca
+ca,Canada,fr:Orange,Orange (France),"Pass USA/Canada Internet illimité, 3 jours",EUR,29.97,32.45,6.49,Simvito,25.96,80,37.88,8.99,28.89,2026-12-14,https://esimcompare.co/best-esim/ca
+au,Australia,us:AT&T,AT&T (US),International Day Pass,USD,84,84,3.2,Simvito,80.8,96,120,4.33,115.67,2026-12-14,https://esimcompare.co/best-esim/au
+au,Australia,us:Verizon,Verizon (US),TravelPass,USD,84,84,3.2,Simvito,80.8,96,100,4.33,95.67,2026-12-14,https://esimcompare.co/best-esim/au
+au,Australia,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,3.2,Simvito,46.8,94,75,4.33,70.67,2026-12-14,https://esimcompare.co/best-esim/au
+au,Australia,uk:Vodafone,Vodafone (UK),Zone C daily charge (automatic),GBP,56,72.7,3.2,Simvito,69.5,96,145.4,4.33,141.07,2026-12-14,https://esimcompare.co/best-esim/au
+au,Australia,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,3.2,Simvito,35.75,92,64.91,4.33,60.58,2026-12-14,https://esimcompare.co/best-esim/au
+au,Australia,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,18,23.37,3.2,Simvito,20.17,86,46.74,4.33,42.41,2026-12-14,https://esimcompare.co/best-esim/au
+au,Australia,uk:Three,Three (UK),"Go Roam Around the World daily charge (automatic, 24 hours)",GBP,56,72.7,3.2,Simvito,69.5,96,145.4,4.33,141.07,2026-12-14,https://esimcompare.co/best-esim/au
+au,Australia,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,3.2,Simvito,18.44,85,32.47,4.33,28.14,2026-12-14,https://esimcompare.co/best-esim/au
+tr,Türkiye,us:AT&T,AT&T (US),International Day Pass,USD,84,84,1.99,Yatelo,82.01,98,120,3.37,116.63,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,us:Verizon,Verizon (US),TravelPass,USD,84,84,1.99,Yatelo,82.01,98,100,3.37,96.63,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,1.99,Yatelo,48.01,96,75,3.37,71.63,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,uk:Vodafone,Vodafone (UK),Zone C daily charge (automatic),GBP,56,72.7,1.99,Yatelo,70.71,97,145.4,3.37,142.03,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,1.99,Yatelo,36.96,95,64.91,3.37,61.54,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,1.99,Yatelo,35.66,95,75.3,3.37,71.93,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,1.99,Yatelo,70.71,97,145.4,3.37,142.03,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,de:Telekom,Telekom (Germany),SurfPass Türkei M (Travel & Surf Datenpass),EUR,15.95,17.27,1.99,Yatelo,15.28,88,17.27,3.37,13.9,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,de:Vodafone,Vodafone (Germany),EasyTravel Woche,EUR,21.99,23.81,1.99,Yatelo,21.82,92,47.62,3.37,44.25,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,1.99,Yatelo,46.7,96,81.15,3.37,77.78,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,1.99,Yatelo,30.46,94,37.88,3.37,34.51,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,es:Movistar,Movistar (Spain),Tarifa de roaming Zona 2 (pago por uso),EUR,61952,67075.43,1.99,Yatelo,67073.44,100,134150.86,3.37,134147.49,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,1.99,Yatelo,19.65,91,32.47,3.37,29.1,2026-12-14,https://esimcompare.co/best-esim/tr
+tr,Türkiye,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: Turkije bundel 15 GB,EUR,24.99,27.06,1.99,Yatelo,25.07,93,27.06,3.37,23.69,2026-12-14,https://esimcompare.co/best-esim/tr
+ae,United Arab Emirates,us:AT&T,AT&T (US),International Day Pass,USD,84,84,6.3,Simvito,77.7,93,120,10.49,109.51,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,us:Verizon,Verizon (US),TravelPass,USD,84,84,6.3,Simvito,77.7,93,100,10.49,89.51,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,us:T-Mobile,T-Mobile (US),International Pass 10 Day (15GB),USD,50,50,6.3,Simvito,43.7,87,75,10.49,64.51,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,uk:Vodafone,Vodafone (UK),Zone D daily charge (automatic),GBP,56,72.7,6.3,Simvito,66.4,91,145.4,10.49,134.91,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,6.3,Simvito,32.65,84,64.91,10.49,54.42,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,6.3,Simvito,31.35,83,75.3,10.49,64.81,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,6.3,Simvito,66.4,91,145.4,10.49,134.91,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,de:Telekom,Telekom (Germany),SurfPass Vereinigte Arabische Emirate M (Travel & Surf Datenpass),EUR,15.95,17.27,6.3,Simvito,10.97,64,34.54,10.49,24.05,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,de:Vodafone,Vodafone (Germany),ReisePaket World Woche,EUR,69.98,75.77,6.3,Simvito,69.47,92,113.65,10.49,103.16,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,6.3,Simvito,42.39,87,81.15,10.49,70.66,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,6.3,Simvito,26.15,81,37.88,10.49,27.39,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,es:Movistar,Movistar (Spain),Tarifa de roaming Zona 3 (pago por uso),EUR,61952,67075.43,6.3,Simvito,67069.13,100,134150.86,10.49,134140.37,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,6.3,Simvito,15.34,71,32.47,10.49,21.98,2026-12-14,https://esimcompare.co/best-esim/ae
+ae,United Arab Emirates,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: Verenigd Arabische Emiraten bundel 6 GB,EUR,24.99,27.06,6.3,Simvito,20.76,77,54.11,10.49,43.62,2026-12-14,https://esimcompare.co/best-esim/ae
+sg,Singapore,us:AT&T,AT&T (US),International Day Pass,USD,84,84,1.96,Corelinx,82.04,98,120,3.24,116.76,2026-12-14,https://esimcompare.co/best-esim/sg
+sg,Singapore,us:Verizon,Verizon (US),TravelPass,USD,84,84,1.96,Corelinx,82.04,98,168,3.24,164.76,2026-12-14,https://esimcompare.co/best-esim/sg
+sg,Singapore,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,1.96,Corelinx,36.99,95,64.91,3.24,61.67,2026-12-14,https://esimcompare.co/best-esim/sg
+sg,Singapore,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,1.96,Corelinx,35.69,95,75.3,3.24,72.06,2026-12-14,https://esimcompare.co/best-esim/sg
+sg,Singapore,uk:Three,Three (UK),"Go Roam Around the World daily charge (automatic, 24 hours)",GBP,56,72.7,1.96,Corelinx,70.74,97,145.4,3.24,142.16,2026-12-14,https://esimcompare.co/best-esim/sg
+sg,Singapore,au:Telstra,Telstra (Australia),International Day Pass,AUD,70,46.32,1.96,Corelinx,44.36,96,92.63,3.24,89.39,2026-12-14,https://esimcompare.co/best-esim/sg
+sg,Singapore,au:Optus,Optus (Australia),Optus Daily Roaming,AUD,35,23.16,1.96,Corelinx,21.2,92,46.32,3.24,43.08,2026-12-14,https://esimcompare.co/best-esim/sg
+kr,South Korea,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.8,Billion Connect,81.2,97,120,4.4,115.6,2026-12-14,https://esimcompare.co/best-esim/kr
+kr,South Korea,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.8,Billion Connect,81.2,97,168,4.4,163.6,2026-12-14,https://esimcompare.co/best-esim/kr
+id,Indonesia,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.9,Billion Connect,81.1,97,120,4.99,115.01,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.9,Billion Connect,81.1,97,168,4.99,163.01,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,2.9,Billion Connect,36.05,93,64.91,4.99,59.92,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,2.9,Billion Connect,34.75,92,75.3,4.99,70.31,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,uk:Three,Three (UK),"Go Roam Around the World daily charge (automatic, 24 hours)",GBP,56,72.7,2.9,Billion Connect,69.8,96,145.4,4.99,140.41,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,de:Telekom,Telekom (Germany),SurfPass Indonesien M (Travel & Surf Datenpass),EUR,15.95,17.27,2.9,Billion Connect,14.37,83,17.27,4.99,12.28,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,de:Vodafone,Vodafone (Germany),EasyTravel Woche,EUR,21.99,23.81,2.9,Billion Connect,20.91,88,47.62,4.99,42.63,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,2.9,Billion Connect,45.79,94,81.15,4.99,76.16,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,au:Telstra,Telstra (Australia),International Day Pass,AUD,70,46.32,2.9,Billion Connect,43.42,94,92.63,4.99,87.64,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,au:Optus,Optus (Australia),Optus Daily Roaming,AUD,35,23.16,2.9,Billion Connect,20.26,87,46.32,4.99,41.33,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,2.9,Billion Connect,29.55,91,37.88,4.99,32.89,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,es:Movistar,Movistar (Spain),Tarifa de roaming Zona 3 (pago por uso),EUR,61952,67075.43,2.9,Billion Connect,67072.53,100,134150.86,4.99,134145.87,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,2.9,Billion Connect,18.74,87,32.47,4.99,27.48,2026-12-14,https://esimcompare.co/best-esim/id
+id,Indonesia,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: Indonesië bundel 10 GB,EUR,19.99,21.64,2.9,Billion Connect,18.74,87,21.64,4.99,16.65,2026-12-14,https://esimcompare.co/best-esim/id
+vn,Vietnam,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.47,Roamify,81.53,97,120,3.77,116.23,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.47,Roamify,81.53,97,168,3.77,164.23,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,2.47,Roamify,36.48,94,64.91,3.77,61.14,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,uk:O2,O2 (UK),Data Roaming Bolt On 1GB,GBP,325,421.92,2.47,Roamify,419.45,99,843.83,3.77,840.06,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,uk:Three,Three (UK),"Go Roam Around the World daily charge (automatic, 24 hours)",GBP,56,72.7,2.47,Roamify,70.23,97,145.4,3.77,141.63,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,de:Telekom,Telekom (Germany),SurfPass Vietnam M (Travel & Surf Datenpass),EUR,15.95,17.27,2.47,Roamify,14.8,86,17.27,3.77,13.5,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,de:Vodafone,Vodafone (Germany),ReisePaket World Woche,EUR,69.98,75.77,2.47,Roamify,73.3,97,113.65,3.77,109.88,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,2.47,Roamify,46.22,95,81.15,3.77,77.38,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,au:Telstra,Telstra (Australia),International Day Pass,AUD,70,46.32,2.47,Roamify,43.85,95,92.63,3.77,88.86,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,au:Optus,Optus (Australia),Optus Daily Roaming,AUD,35,23.16,2.47,Roamify,20.69,89,46.32,3.77,42.55,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,2.47,Roamify,29.98,92,37.88,3.77,34.11,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,2.47,Roamify,19.17,89,32.47,3.77,28.7,2026-12-14,https://esimcompare.co/best-esim/vn
+vn,Vietnam,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: Vietnam bundel 10 GB,EUR,14.99,16.23,2.47,Roamify,13.76,85,16.23,3.77,12.46,2026-12-14,https://esimcompare.co/best-esim/vn
+pt,Portugal,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.77,Rewild,81.23,97,120,4.49,115.51,2026-12-14,https://esimcompare.co/best-esim/pt
+pt,Portugal,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.77,Rewild,81.23,97,168,4.49,163.51,2026-12-14,https://esimcompare.co/best-esim/pt
+gr,Greece,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.77,Rewild,81.23,97,120,4.28,115.72,2026-12-14,https://esimcompare.co/best-esim/gr
+gr,Greece,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.77,Rewild,81.23,97,168,4.28,163.72,2026-12-14,https://esimcompare.co/best-esim/gr
+ch,Switzerland,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.92,Horizon eSIM,81.08,97,120,4.49,115.51,2026-12-14,https://esimcompare.co/best-esim/ch
+ch,Switzerland,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.92,Horizon eSIM,81.08,97,168,4.49,163.51,2026-12-14,https://esimcompare.co/best-esim/ch
+ch,Switzerland,de:Vodafone,Vodafone (Germany),EasyTravel Woche,EUR,21.99,23.81,2.92,Horizon eSIM,20.89,88,47.62,4.49,43.13,2026-12-14,https://esimcompare.co/best-esim/ch
+ch,Switzerland,de:O2,O2 (Germany),Roaming Plus 1 Monat Schweiz,EUR,19.98,21.63,2.92,Horizon eSIM,18.71,87,43.26,4.49,38.77,2026-12-14,https://esimcompare.co/best-esim/ch
+ch,Switzerland,it:TIM,TIM (Italy),TIM Opzione Svizzera,EUR,5,5.41,2.92,Horizon eSIM,2.49,46,10.82,4.49,6.33,2026-12-14,https://esimcompare.co/best-esim/ch
+nl,Netherlands,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.77,Rewild,81.23,97,120,4.49,115.51,2026-12-14,https://esimcompare.co/best-esim/nl
+nl,Netherlands,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.77,Rewild,81.23,97,168,4.49,163.51,2026-12-14,https://esimcompare.co/best-esim/nl
+br,Brazil,us:AT&T,AT&T (US),International Day Pass,USD,84,84,4.77,Yatelo,79.23,94,120,11.15,108.85,2026-12-14,https://esimcompare.co/best-esim/br
+br,Brazil,us:Verizon,Verizon (US),TravelPass,USD,84,84,4.77,Yatelo,79.23,94,168,11.15,156.85,2026-12-14,https://esimcompare.co/best-esim/br
+br,Brazil,uk:EE,EE (UK),"Zone 3 24-Hour Pass / Zone 3 Daily Charge (£8 per day used, 500 MB)",GBP,56,72.7,4.77,Yatelo,67.93,93,145.4,11.15,134.25,2026-12-14,https://esimcompare.co/best-esim/br
+br,Brazil,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,4.77,Yatelo,32.88,87,75.3,11.15,64.15,2026-12-14,https://esimcompare.co/best-esim/br
+br,Brazil,uk:Three,Three (UK),"Go Roam Around the World daily charge (automatic, 24 hours)",GBP,56,72.7,4.77,Yatelo,67.93,93,145.4,11.15,134.25,2026-12-14,https://esimcompare.co/best-esim/br
+br,Brazil,es:Movistar,Movistar (Spain),Tarifa de roaming Zona 3 (pago por uso),EUR,61952,67075.43,4.77,Yatelo,67070.66,100,134150.86,11.15,134139.71,2026-12-14,https://esimcompare.co/best-esim/br
+br,Brazil,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,4.77,Yatelo,16.87,78,32.47,11.15,21.32,2026-12-14,https://esimcompare.co/best-esim/br
+eg,Egypt,us:AT&T,AT&T (US),International Day Pass,USD,84,84,4.47,Roamify,79.53,95,120,7.56,112.44,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,us:Verizon,Verizon (US),TravelPass,USD,84,84,4.47,Roamify,79.53,95,168,7.56,160.44,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,uk:Vodafone,Vodafone (UK),Zone D daily charge (automatic),GBP,56,72.7,4.47,Roamify,68.23,94,145.4,7.56,137.84,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,uk:EE,EE (UK),7-Day Zone 2 Pass,GBP,40,51.93,4.47,Roamify,47.46,91,77.89,7.56,70.33,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,4.47,Roamify,33.18,88,75.3,7.56,67.74,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,4.47,Roamify,68.23,94,145.4,7.56,137.84,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,de:Telekom,Telekom (Germany),SurfPass Ägypten M (Travel & Surf Datenpass),EUR,15.95,17.27,4.47,Roamify,12.8,74,34.54,7.56,26.98,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,de:Vodafone,Vodafone (Germany),ReisePaket World Woche,EUR,69.98,75.77,4.47,Roamify,71.3,94,113.65,7.56,106.09,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,4.47,Roamify,44.22,91,81.15,7.56,73.59,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,4.47,Roamify,27.98,86,37.88,7.56,30.32,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,es:Movistar,Movistar (Spain),Tarifa de roaming Zona 3 (pago por uso),EUR,61952,67075.43,4.47,Roamify,67070.96,100,134150.86,7.56,134143.3,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,4.47,Roamify,17.17,79,32.47,7.56,24.91,2026-12-14,https://esimcompare.co/best-esim/eg
+eg,Egypt,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: Egypte bundel 8 GB,EUR,24.99,27.06,4.47,Roamify,22.59,83,48.69,7.56,41.13,2026-12-14,https://esimcompare.co/best-esim/eg
+ma,Morocco,us:AT&T,AT&T (US),International Day Pass,USD,84,84,5.45,Simvito,78.55,94,120,9.05,110.95,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,us:Verizon,Verizon (US),TravelPass,USD,84,84,5.45,Simvito,78.55,94,168,9.05,158.95,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,uk:Vodafone,Vodafone (UK),Zone D daily charge (automatic),GBP,56,72.7,5.45,Simvito,67.25,93,145.4,9.05,136.35,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,uk:EE,EE (UK),7-Day Zone 2 Pass,GBP,40,51.93,5.45,Simvito,46.48,90,77.89,9.05,68.84,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,uk:O2,O2 (UK),Data Roaming Bolt On 1GB,GBP,325,421.92,5.45,Simvito,416.47,99,843.83,9.05,834.78,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,5.45,Simvito,67.25,93,145.4,9.05,136.35,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,de:Telekom,Telekom (Germany),SurfPass L Ländergruppe 3 (Travel & Surf Datenpass),EUR,29.95,32.43,5.45,Simvito,26.98,83,64.85,9.05,55.8,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,de:Vodafone,Vodafone (Germany),ReisePaket World Woche,EUR,69.98,75.77,5.45,Simvito,70.32,93,113.65,9.05,104.6,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,5.45,Simvito,43.24,89,81.15,9.05,72.1,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,5.45,Simvito,27,83,37.88,9.05,28.83,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,es:Movistar,Movistar (Spain),Tarifa de roaming Zona 2 (pago por uso),EUR,61952,67075.43,5.45,Simvito,67069.98,100,134150.86,9.05,134141.81,2026-12-14,https://esimcompare.co/best-esim/ma
+ma,Morocco,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: Marokko bundel 6 GB,EUR,24.99,27.06,5.45,Simvito,21.61,80,54.11,9.05,45.06,2026-12-14,https://esimcompare.co/best-esim/ma
+za,South Africa,us:AT&T,AT&T (US),International Day Pass,USD,84,84,6.84,Rewild,77.16,92,120,11.83,108.17,2026-12-14,https://esimcompare.co/best-esim/za
+za,South Africa,us:Verizon,Verizon (US),TravelPass,USD,84,84,6.84,Rewild,77.16,92,168,11.83,156.17,2026-12-14,https://esimcompare.co/best-esim/za
+za,South Africa,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,6.84,Rewild,32.11,82,64.91,11.83,53.08,2026-12-14,https://esimcompare.co/best-esim/za
+za,South Africa,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,29,37.65,6.84,Rewild,30.81,82,75.3,11.83,63.47,2026-12-14,https://esimcompare.co/best-esim/za
+za,South Africa,uk:Three,Three (UK),"Go Roam Around the World Extra daily charge (automatic, 24 hours)",GBP,56,72.7,6.84,Rewild,65.86,91,145.4,11.83,133.57,2026-12-14,https://esimcompare.co/best-esim/za
+za,South Africa,de:Telekom,Telekom (Germany),SurfPass Südafrika M (Travel & Surf Datenpass),EUR,15.95,17.27,6.84,Rewild,10.43,60,34.54,11.83,22.71,2026-12-14,https://esimcompare.co/best-esim/za
+za,South Africa,de:Vodafone,Vodafone (Germany),ReisePaket World Woche,EUR,69.98,75.77,6.84,Rewild,68.93,91,113.65,11.83,101.82,2026-12-14,https://esimcompare.co/best-esim/za
+za,South Africa,de:O2,O2 (Germany),Roaming Plus World (Pack),EUR,44.97,48.69,6.84,Rewild,41.85,86,81.15,11.83,69.32,2026-12-14,https://esimcompare.co/best-esim/za
+za,South Africa,fr:Orange,Orange (France),"Pass Voyage 1 Internet illimité, 3 jours",EUR,29.97,32.45,6.84,Rewild,25.61,79,37.88,11.83,26.05,2026-12-14,https://esimcompare.co/best-esim/za
+za,South Africa,it:TIM,TIM (Italy),TIM in Viaggio Pass MONDO Small,EUR,19.99,21.64,6.84,Rewild,14.8,68,32.47,11.83,20.64,2026-12-14,https://esimcompare.co/best-esim/za
+za,South Africa,nl:KPN,KPN (Netherlands),KPN BuitenlandBundel: Zuid Afrika bundel 8 GB,EUR,24.99,27.06,6.84,Rewild,20.22,75,48.69,11.83,36.86,2026-12-14,https://esimcompare.co/best-esim/za
+nz,New Zealand,us:AT&T,AT&T (US),International Day Pass,USD,84,84,4.16,Horizon eSIM,79.84,95,120,6.47,113.53,2026-12-14,https://esimcompare.co/best-esim/nz
+nz,New Zealand,us:Verizon,Verizon (US),TravelPass,USD,84,84,4.16,Horizon eSIM,79.84,95,168,6.47,161.53,2026-12-14,https://esimcompare.co/best-esim/nz
+nz,New Zealand,uk:EE,EE (UK),7-Day Zone 1 Pass,GBP,30,38.95,4.16,Horizon eSIM,34.79,89,64.91,6.47,58.44,2026-12-14,https://esimcompare.co/best-esim/nz
+nz,New Zealand,uk:O2,O2 (UK),Data Roaming Bolt On 5GB,GBP,18,23.37,4.16,Horizon eSIM,19.21,82,46.74,6.47,40.27,2026-12-14,https://esimcompare.co/best-esim/nz
+nz,New Zealand,uk:Three,Three (UK),"Go Roam Around the World daily charge (automatic, 24 hours)",GBP,56,72.7,4.16,Horizon eSIM,68.54,94,145.4,6.47,138.93,2026-12-14,https://esimcompare.co/best-esim/nz
+nz,New Zealand,au:Telstra,Telstra (Australia),International Day Pass,AUD,35,23.16,4.16,Horizon eSIM,19,82,46.32,6.47,39.85,2026-12-14,https://esimcompare.co/best-esim/nz
+nz,New Zealand,au:Optus,Optus (Australia),Optus Daily Roaming,AUD,35,23.16,4.16,Horizon eSIM,19,82,46.32,6.47,39.85,2026-12-14,https://esimcompare.co/best-esim/nz
+ie,Ireland,us:AT&T,AT&T (US),International Day Pass,USD,84,84,2.77,Rewild,81.23,97,120,4.49,115.51,2026-12-14,https://esimcompare.co/best-esim/ie
+ie,Ireland,us:Verizon,Verizon (US),TravelPass,USD,84,84,2.77,Rewild,81.23,97,168,4.49,163.51,2026-12-14,https://esimcompare.co/best-esim/ie

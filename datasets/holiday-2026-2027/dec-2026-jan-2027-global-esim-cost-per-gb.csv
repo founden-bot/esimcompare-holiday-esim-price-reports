@@ -1,0 +1,219 @@
+slug,country,region,providers_count,plans_count,cheapest_5gb_7d_usd,cheapest_5gb_7d_provider,cheapest_5gb_7d_data,cheapest_5gb_7d_days,best_price_per_gb_usd,best_price_per_gb_provider,median_price_per_gb_usd,cheapest_unlimited_7d_usd,cheapest_unlimited_7d_provider,checked_date,source_url
+sg,Singapore,Asia,81,1123,1.96,Corelinx,5 GB,7,0.04,Roamify,1,5.45,Simvito,2026-12-10,https://esimcompare.co/best-esim/sg
+tr,Türkiye,Middle East & Caucasus,80,1166,1.99,Yatelo,5 GB,30,0.23,Rewild,0.93,7.9,eSIMX,2026-12-10,https://esimcompare.co/best-esim/tr
+my,Malaysia,Asia,80,1143,2.26,Corelinx,5 GB,7,0.09,Roamify,0.94,6.35,Simvito,2026-12-10,https://esimcompare.co/best-esim/my
+vn,Vietnam,Asia,79,1005,2.47,Roamify,5 GB,15,0.06,Roamify,1.11,4.89,shibaSIM,2026-12-11,https://esimcompare.co/best-esim/vn
+bl,Saint Barthélemy,Caribbean,63,609,2.49,Yatelo,5 GB,30,0.34,Simvito,1.45,10.65,Simvito,2026-12-10,https://esimcompare.co/best-esim/bl
+mf,Saint Martin,Caribbean,59,570,2.49,Yatelo,5 GB,30,0.34,Simvito,1.39,10.65,Simvito,2026-12-10,https://esimcompare.co/best-esim/mf
+mq,Martinique,Caribbean,64,603,2.49,Yatelo,5 GB,30,0.34,Simvito,1.44,10.65,Simvito,2026-12-10,https://esimcompare.co/best-esim/mq
+sm,San Marino,Europe,49,432,2.49,Yatelo,5 GB,30,0.36,Roamify,1.22,11.14,Corelinx,2026-12-10,https://esimcompare.co/best-esim/sm
+va,Vatican City,Europe,53,606,2.49,Yatelo,5 GB,30,0.31,Simvito,1.19,9.7,Simvito,2026-12-10,https://esimcompare.co/best-esim/va
+fr,France,Europe,79,1010,2.52,Horizon eSIM,5 GB,30,0.3,Simvito,1.14,8.75,Corelinx,2026-12-10,https://esimcompare.co/best-esim/fr
+ua,Ukraine,Europe,73,800,2.59,Horizon eSIM,5 GB,30,0.31,Simvito,1.3,9.49,CloudOn,2026-12-10,https://esimcompare.co/best-esim/ua
+de,Germany,Europe,79,970,2.63,Horizon eSIM,5 GB,30,0.31,Simvito,1.1,8.9,Simvito,2026-12-10,https://esimcompare.co/best-esim/de
+gb,United Kingdom,Europe,79,969,2.63,Horizon eSIM,5 GB,30,0.12,Roamify,1.16,8.9,Simvito,2026-12-10,https://esimcompare.co/best-esim/gb
+it,Italy,Europe,79,944,2.63,Horizon eSIM,5 GB,30,0.31,Simvito,1.15,8.65,Simvito,2026-12-10,https://esimcompare.co/best-esim/it
+ro,Romania,Europe,78,893,2.74,Simvito,5 GB,15,0.31,Simvito,1.25,8.65,Simvito,2026-12-10,https://esimcompare.co/best-esim/ro
+at,Austria,Europe,77,900,2.77,Rewild,5 GB,30,0.31,Simvito,1.1,6.99,CloudOn,2026-12-11,https://esimcompare.co/best-esim/at
+be,Belgium,Europe,77,903,2.77,Rewild,5 GB,30,0.31,Simvito,1.16,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/be
+bg,Bulgaria,Europe,78,936,2.77,Rewild,5 GB,30,0.31,Simvito,1.15,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/bg
+cy,Cyprus,Europe,78,905,2.77,Rewild,5 GB,30,0.31,Simvito,1.2,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/cy
+cz,Czechia,Europe,78,897,2.77,Rewild,5 GB,30,0.31,Simvito,1.2,8.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/cz
+dk,Denmark,Europe,78,901,2.77,Rewild,5 GB,30,0.31,Simvito,1.19,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/dk
+ee,Estonia,Europe,78,919,2.77,Rewild,5 GB,30,0.33,Simvito,1.2,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/ee
+es,Spain,Europe,78,927,2.77,Rewild,5 GB,30,0.31,Simvito,1.1,8.9,Simvito,2026-12-11,https://esimcompare.co/best-esim/es
+fi,Finland,Europe,78,898,2.77,Rewild,5 GB,30,0.31,Simvito,1.2,8.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/fi
+gr,Greece,Europe,78,985,2.77,Rewild,5 GB,30,0.31,Simvito,1.17,8.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/gr
+hr,Croatia,Europe,78,899,2.77,Rewild,5 GB,30,0.31,Simvito,1.2,8.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/hr
+hu,Hungary,Europe,78,924,2.77,Rewild,5 GB,30,0.31,Simvito,1.16,8.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/hu
+ie,Ireland,Europe,78,941,2.77,Rewild,5 GB,30,0.31,Simvito,1.2,8.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/ie
+li,Liechtenstein,Europe,76,853,2.77,Rewild,5 GB,30,0.31,Simvito,1.19,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/li
+lt,Lithuania,Europe,78,896,2.77,Rewild,5 GB,30,0.33,Simvito,1.25,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/lt
+lu,Luxembourg,Europe,78,892,2.77,Rewild,5 GB,30,0.31,Simvito,1.23,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/lu
+nl,Netherlands,Europe,77,949,2.77,Rewild,5 GB,30,0.31,Simvito,1.15,8.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/nl
+no,Norway,Europe,77,911,2.77,Rewild,5 GB,30,0.31,Simvito,1.19,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/no
+pl,Poland,Europe,79,909,2.77,Rewild,5 GB,30,0.31,Simvito,1.17,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/pl
+pt,Portugal,Europe,78,936,2.77,Rewild,5 GB,30,0.3,Simvito,1.08,8.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/pt
+se,Sweden,Europe,77,897,2.77,Rewild,5 GB,30,0.31,Simvito,1.19,8.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/se
+si,Slovenia,Europe,77,881,2.77,Rewild,5 GB,30,0.31,Simvito,1.2,8.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/si
+sk,Slovakia,Europe,77,888,2.77,Rewild,5 GB,30,0.31,Simvito,1.17,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/sk
+kr,South Korea,Asia,81,1097,2.8,Billion Connect,5 GB,7,0.06,Roamify,1.2,8,Billion Connect,2026-12-10,https://esimcompare.co/best-esim/kr
+lv,Latvia,Europe,78,903,2.86,Horizon eSIM,5 GB,7,0.34,Simvito,1.23,8.99,CloudOn,2026-12-10,https://esimcompare.co/best-esim/lv
+md,Moldova,Europe,76,807,2.9,Rewild,5 GB,30,0.31,Simvito,1.3,8.99,Seyyah Mobile,2026-12-11,https://esimcompare.co/best-esim/md
+id,Indonesia,Asia,78,1093,2.9,Billion Connect,5 GB,7,0.04,Roamify,1.15,9.8,eSIMX,2026-12-10,https://esimcompare.co/best-esim/id
+th,Thailand,Asia,80,1078,2.91,Corelinx,5 GB,7,0.04,Roamify,1.07,9,Yatelo,2026-12-10,https://esimcompare.co/best-esim/th
+ch,Switzerland,Europe,79,971,2.92,Horizon eSIM,5 GB,30,0.31,Simvito,1.18,8.65,Simvito,2026-12-10,https://esimcompare.co/best-esim/ch
+il,Israel,Middle East & Caucasus,75,841,2.97,Roamify,5 GB,15,0.44,Siima,1.47,11.8,eSIMX,2026-12-11,https://esimcompare.co/best-esim/il
+is,Iceland,Europe,76,908,2.97,Roamify,5 GB,15,0.33,Simvito,1.2,7.99,CloudOn,2026-12-11,https://esimcompare.co/best-esim/is
+mt,Malta,Europe,78,864,2.97,Roamify,5 GB,15,0.31,Simvito,1.25,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/mt
+hk,Hong Kong,Asia,78,1045,2.99,Yatelo,5 GB,30,0.04,Roamify,1.19,5.89,shibaSIM,2026-12-10,https://esimcompare.co/best-esim/hk
+je,Jersey,Europe,67,616,2.99,Yatelo,5 GB,30,0.4,BambooSIM,1.82,15.3,Simvito,2026-12-10,https://esimcompare.co/best-esim/je
+mo,Macau,Asia,73,925,2.99,Yatelo,5 GB,30,0.31,Simvito,1.25,9.15,Simvito,2026-12-10,https://esimcompare.co/best-esim/mo
+ph,Philippines,Asia,79,1102,3,Simvito,5 GB,7,0.35,Simvito,1.46,10.2,Simvito,2026-12-10,https://esimcompare.co/best-esim/ph
+us,United States,North & Central America,81,1304,3.12,Simvito,5 GB,7,0.06,Roamify,1.33,9.83,Billion Connect,2026-12-10,https://esimcompare.co/best-esim/us
+gp,Guadeloupe,Caribbean,74,669,3.14,Rewild,5 GB,30,0.38,Simvito,1.58,10.65,Simvito,2026-12-11,https://esimcompare.co/best-esim/gp
+au,Australia,Oceania,79,1156,3.2,Simvito,5 GB,15,0.33,Simvito,1.17,8.8,eSIMX,2026-12-10,https://esimcompare.co/best-esim/au
+tw,Taiwan,Asia,52,788,3.23,Corelinx,5 GB,7,0.32,eSIM Lounge,1.2,10,eSIMX,2026-12-10,https://esimcompare.co/best-esim/tw
+re,Réunion,Africa,74,758,3.3,Rewild,5 GB,30,0.31,Simvito,1.55,7.9,eSIMX,2026-12-11,https://esimcompare.co/best-esim/re
+kg,Kyrgyzstan,Asia,75,765,3.35,Horizon eSIM,5 GB,30,0.45,Roamify,1.56,11.99,SimOwl,2026-12-10,https://esimcompare.co/best-esim/kg
+gi,Gibraltar,Europe,74,672,3.35,Simvito,5 GB,30,0.4,BambooSIM,1.92,15.99,Telroo,2026-12-10,https://esimcompare.co/best-esim/gi
+rs,Serbia,Europe,76,819,3.38,Horizon eSIM,5 GB,30,0.45,Roamify,1.66,10.8,eSIMX,2026-12-10,https://esimcompare.co/best-esim/rs
+al,Albania,Europe,76,926,3.44,Horizon eSIM,5 GB,30,0.36,Simvito,1.55,10.8,eSIMX,2026-12-10,https://esimcompare.co/best-esim/al
+jp,Japan,Asia,82,1279,3.45,Simvito,5 GB,30,0.09,Roamify,1.14,6.49,Travel eSIM,2026-12-10,https://esimcompare.co/best-esim/jp
+pk,Pakistan,Asia,73,794,3.47,Roamify,5 GB,30,0.49,Roamify,1.58,13.8,eSIMX,2026-12-11,https://esimcompare.co/best-esim/pk
+uz,Uzbekistan,Asia,75,816,3.5,Horizon eSIM,5 GB,30,0.45,Roamify,1.5,11.49,SimOwl,2026-12-10,https://esimcompare.co/best-esim/uz
+cn,China,Asia,80,1113,3.53,Corelinx,5 GB,7,0.33,shibaSIM,1.33,10.25,Simvito,2026-12-10,https://esimcompare.co/best-esim/cn
+gf,French Guiana,South America,72,683,3.81,Rewild,5 GB,30,0.54,CloudOn,1.5,11.14,Corelinx,2026-12-11,https://esimcompare.co/best-esim/gf
+kz,Kazakhstan,Asia,74,817,3.81,Rewild,5 GB,30,0.45,Roamify,1.54,13.8,eSIMX,2026-12-11,https://esimcompare.co/best-esim/kz
+me,Montenegro,Europe,74,778,3.82,Horizon eSIM,5 GB,30,0.42,CloudOn,1.6,10.8,eSIMX,2026-12-10,https://esimcompare.co/best-esim/me
+tn,Tunisia,Africa,75,825,3.89,Yatelo,5 GB,30,0.45,Roamify,1.9,14.49,CloudOn,2026-12-10,https://esimcompare.co/best-esim/tn
+ge,Georgia,Middle East & Caucasus,77,814,3.93,Horizon eSIM,5 GB,30,0.37,Roamify,1.76,13.8,eSIMX,2026-12-10,https://esimcompare.co/best-esim/ge
+dz,Algeria,Africa,78,853,3.97,Rewild,5 GB,30,0.45,Simvito,1.93,20.09,Simvito,2026-12-11,https://esimcompare.co/best-esim/dz
+im,Isle of Man,Europe,66,609,3.99,Yatelo,5 GB,30,0.4,BambooSIM,2.3,15.3,Simvito,2026-12-10,https://esimcompare.co/best-esim/im
+bd,Bangladesh,Asia,74,917,4.05,Horizon eSIM,5 GB,30,0.48,Simvito,1.58,12.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/bd
+nz,New Zealand,Oceania,78,1076,4.16,Horizon eSIM,5 GB,30,0.35,Siima,1.57,12.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/nz
+fo,Faroe Islands,Europe,72,716,4.2,Simvito,5 GB,7,0.38,Simvito,2.05,10.7,Simvito,2026-12-10,https://esimcompare.co/best-esim/fo
+ru,Russia,Europe,58,794,4.2,Simvito,5 GB,7,0.04,Roamify,1.66,10.7,Simvito,2026-12-10,https://esimcompare.co/best-esim/ru
+kh,Cambodia,Asia,76,982,4.35,Corelinx,5 GB,7,0.43,Simvito,1.74,11.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/kh
+pr,Puerto Rico,Caribbean,69,487,4.38,Rewild,5 GB,30,0.58,Seyyah Mobile,3.09,17.63,Corelinx,2026-12-11,https://esimcompare.co/best-esim/pr
+vi,United States Virgin Islands,Caribbean,29,288,4.38,Rewild,5 GB,30,0.71,CloudOn,2.43,20.99,CloudOn,2026-12-11,https://esimcompare.co/best-esim/vi
+am,Armenia,Middle East & Caucasus,76,848,4.4,Simvito,5 GB,7,0.38,Simvito,2.12,14.45,Simvito,2026-12-10,https://esimcompare.co/best-esim/am
+lk,Sri Lanka,Asia,77,910,4.45,Simvito,5 GB,7,0.41,Simvito,1.75,12.8,Simvito,2026-12-10,https://esimcompare.co/best-esim/lk
+ba,Bosnia and Herzegovina,Europe,75,834,4.47,Roamify,5 GB,30,0.45,Roamify,2.25,14.49,Seyyah Mobile,2026-12-11,https://esimcompare.co/best-esim/ba
+by,Belarus,Europe,68,698,4.47,Roamify,5 GB,30,0.45,Roamify,1.97,13.8,eSIMX,2026-12-11,https://esimcompare.co/best-esim/by
+eg,Egypt,Africa,79,1070,4.47,Roamify,5 GB,30,0.65,Roamify,1.89,12.9,Roamtell,2026-12-11,https://esimcompare.co/best-esim/eg
+mk,North Macedonia,Europe,75,752,4.47,Roamify,5 GB,30,0.45,Roamify,2.04,14.49,Seyyah Mobile,2026-12-11,https://esimcompare.co/best-esim/mk
+mc,Monaco,Europe,62,462,4.49,CloudOn,5 GB,30,0.5,CloudOn,19.75,13.49,CloudOn,2026-12-10,https://esimcompare.co/best-esim/mc
+ad,Andorra,Europe,72,706,4.65,Simvito,5 GB,7,0.4,BambooSIM,3,13.7,Simvito,2026-12-10,https://esimcompare.co/best-esim/ad
+br,Brazil,South America,78,916,4.77,Yatelo,5 GB,30,0.65,Roamify,2.37,26.32,Simvito,2026-12-10,https://esimcompare.co/best-esim/br
+in,India,Asia,78,1045,4.85,Simvito,5 GB,30,0.58,Seyyah Mobile,2,12.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/in
+tj,Tajikistan,Asia,70,613,4.97,Roamify,5 GB,15,0.94,Horizon eSIM,3.28,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/tj
+af,Afghanistan,Asia,59,575,5.1,Simvito,5 GB,7,0.66,Wanderly,3.11,20.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/af
+mx,Mexico,North & Central America,77,981,5.1,Simvito,5 GB,7,0.58,Seyyah Mobile,2.53,14.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/mx
+kw,Kuwait,Middle East & Caucasus,71,711,5.28,Horizon eSIM,5 GB,30,0.8,Simvito,2.4,22.99,CloudOn,2026-12-10,https://esimcompare.co/best-esim/kw
+gg,Guernsey,Europe,61,474,5.4,Simvito,5 GB,30,0.4,BambooSIM,3.64,20.7,Simvito,2026-12-10,https://esimcompare.co/best-esim/gg
+ma,Morocco,Africa,76,937,5.45,Simvito,5 GB,15,0.54,Simvito,1.98,13.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/ma
+bh,Bahrain,Middle East & Caucasus,78,927,5.5,Horizon eSIM,5 GB,30,0.74,shibaSIM,2.05,13.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/bh
+sa,Saudi Arabia,Middle East & Caucasus,77,1074,5.73,Simvito,5 GB,30,0.54,Simvito,2.1,13.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/sa
+la,Laos,Asia,71,794,5.8,Simvito,15 GB,15,0.04,Roamify,2.21,12.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/la
+jo,Jordan,Middle East & Caucasus,74,836,5.99,Yatelo,5 GB,30,0.58,Seyyah Mobile,3,17.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/jo
+gm,Gambia,Africa,59,440,6,Roamify,5 GB,15,0.43,Roamify,10.84,51.8,Simvito,2026-12-11,https://esimcompare.co/best-esim/gm
+ae,United Arab Emirates,Middle East & Caucasus,74,1070,6.3,Simvito,5 GB,15,0.58,Seyyah Mobile,2.3,15.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/ae
+ar,Argentina,South America,76,789,6.47,Roamify,5 GB,15,0.58,Seyyah Mobile,2.96,22.5,Simvito,2026-12-11,https://esimcompare.co/best-esim/ar
+cl,Chile,South America,76,789,6.47,Roamify,5 GB,15,0.57,Seyyah Mobile,2.95,22.5,Simvito,2026-12-11,https://esimcompare.co/best-esim/cl
+co,Colombia,South America,78,758,6.47,Roamify,5 GB,15,0.58,Seyyah Mobile,3.15,22.5,Simvito,2026-12-11,https://esimcompare.co/best-esim/co
+cr,Costa Rica,North & Central America,76,773,6.47,Roamify,5 GB,15,0.58,Seyyah Mobile,3.18,22.6,Simvito,2026-12-11,https://esimcompare.co/best-esim/cr
+sn,Senegal,Africa,73,620,6.47,Roamify,5 GB,7,0.26,Roamify,4.41,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/sn
+om,Oman,Middle East & Caucasus,73,748,6.49,CloudOn,5 GB,30,1.03,Simvito,2.56,20.99,CloudOn,2026-12-10,https://esimcompare.co/best-esim/om
+qa,Qatar,Middle East & Caucasus,76,912,6.49,CloudOn,5 GB,30,0.58,Seyyah Mobile,2.3,13.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/qa
+ca,Canada,North & Central America,78,1032,6.49,Simvito,5 GB,30,0.53,Simvito,2.43,14.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/ca
+za,South Africa,Africa,76,997,6.84,Rewild,5 GB,30,0.65,Roamify,2.2,16.9,Roamtell,2026-12-11,https://esimcompare.co/best-esim/za
+np,Nepal,Asia,68,669,6.95,Simvito,5 GB,7,0.8,Simvito,3,15.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/np
+pe,Peru,South America,77,793,6.99,CloudOn,5 GB,30,0.58,Seyyah Mobile,2.8,26.15,Corelinx,2026-12-10,https://esimcompare.co/best-esim/pe
+iq,Iraq,Middle East & Caucasus,67,743,6.99,Simvito,5 GB,7,0.89,Simvito,2.4,13.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/iq
+hn,Honduras,North & Central America,76,703,7.32,Rewild,5 GB,30,0.58,Seyyah Mobile,3,26.12,GigSky,2026-12-11,https://esimcompare.co/best-esim/hn
+ni,Nicaragua,North & Central America,72,637,7.35,Rewild,5 GB,30,0.65,Roamify,3.35,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/ni
+gt,Guatemala,North & Central America,76,688,7.39,Simvito,5 GB,30,0.58,Seyyah Mobile,3.21,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/gt
+do,Dominican Republic,Caribbean,76,876,7.45,Rewild,5 GB,30,0.58,Seyyah Mobile,2.83,15.9,Roamtell,2026-12-11,https://esimcompare.co/best-esim/do
+fj,Fiji,Oceania,74,820,7.45,Simvito,5 GB,7,0.96,Simvito,2.76,14.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/fj
+py,Paraguay,South America,74,732,7.54,Rewild,5 GB,30,0.95,Rewild,3.23,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/py
+mz,Mozambique,Africa,69,400,7.54,Simvito,5 GB,30,1.45,Seyyah Mobile,6.89,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/mz
+gh,Ghana,Africa,76,748,7.69,Simvito,5 GB,30,1.15,Rewild,2.66,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/gh
+bt,Bhutan,Asia,54,577,7.81,Simvito,5 GB,7,1.19,eSIM Army,3.7,20.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/bt
+az,Azerbaijan,Middle East & Caucasus,75,779,7.95,Simvito,5 GB,7,0.95,Simvito,3,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/az
+gu,Guam,Oceania,63,544,7.97,Roamify,5 GB,15,1.09,Roamify,4.5,24.8,eSIMX,2026-12-11,https://esimcompare.co/best-esim/gu
+mp,Northern Mariana Islands,Oceania,4,64,7.97,Roamify,5 GB,15,1.09,Roamify,1.61,24.8,eSIMX,2026-12-11,https://esimcompare.co/best-esim/mp
+nr,Nauru,Oceania,56,434,7.97,Roamify,5 GB,15,0.81,Simvito,3.99,21.85,Simvito,2026-12-11,https://esimcompare.co/best-esim/nr
+to,Tonga,Oceania,62,454,8.05,Simvito,5 GB,15,0.81,Simvito,4.95,21.85,Simvito,2026-12-10,https://esimcompare.co/best-esim/to
+vu,Vanuatu,Oceania,61,455,8.05,Simvito,5 GB,15,0.85,Wanderly,5.38,40.49,CloudOn,2026-12-10,https://esimcompare.co/best-esim/vu
+ec,Ecuador,South America,76,713,8.49,CloudOn,5 GB,30,0.65,Roamify,3.1,27.54,GigSky,2026-12-10,https://esimcompare.co/best-esim/ec
+sv,El Salvador,North & Central America,75,703,8.49,CloudOn,5 GB,30,0.58,Seyyah Mobile,3.43,26.12,GigSky,2026-12-10,https://esimcompare.co/best-esim/sv
+tl,Timor-Leste,Asia,26,329,8.49,CloudOn,5 GB,30,0.89,Roamify,3.08,20.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/tl
+pg,Papua New Guinea,Oceania,62,454,8.55,Simvito,5 GB,30,0.81,Simvito,5.5,20.98,Simvito,2026-12-10,https://esimcompare.co/best-esim/pg
+ws,Samoa,Oceania,63,434,8.55,Simvito,5 GB,30,0.81,Simvito,5.23,21.85,Simvito,2026-12-10,https://esimcompare.co/best-esim/ws
+bn,Brunei,Asia,72,636,8.95,Simvito,5 GB,7,1.12,Simvito,4.98,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/bn
+ve,Venezuela,South America,58,459,8.99,CloudOn,5 GB,30,1.2,CloudOn,9.03,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/ve
+tz,Tanzania,Africa,73,642,9.15,Simvito,5 GB,30,1.2,Simvito,4.5,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/tz
+bo,Bolivia,South America,72,621,9.49,CloudOn,5 GB,30,1.26,Roamify,6.02,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/bo
+mn,Mongolia,Asia,75,788,9.52,Corelinx,8 GB,7,0.51,shibaSIM,3.92,18.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/mn
+mu,Mauritius,Africa,73,768,9.7,Billion Connect,5 GB,7,0.65,Roamify,3.38,17.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/mu
+uy,Uruguay,South America,75,730,10.25,Simvito,5 GB,7,0.67,Simvito,3.76,25.64,GigSky,2026-12-10,https://esimcompare.co/best-esim/uy
+sd,Sudan,Africa,63,312,10.47,Roamify,5 GB,15,1.1,Roamify,8.57,70.9,Holafly,2026-12-11,https://esimcompare.co/best-esim/sd
+ke,Kenya,Africa,75,717,10.85,Simvito,5 GB,30,1.55,Simvito,4,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/ke
+ml,Mali,Africa,67,359,10.95,Simvito,5 GB,30,0.65,Roamify,6.8,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/ml
+pa,Panama,North & Central America,76,799,10.96,Rewild,5 GB,30,1.1,Rewild,4.89,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/pa
+ga,Gabon,Africa,74,617,11.46,Rewild,5 GB,30,0.65,Roamify,5.41,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/ga
+sc,Seychelles,Africa,68,539,11.46,Rewild,5 GB,30,1.76,Rewild,5.82,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/sc
+pw,Palau,Oceania,11,176,11.65,Simvito,5 GB,7,1.52,Simvito,3.12,17.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/pw
+mg,Madagascar,Africa,72,509,11.99,CloudOn,5 GB,30,0.65,Roamify,4.73,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/mg
+mm,Myanmar,Asia,7,50,12,Roamify,5 GB,7,0.54,Roamify,4.39,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/mm
+cd,DR Congo,Africa,64,561,12.05,Simvito,5 GB,7,0.65,Roamify,5.33,42.9,Simvito,2026-12-10,https://esimcompare.co/best-esim/cd
+mw,Malawi,Africa,71,586,12.05,Simvito,5 GB,7,1.57,Simvito,5.99,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/mw
+ne,Niger,Africa,71,581,12.05,Simvito,5 GB,7,1.57,Simvito,5.94,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/ne
+rw,Rwanda,Africa,71,584,12.05,Simvito,5 GB,7,1.57,Simvito,6,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/rw
+td,Chad,Africa,70,589,12.05,Simvito,5 GB,7,1.57,Simvito,5.77,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/td
+ug,Uganda,Africa,73,621,12.05,Simvito,5 GB,7,1.57,Simvito,5.71,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/ug
+ng,Nigeria,Africa,74,695,12.1,Simvito,5 GB,7,1.71,Simvito,4.8,39,Nomad eSIM,2026-12-10,https://esimcompare.co/best-esim/ng
+zw,Zimbabwe,Africa,48,341,12.45,Simvito,5 GB,30,2.01,Inbox eSIM,4.33,74.05,Simvito,2026-12-10,https://esimcompare.co/best-esim/zw
+bw,Botswana,Africa,69,508,12.8,Simvito,5 GB,15,0.65,Roamify,7.67,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/bw
+ls,Lesotho,Africa,57,446,12.83,Rewild,5 GB,30,1.73,Esimatic,8.5,44.51,Corelinx,2026-12-11,https://esimcompare.co/best-esim/ls
+et,Ethiopia,Africa,63,529,12.85,Simvito,5 GB,30,1.99,Simvito,5.92,69.35,Simvito,2026-12-10,https://esimcompare.co/best-esim/et
+sz,Eswatini,Africa,65,426,12.99,Wanderly,5 GB,30,1.29,Roamify,11.03,47.9,Holafly,2026-12-10,https://esimcompare.co/best-esim/sz
+zm,Zambia,Africa,72,576,12.99,Simvito,5 GB,15,1.86,Rewild,5.66,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/zm
+ci,Ivory Coast,Africa,68,487,14.66,Roamify,5 GB,30,0.65,Roamify,6.78,47.9,Holafly,2026-12-11,https://esimcompare.co/best-esim/ci
+ai,Anguilla,Caribbean,71,611,14.98,Simvito,5 GB,7,1.86,Rewild,6.12,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/ai
+cm,Cameroon,Africa,69,498,15.25,Simvito,5 GB,7,0.65,Roamify,7.05,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/cm
+lr,Liberia,Africa,66,391,15.25,Simvito,5 GB,7,1.98,Simvito,6.96,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/lr
+bj,Benin,Africa,70,516,15.62,Rewild,5 GB,30,0.65,Roamify,6.66,47.9,Holafly,2026-12-11,https://esimcompare.co/best-esim/bj
+ag,Antigua and Barbuda,Caribbean,72,606,15.64,Rewild,5 GB,30,1.86,Rewild,6.35,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/ag
+bb,Barbados,Caribbean,71,606,15.64,Rewild,5 GB,30,1.86,Rewild,6.25,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/bb
+bs,Bahamas,Caribbean,72,584,15.64,Rewild,5 GB,30,1.86,Rewild,6.96,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/bs
+dm,Dominica,Caribbean,71,579,15.64,Rewild,5 GB,30,1.86,Rewild,6.4,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/dm
+gd,Grenada,Caribbean,71,586,15.64,Rewild,5 GB,30,1.86,Rewild,6.28,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/gd
+jm,Jamaica,Caribbean,73,609,15.64,Rewild,5 GB,30,1.86,Rewild,6.56,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/jm
+kn,Saint Kitts and Nevis,Caribbean,71,563,15.64,Rewild,5 GB,30,1.86,Rewild,6.26,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/kn
+ky,Cayman Islands,Caribbean,70,591,15.64,Rewild,5 GB,30,1.86,Rewild,6.46,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/ky
+lc,Saint Lucia,Caribbean,72,583,15.64,Rewild,5 GB,30,1.86,Rewild,6.44,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/lc
+ms,Montserrat,Caribbean,66,530,15.64,Rewild,5 GB,30,1.86,Rewild,6.27,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/ms
+tc,Turks and Caicos Islands,Caribbean,70,573,15.64,Rewild,5 GB,30,2.15,Rewild,6.96,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/tc
+vc,Saint Vincent and the Grenadines,Caribbean,71,543,15.64,Rewild,5 GB,30,2.15,Rewild,7.33,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/vc
+vg,British Virgin Islands,Caribbean,69,572,15.64,Rewild,5 GB,30,1.86,Rewild,6.5,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/vg
+aw,Aruba,Caribbean,65,490,15.9,Simvito,5 GB,30,2,Horizon eSIM,9.7,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/aw
+ht,Haiti,Caribbean,62,470,15.9,Simvito,5 GB,30,2.95,Seyyah Mobile,10.73,88.99,Esimatic,2026-12-10,https://esimcompare.co/best-esim/ht
+sx,Sint Maarten,Caribbean,19,149,15.9,Simvito,5 GB,30,1.68,Ezigo,5.52,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/sx
+tg,Togo,Africa,50,310,15.9,Simvito,5 GB,30,2.7,Simvito,25.54,325.11,Corelinx,2026-12-10,https://esimcompare.co/best-esim/tg
+tt,Trinidad and Tobago,Caribbean,67,496,15.9,Simvito,5 GB,30,2,Horizon eSIM,8.06,43.9,Holafly,2026-12-10,https://esimcompare.co/best-esim/tt
+gn,Guinea,Africa,64,453,15.95,Simvito,5 GB,30,0.65,Roamify,7.66,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/gn
+gw,Guinea-Bissau,Africa,64,461,15.95,Simvito,5 GB,30,0.65,Roamify,7.17,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/gw
+sl,Sierra Leone,Africa,59,492,15.97,Rewild,5 GB,30,2.74,Wanderly,7.22,64.59,GigSky,2026-12-11,https://esimcompare.co/best-esim/sl
+bq,Caribbean Netherlands,Caribbean,53,497,15.99,CloudOn,5 GB,30,2.48,CloudOn,6.72,65.49,GigSky,2026-12-10,https://esimcompare.co/best-esim/bq
+bf,Burkina Faso,Africa,69,544,16.27,Rewild,5 GB,30,0.65,Roamify,6.79,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/bf
+cg,Republic of the Congo,Africa,68,543,16.99,SimOwl,5 GB,15,1.49,Horizon eSIM,6.78,50.5,Holafly,2026-12-09,https://esimcompare.co/best-esim/cg
+gl,Greenland,North & Central America,65,459,17,Airalo,5 GB,7,1.5,CloudOn,9.99,59,Airalo,2026-12-03,https://esimcompare.co/best-esim/gl
+cw,Curaçao,Caribbean,69,596,17.75,Simvito,5 GB,30,2.43,SimOwl,6.71,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/cw
+ao,Angola,Africa,52,335,18,Airalo,5 GB,7,2.88,Airalo,13.41,72,Airalo,2026-12-03,https://esimcompare.co/best-esim/ao
+km,Comoros,Africa,7,60,18.16,Horizon eSIM,10 GB,7,1.65,Horizon eSIM,6.12,27.99,Maya Mobile,2026-12-10,https://esimcompare.co/best-esim/km
+bm,Bermuda,North & Central America,64,496,19.2,Simvito,5 GB,30,3.23,Simsima,8,43.9,Holafly,2026-12-10,https://esimcompare.co/best-esim/bm
+cf,Central African Republic,Africa,61,285,19.67,Rewild,5 GB,30,0.65,Roamify,7.99,27.99,Maya Mobile,2026-12-11,https://esimcompare.co/best-esim/cf
+gy,Guyana,South America,68,535,19.7,Simvito,5 GB,30,2,Horizon eSIM,7.38,56.99,GigSky,2026-12-10,https://esimcompare.co/best-esim/gy
+mv,Maldives,Asia,67,649,19.89,Simvito,5 GB,7,1.06,eSIM Army,7.95,43.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/mv
+sr,Suriname,South America,68,597,19.9,Simvito,5 GB,30,2,Horizon eSIM,6.83,47.9,Roamtell,2026-12-10,https://esimcompare.co/best-esim/sr
+cv,Cape Verde,Africa,66,571,21.3,Simvito,5 GB,7,3.23,Simsima,8.95,94.49,Breeze,2026-12-10,https://esimcompare.co/best-esim/cv
+ir,Iran,Asia,19,293,22.97,Roamify,5 GB,15,3.86,Simvito,7.26,46.9,Roamtell,2026-12-11,https://esimcompare.co/best-esim/ir
+mr,Mauritania,Africa,59,420,24.5,Roamify,5 GB,7,3.5,Nomad eSIM,11.95,189.77,Corelinx,2026-12-11,https://esimcompare.co/best-esim/mr
+nc,New Caledonia,Oceania,37,265,24.6,Simvito,15 GB,30,1.64,Simvito,33.82,316.45,Corelinx,2026-12-10,https://esimcompare.co/best-esim/nc
+ss,South Sudan,Africa,38,266,25,Nomad eSIM,5 GB,30,3.5,Nomad eSIM,16.24,385.3,Simvito,2026-12-10,https://esimcompare.co/best-esim/ss
+pf,French Polynesia,Oceania,58,588,25,Roamify,5 GB,15,0.65,Roamify,17.44,47.9,Roamtell,2026-12-11,https://esimcompare.co/best-esim/pf
+lb,Lebanon,Middle East & Caucasus,16,92,26.67,Roamify,5 GB,7,3.23,Simsima,7.62,873.52,Corelinx,2026-12-11,https://esimcompare.co/best-esim/lb
+ly,Libya,Africa,46,372,26.93,Simvito,5 GB,30,4.83,Simvito,11.5,167.99,Telroo,2026-12-10,https://esimcompare.co/best-esim/ly
+bz,Belize,North & Central America,64,493,30.59,Simsima,5 GB,30,2.19,Simvito,11.59,70.9,Holafly,2026-12-10,https://esimcompare.co/best-esim/bz
+sy,Syria,Middle East & Caucasus,1,10,34,Roamify,5 GB,7,6.73,Roamify,7.49,,,2026-12-11,https://esimcompare.co/best-esim/sy
+sb,Solomon Islands,Oceania,8,20,36,Roamify,5 GB,7,7.2,Roamify,11.7,,,2026-12-11,https://esimcompare.co/best-esim/sb
+cu,Cuba,Caribbean,19,128,55.47,Roamify,5 GB,15,9.47,Roamify,18.77,275.99,Breeze,2026-12-11,https://esimcompare.co/best-esim/cu
+bi,Burundi,Africa,13,110,68.3,Horizon eSIM,5 GB,30,9.87,Roamify,19,378.99,Simvito,2026-12-10,https://esimcompare.co/best-esim/bi
+ye,Yemen,Middle East & Caucasus,32,270,78.35,Simvito,5 GB,30,6.97,Corelinx,23.17,36.9,Holafly,2026-12-10,https://esimcompare.co/best-esim/ye
+dj,Djibouti,Africa,3,7,85.43,Horizon eSIM,10 GB,30,8.54,Horizon eSIM,14.67,,,2026-12-10,https://esimcompare.co/best-esim/dj
+na,Namibia,Africa,14,48,131.79,Seyyah Mobile,5 GB,30,9.33,Airalo,32.2,906.88,Corelinx,2026-12-10,https://esimcompare.co/best-esim/na
+st,São Tomé and Príncipe,Africa,7,23,133.49,CloudOn,5 GB,30,14.26,Horizon eSIM,26.57,679.96,Corelinx,2026-12-10,https://esimcompare.co/best-esim/st
+ki,Kiribati,Oceania,2,8,162.99,eSIM Prime,5 GB,30,16.95,LightSim,31.79,,,2026-12-03,https://esimcompare.co/best-esim/ki
+gq,Equatorial Guinea,Africa,1,3,834.65,Corelinx,5 GB,30,166.93,Corelinx,187.8,,,2026-12-10,https://esimcompare.co/best-esim/gq

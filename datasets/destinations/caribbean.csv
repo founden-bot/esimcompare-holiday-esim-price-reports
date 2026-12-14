@@ -1,0 +1,23 @@
+tier,destination,provider,data_amount,validity_days,price_usd,price_per_gb_usd,unlimited,throttled_after,network,last_seen,esimcompare_plan_url
+1 GB+ (7d+),Caribbean (Multi-Country),Roamify,1 GB,7,6.47,6.47,false,,29 countries,2026-12-11,https://esimcompare.co/programs/roamify-caribbean-1gb-7d
+1 GB+ (7d+),Caribbean (Multi-Country),Rewild,1 GB,7,7.74,7.74,false,,15 countries,2026-12-11,https://esimcompare.co/programs/rewild-caribbean-1gb-7d
+1 GB+ (7d+),Caribbean (Multi-Country),Telroo,1 GB,7,7.99,7.99,false,,25 countries,2026-12-12,https://esimcompare.co/programs/telroo-caribbean-1gb-7d
+1 GB+ (7d+),Caribbean (Multi-Country),TrueMondo,1 GB,7,7.99,7.99,false,,33 countries,2026-12-11,https://esimcompare.co/programs/truemondo-caribbean-1gb-7d
+1 GB+ (7d+),Caribbean (Multi-Country),eSIMFOX,1 GB,7,8.65,8.65,false,,20 countries,2026-12-11,https://esimcompare.co/programs/esimfox-caribbean-1gb-7d
+5 GB+ (7-30d),Caribbean (Multi-Country),Rewild,5 GB,30,21.76,4.35,false,,15 countries,2026-12-11,https://esimcompare.co/programs/rewild-caribbean-5gb-30d
+5 GB+ (7-30d),Caribbean (Multi-Country),TrueMondo,5 GB,7,25.99,5.20,false,,33 countries,2026-12-11,https://esimcompare.co/programs/truemondo-caribbean-5gb-7d
+10 GB+ (15-30d),Caribbean (Multi-Country),Rewild,10 GB,30,40.78,4.08,false,,15 countries,2026-12-11,https://esimcompare.co/programs/rewild-caribbean-10gb-30d
+10 GB+ (15-30d),Caribbean (Multi-Country),eSIM Army,10 GB,30,55.49,5.55,false,,29 countries,2026-12-11,https://esimcompare.co/programs/esimarmy-caribbean-10gb-30d
+10 GB+ (15-30d),Caribbean (Multi-Country),TrueMondo,12 GB,23,57.77,4.81,false,,33 countries,2026-12-11,https://esimcompare.co/programs/truemondo-caribbean-12gb-23d
+10 GB+ (15-30d),Caribbean (Multi-Country),Esimatic,10 GB,30,59.99,6.00,false,,29 countries,2026-12-11,https://esimcompare.co/programs/esimatic-caribbean-10gb-30d
+10 GB+ (15-30d),Caribbean (Multi-Country),Telroo,10 GB,30,60.99,6.10,false,,25 countries,2026-12-12,https://esimcompare.co/programs/telroo-caribbean-10gb-30d
+20 GB+ (30d),Caribbean (Multi-Country),Rewild,20 GB,30,76.13,3.81,false,,15 countries,2026-12-11,https://esimcompare.co/programs/rewild-caribbean-20gb-30d
+20 GB+ (30d),Caribbean (Multi-Country),Esimatic,20 GB,30,99.99,5.00,false,,29 countries,2026-12-11,https://esimcompare.co/programs/esimatic-caribbean-20gb-30d
+20 GB+ (30d),Caribbean (Multi-Country),eSIM Army,20 GB,30,106.99,5.35,false,,26 countries,2026-12-11,https://esimcompare.co/programs/esimarmy-caribbean-20gb-30d
+20 GB+ (30d),Caribbean (Multi-Country),Roamify,20 GB,30,107.47,5.37,false,,29 countries,2026-12-11,https://esimcompare.co/programs/roamify-caribbean-20gb-30d
+20 GB+ (30d),Caribbean (Multi-Country),Roamfly,20 GB,30,118.00,5.90,false,,19 countries,2026-12-11,https://esimcompare.co/programs/roamfly-caribbean-20gb-30d
+Unlimited (7-15d),Caribbean (Multi-Country),Esimatic,Unlimited,7,63.49,,true,"1 GB/day at full speed, then 1.25 Mbps",29 countries,2026-12-11,https://esimcompare.co/programs/esimatic-caribbean-unlimited-7d
+Unlimited (7-15d),Caribbean (Multi-Country),Telroo,Unlimited,7,64.99,,true,"1 GB/day at full speed, then 512 kbps",25 countries,2026-12-12,https://esimcompare.co/programs/telroo-caribbean-unlimited-7d
+Unlimited (7-15d),Caribbean (Multi-Country),FLOO eSIM,Unlimited,7,85.68,,true,"1 GB/day at full speed, then 512 kbps",25 countries,2026-12-11,https://esimcompare.co/programs/floo-caribbean-unlimited-7d
+Unlimited (7-15d),Caribbean (Multi-Country),eSIMello,Unlimited,7,107.10,,true,"1 GB/day at full speed, then 512 kbps",24 countries,2026-12-14,https://esimcompare.co/programs/esimello-caribbean-unlimited-7d
+Unlimited (7-15d),Caribbean (Multi-Country),Simply eSIMS,Unlimited,7,112.18,,true,"1 GB/day at full speed, then 512 kbps",25 countries,2026-12-11,https://esimcompare.co/programs/simplyesims-caribbean-unlimited-7d

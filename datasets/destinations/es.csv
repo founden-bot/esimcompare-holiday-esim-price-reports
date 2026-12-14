@@ -1,0 +1,26 @@
+tier,destination,provider,data_amount,validity_days,price_usd,price_per_gb_usd,unlimited,throttled_after,network,last_seen,esimcompare_plan_url
+1 GB+ (7d+),Spain,Corelinx,1 GB,7,0.90,0.90,false,,"Movistar, Orange",2026-12-10,https://esimcompare.co/programs/corelinx-es-1gb-7d
+1 GB+ (7d+),Spain,Roamify,1 GB,7,0.97,0.97,false,,"Orange, Vodafone, Movistar",2026-12-11,https://esimcompare.co/programs/roamify-es-1gb-7d
+1 GB+ (7d+),Spain,EVASIM,1 GB,7,1.08,1.08,false,,,2026-12-11,https://esimcompare.co/programs/evasim-es-1gb-7d
+1 GB+ (7d+),Spain,FLOO eSIM,1 GB,7,1.14,1.14,false,,,2026-12-11,https://esimcompare.co/programs/floo-es-1gb-7d
+1 GB+ (7d+),Spain,Rovero,1 GB,7,1.14,1.14,false,,"Orange, Movistar",2026-12-11,https://esimcompare.co/programs/rovero-es-1gb-7d
+5 GB+ (7-30d),Spain,Rewild,5 GB,30,2.77,0.55,false,,"Movistar, Orange, Vodafone, Yoigo",2026-12-11,https://esimcompare.co/programs/rewild-es-5gb-30d
+5 GB+ (7-30d),Spain,Horizon eSIM,5 GB,30,2.85,0.57,false,,"Movistar Spain, Vodafone Spain",2026-12-10,https://esimcompare.co/programs/horizonesim-es-5gb-30d
+5 GB+ (7-30d),Spain,Roamify,5 GB,15,2.97,0.59,false,,"Orange, Vodafone, Movistar",2026-12-11,https://esimcompare.co/programs/roamify-es-5gb-15d
+5 GB+ (7-30d),Spain,Yatelo,5 GB,30,2.99,0.60,false,,"Orange, Movistar",2026-12-10,https://esimcompare.co/programs/yatelo-es-5gb-30d
+5 GB+ (7-30d),Spain,Simvito,5 GB,30,3.13,0.63,false,,"Orange, Movistar",2026-12-10,https://esimcompare.co/programs/simvito-es-5gb-30d
+10 GB+ (15-30d),Spain,Rewild,10 GB,30,4.29,0.43,false,,"Movistar, Orange, Vodafone, Yoigo",2026-12-11,https://esimcompare.co/programs/rewild-es-10gb-30d
+10 GB+ (15-30d),Spain,Yatelo,10 GB,30,4.49,0.45,false,,"Orange, Movistar",2026-12-10,https://esimcompare.co/programs/yatelo-es-10gb-30d
+10 GB+ (15-30d),Spain,Simvito,10 GB,30,4.75,0.47,false,,"Orange, Movistar",2026-12-10,https://esimcompare.co/programs/simvito-es-10gb-30d
+10 GB+ (15-30d),Spain,Seyyah Mobile,10 GB,30,4.79,0.48,false,,"Orange, Movistar",2026-12-10,https://esimcompare.co/programs/seyyah-es-10gb-30d
+10 GB+ (15-30d),Spain,Roamify,10 GB,15,4.97,0.50,false,,"Orange, Vodafone, Movistar",2026-12-11,https://esimcompare.co/programs/roamify-es-10gb-15d
+20 GB+ (30d),Spain,CloudOn,20 GB,30,6.99,0.35,false,,"Orange, Telefónica Móviles España S.A.",2026-12-10,https://esimcompare.co/programs/cloudon-es-20gb-30d
+20 GB+ (30d),Spain,Simvito,20 GB,30,7.80,0.39,false,,"Orange, Movistar",2026-12-10,https://esimcompare.co/programs/simvito-es-20gb-30d
+20 GB+ (30d),Spain,Seyyah Mobile,20 GB,30,8.29,0.41,false,,"Orange, Movistar",2026-12-10,https://esimcompare.co/programs/seyyah-es-20gb-30d
+20 GB+ (30d),Spain,Rewild,20 GB,30,8.58,0.43,false,,"Movistar, Orange, Vodafone, Yoigo",2026-12-11,https://esimcompare.co/programs/rewild-es-20gb-30d
+20 GB+ (30d),Spain,Roamtell,20 GB,30,8.90,0.45,false,,Orange,2026-12-09,https://esimcompare.co/programs/roamtell-es-20gb-30d
+Unlimited (7-15d),Spain,Simvito,Unlimited,7,6.44,,true,"3 GB/day at full speed, then 128 kbps",,2026-12-10,https://esimcompare.co/programs/simvito-es-unlimited-7d
+Unlimited (7-15d),Spain,Seyyah Mobile,Unlimited,7,6.49,,true,"2 GB/day at full speed, then 512 kbps","Orange, Vodafone, Yoigo",2026-12-10,https://esimcompare.co/programs/seyyah-es-unlimited-7d
+Unlimited (7-15d),Spain,eSIMX,Unlimited,7,6.90,,true,"2 GB/day at full speed, then 128 kbps","Vodafone, Orange, Movistar",2026-12-10,https://esimcompare.co/programs/esimx-es-unlimited-7d
+Unlimited (7-15d),Spain,Corelinx,Unlimited,7,8.23,,true,"1 GB/day at full speed, then 512 kbps","Vodafone, Orange, Movistar",2026-12-10,https://esimcompare.co/programs/corelinx-es-unlimited-7d
+Unlimited (7-15d),Spain,Ezigo,Unlimited,7,9.39,,true,"3 GB/day at full speed, then 384 kbps",,2026-10-22,https://esimcompare.co/programs/ezigo-es-unlimited-7d

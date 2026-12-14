@@ -1,0 +1,26 @@
+tier,destination,provider,data_amount,validity_days,price_usd,price_per_gb_usd,unlimited,throttled_after,network,last_seen,esimcompare_plan_url
+1 GB+ (7d+),Mexico,Horizon eSIM,1 GB,7,2.44,2.44,false,,"Altan Mexico, Movistar Mexico",2026-12-10,https://esimcompare.co/programs/horizonesim-mx-1gb-7d
+1 GB+ (7d+),Mexico,Roamify,1 GB,7,2.47,2.47,false,,"Altan, Movistar",2026-12-11,https://esimcompare.co/programs/roamify-mx-1gb-7d
+1 GB+ (7d+),Mexico,Seyyah Mobile,1 GB,7,2.49,2.49,false,,"AT&T, Telcel",2026-12-10,https://esimcompare.co/programs/seyyah-mx-1gb-7d
+1 GB+ (7d+),Mexico,Yatelo,1 GB,7,2.49,2.49,false,,"AT&T, Telcel",2026-12-10,https://esimcompare.co/programs/yatelo-mx-1gb-7d
+1 GB+ (7d+),Mexico,FlyData,1 GB,7,2.50,2.50,false,,"Movistar, Altan, AT&T",2026-12-10,https://esimcompare.co/programs/flydata-mx-1gb-7d
+5 GB+ (7-30d),Mexico,Simvito,5 GB,7,5.10,1.02,false,,"Movistar, Telcel",2026-12-10,https://esimcompare.co/programs/simvito-mx-5gb-7d
+5 GB+ (7-30d),Mexico,Roamify,5 GB,15,6.47,1.29,false,,"Altan, Movistar",2026-12-11,https://esimcompare.co/programs/roamify-mx-5gb-15d
+5 GB+ (7-30d),Mexico,Seyyah Mobile,5 GB,30,7.69,1.54,false,,"AT&T, Telcel",2026-12-10,https://esimcompare.co/programs/seyyah-mx-5gb-30d
+5 GB+ (7-30d),Mexico,shibaSIM,5 GB,7,7.89,1.58,false,,TELCEL - RADIOMOVIL DIPSA S.A.,2026-12-10,https://esimcompare.co/programs/shibasim-mx-5gb-7d
+5 GB+ (7-30d),Mexico,CloudOn,5 GB,30,7.99,1.60,false,,Movistar,2026-12-10,https://esimcompare.co/programs/cloudon-mx-5gb-30d
+10 GB+ (15-30d),Mexico,Simvito,10 GB,15,9.85,0.98,false,,"Movistar, Telcel",2026-12-10,https://esimcompare.co/programs/simvito-mx-10gb-15d
+10 GB+ (15-30d),Mexico,Roamify,10 GB,15,11.47,1.15,false,,"Altan, Movistar",2026-12-11,https://esimcompare.co/programs/roamify-mx-10gb-15d
+10 GB+ (15-30d),Mexico,Seyyah Mobile,10 GB,30,13.09,1.31,false,,"AT&T, Telcel",2026-12-10,https://esimcompare.co/programs/seyyah-mx-10gb-30d
+10 GB+ (15-30d),Mexico,CloudOn,10 GB,30,13.49,1.35,false,,Movistar,2026-12-10,https://esimcompare.co/programs/cloudon-mx-10gb-30d
+10 GB+ (15-30d),Mexico,shibaSIM,10 GB,15,13.59,1.36,false,,TELCEL - RADIOMOVIL DIPSA S.A.,2026-12-10,https://esimcompare.co/programs/shibasim-mx-10gb-15d
+20 GB+ (30d),Mexico,Simvito,20 GB,30,21.43,1.07,false,,"AT&T, Telcel",2026-12-10,https://esimcompare.co/programs/simvito-mx-20gb-30d
+20 GB+ (30d),Mexico,CloudOn,20 GB,30,21.49,1.07,false,,Movistar,2026-12-10,https://esimcompare.co/programs/cloudon-mx-20gb-30d
+20 GB+ (30d),Mexico,Roamify,20 GB,30,21.97,1.10,false,,"Altan, Movistar",2026-12-11,https://esimcompare.co/programs/roamify-mx-20gb-30d
+20 GB+ (30d),Mexico,Seyyah Mobile,20 GB,30,23.49,1.17,false,,"AT&T, Telcel",2026-12-10,https://esimcompare.co/programs/seyyah-mx-20gb-30d
+20 GB+ (30d),Mexico,Rewild,20 GB,30,24.82,1.24,false,,"AT&T, Telcel",2026-12-11,https://esimcompare.co/programs/rewild-mx-20gb-30d
+Unlimited (7-15d),Mexico,Roamtell,Unlimited,7,12.90,,true,"0.5 GB/day at full speed, then 128 kbps",Telcel,2026-12-09,https://esimcompare.co/programs/roamtell-mx-unlimited-7d
+Unlimited (7-15d),Mexico,Simvito,Unlimited,7,16.80,,true,"3 GB/day at full speed, then 384 kbps","Altan, Movistar",2026-12-10,https://esimcompare.co/programs/simvito-mx-unlimited-7d
+Unlimited (7-15d),Mexico,GigSky,Unlimited,7,19.47,,true,"3.5 GB/day at full speed, then 500 kbps",Telcel,2026-12-10,https://esimcompare.co/programs/gigsky-mx-unlimited-7d
+Unlimited (7-15d),Mexico,Roamify,Unlimited,7,19.47,,true,"1 GB/day at full speed, then 5 Mbps","Altan, Movistar",2026-12-11,https://esimcompare.co/programs/roamify-mx-unlimited-7d
+Unlimited (7-15d),Mexico,Corelinx,Unlimited,7,19.57,,true,"1 GB/day at full speed, then 500 kbps",Pegaso PCS,2026-12-10,https://esimcompare.co/programs/corelinx-mx-unlimited-7d

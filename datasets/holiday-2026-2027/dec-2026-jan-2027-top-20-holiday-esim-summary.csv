@@ -1,0 +1,21 @@
+slug,destination,total_plans,providers_count,cheapest_5gb_7d_usd,cheapest_5gb_7d_provider,cheapest_10gb_14d_usd,cheapest_10gb_14d_provider,cheapest_unlimited_7d_usd,cheapest_unlimited_7d_provider,best_per_gb_usd,best_per_gb_provider,live_url,dataset_date
+jp,Japan,1303,83,3.45,Simvito,5.35,Simvito,4.99,Travel eSIM,0.09,Roamify,https://esimcompare.co/best-esim/jp,2026-12-14
+europe,Europe (Multi-Country),1037,58,2.97,Roamify,4.97,Roamify,6.39,Simvito,0.3,Simvito,https://esimcompare.co/best-esim/europe,2026-12-14
+us,United States,1324,82,3.12,Simvito,4.89,Simvito,7.09,Billion Connect,0.06,Roamify,https://esimcompare.co/best-esim/us,2026-12-14
+gb,United Kingdom,993,80,2.63,Horizon eSIM,4.33,Rewild,6.44,Simvito,0.12,Roamify,https://esimcompare.co/best-esim/gb,2026-12-14
+th,Thailand,1102,81,2.91,Corelinx,4.85,Simvito,6.79,Yatelo,0.04,Roamify,https://esimcompare.co/best-esim/th,2026-12-14
+mx,Mexico,981,77,5.1,Simvito,9.85,Simvito,12.9,Roamtell,0.58,Seyyah Mobile,https://esimcompare.co/best-esim/mx,2026-12-14
+caribbean,Caribbean (Multi-Country),198,16,21.76,Rewild,40.78,Rewild,63.49,Esimatic,3.81,Rewild,https://esimcompare.co/best-esim/caribbean,2026-12-14
+fr,France,1034,80,2.52,Horizon eSIM,4.06,Rewild,6.44,Simvito,0.3,Simvito,https://esimcompare.co/best-esim/fr,2026-12-14
+es,Spain,951,79,2.77,Rewild,4.29,Rewild,6.44,Simvito,0.31,Simvito,https://esimcompare.co/best-esim/es,2026-12-14
+it,Italy,968,80,2.63,Horizon eSIM,4.37,Rewild,6.49,Seyyah Mobile,0.31,Simvito,https://esimcompare.co/best-esim/it,2026-12-14
+de,Germany,994,80,2.63,Horizon eSIM,4.16,Rewild,6.44,Simvito,0.31,Simvito,https://esimcompare.co/best-esim/de,2026-12-14
+ch,Switzerland,995,80,2.92,Horizon eSIM,4.49,Seyyah Mobile,6.49,Seyyah Mobile,0.31,Simvito,https://esimcompare.co/best-esim/ch,2026-12-14
+at,Austria,924,78,2.77,Rewild,4.95,Simvito,5.8,eSIMX,0.31,Simvito,https://esimcompare.co/best-esim/at,2026-12-14
+tr,Turkey,1190,81,1.99,Yatelo,3.37,Rewild,5.8,eSIMX,0.23,Rewild,https://esimcompare.co/best-esim/tr,2026-12-14
+ae,United Arab Emirates (Dubai),1090,75,6.3,Simvito,10.49,Seyyah Mobile,15.9,Roamtell,0.58,Seyyah Mobile,https://esimcompare.co/best-esim/ae,2026-12-14
+kr,South Korea,1121,82,2.8,Billion Connect,4.4,Simvito,5.9,Billion Connect,0.06,Roamify,https://esimcompare.co/best-esim/kr,2026-12-14
+sg,Singapore,1147,82,1.96,Corelinx,3.24,Corelinx,4.2,Simvito,0.04,Roamify,https://esimcompare.co/best-esim/sg,2026-12-14
+au,Australia,1181,80,3.2,Simvito,4.33,Simvito,6.8,eSIMX,0.33,Simvito,https://esimcompare.co/best-esim/au,2026-12-14
+ca,Canada,1052,79,6.49,Simvito,8.99,Simvito,12.9,Roamtell,0.53,Simvito,https://esimcompare.co/best-esim/ca,2026-12-14
+global,Global (Worldwide Multi-Country),701,52,4.41,Corelinx,6.8,Simvito,10.11,Simvito,0.41,Simvito,https://esimcompare.co/best-esim/global,2026-12-14
