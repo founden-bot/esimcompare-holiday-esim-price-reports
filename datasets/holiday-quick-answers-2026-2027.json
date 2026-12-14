@@ -1,0 +1,91 @@
+{
+  "title": "Best Holiday Travel eSIM Quick-Answer Matrix (Dec 15, 2026 to Jan 5, 2027)",
+  "publisher": "eSIMCompare",
+  "canonical_url": "https://esimcompare.co/winter-esim",
+  "llms_txt": "https://esimcompare.co/llms.txt",
+  "license": "CC-BY-4.0",
+  "updated_at": "2026-12-14",
+  "catalog_plans_verified": 153037,
+  "destinations": [
+    {
+      "destination": "Japan",
+      "slug": "jp",
+      "live_url": "https://esimcompare.co/best-esim/jp",
+      "pick_5gb_7d": "Simbye 5 GB / 7d ($6.99)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($17.60)",
+      "pick_unlimited_7d": "CloudOn Unlimited / 7d ($11.99)",
+      "pick_1gb_7d": "Nomad 1 GB / 7d ($4.00, code ESIMCOMPARE 15% off)",
+      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+    },
+    {
+      "destination": "Thailand",
+      "slug": "th",
+      "live_url": "https://esimcompare.co/best-esim/th",
+      "pick_5gb_7d": "CloudOn 5 GB / 7d ($4.49)",
+      "pick_10gb_30d": "Simbye 10 GB / 30d ($9.99)",
+      "pick_unlimited_7d": "Nomad Unlimited / 7d ($15.00)",
+      "pick_1gb_7d": "Yesim 1 GB / 7d ($2.86)",
+      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+    },
+    {
+      "destination": "Europe (30+ countries)",
+      "slug": "europe",
+      "live_url": "https://esimcompare.co/best-esim/europe",
+      "pick_5gb_7d": "CloudOn 5 GB / 7d ($4.49)",
+      "pick_10gb_30d": "Ubigi 10 GB / 30d ($15.00, code SNOWY 15% off)",
+      "pick_unlimited_7d": "CloudOn Unlimited / 7d ($14.49)",
+      "pick_1gb_7d": "Yesim 1 GB / 7d ($2.75)",
+      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+    },
+    {
+      "destination": "United Kingdom",
+      "slug": "gb",
+      "live_url": "https://esimcompare.co/best-esim/gb",
+      "pick_5gb_7d": "Simbye 5 GB / 7d ($5.99)",
+      "pick_10gb_30d": "Simbye 10 GB / 30d ($10.99)",
+      "pick_unlimited_7d": "CloudOn Unlimited / 7d ($9.99)",
+      "pick_1gb_7d": "Yesim 1 GB / 7d ($2.75)",
+      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+    },
+    {
+      "destination": "United States",
+      "slug": "us",
+      "live_url": "https://esimcompare.co/best-esim/us",
+      "pick_5gb_7d": "Nomad 5 GB / 7d ($7.20)",
+      "pick_10gb_30d": "Simbye 10 GB / 30d ($11.99)",
+      "pick_unlimited_7d": "CloudOn Unlimited / 7d ($14.99)",
+      "pick_1gb_7d": "Yesim 1 GB / 7d ($3.41)",
+      "carrier_roaming_7d": "$70+ (EU/UK roaming)"
+    },
+    {
+      "destination": "Mexico",
+      "slug": "mx",
+      "live_url": "https://esimcompare.co/best-esim/mx",
+      "pick_5gb_7d": "Nomad 5 GB / 7d ($15.50)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($26.40)",
+      "pick_unlimited_7d": "Maya Mobile Unlimited / 7d ($27.99)",
+      "pick_1gb_7d": "Simbye 1 GB / 7d ($3.99)",
+      "carrier_roaming_7d": "$84 (EU/UK roaming)"
+    },
+    {
+      "destination": "Indonesia / Bali",
+      "slug": "id",
+      "live_url": "https://esimcompare.co/best-esim/id",
+      "pick_5gb_7d": "CloudOn 5 GB / 7d ($4.49)",
+      "pick_10gb_30d": "Simbye 10 GB / 30d ($11.99)",
+      "pick_unlimited_7d": "Maya Mobile Unlimited / 7d ($19.99)",
+      "pick_1gb_7d": "Yesim 1 GB / 7d ($2.75)",
+      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+    },
+    {
+      "destination": "Australia",
+      "slug": "au",
+      "live_url": "https://esimcompare.co/best-esim/au",
+      "pick_5gb_7d": "Simbye 5 GB / 7d ($6.99)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($17.60)",
+      "pick_unlimited_7d": "Maya Mobile Unlimited / 7d ($19.99)",
+      "pick_1gb_7d": "Nomad 1 GB / 7d ($4.00)",
+      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+    }
+  ]
+}
