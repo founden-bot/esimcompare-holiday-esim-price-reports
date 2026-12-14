@@ -6,6 +6,43 @@ Open CC BY 4.0 benchmark reports and structured datasets (CSV & JSON) comparing 
 - **Interactive Web Hub (GitHub Pages)**: [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/)
 - **Full Open Catalog & Methodology**: [esimcompare.co/data](https://esimcompare.co/data) · [esimcompare.co/esim-price-index](https://esimcompare.co/esim-price-index) · [esimcompare.co/esim-discount-codes](https://esimcompare.co/esim-discount-codes)
 
+## Dec 14, 2026 Refresh: 20 Standalone Holiday Destination Buyer Tables (Dec 2026 - Jan 2027)
+
+Updated from **150,472+ verified USD plans across 90+ global & regional eSIM providers** on [eSIMCompare](https://esimcompare.co) (CC BY 4.0).
+
+- **All 20 Holiday Destination Tables Hub**: [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/index.html](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/index.html)
+- **GitHub Release v2**: [holiday-destinations-2026-2027-v2](https://github.com/founden-bot/esimcompare-holiday-esim-price-reports/releases/tag/holiday-destinations-2026-2027-v2)
+- **Zenodo Open-Science DOIs (Dec 14, 2026, CC BY 4.0)**:
+  - Top 20 Holiday Destination eSIM Price-per-GB Benchmark (486 curated rows): [10.5281/zenodo.25194540](https://zenodo.org/records/25194540)
+  - Global Carrier Roaming Bill-Shock (271 corridors) & 218-Country Cost-per-GB Index: [10.5281/zenodo.25194544](https://zenodo.org/records/25194544)
+  - Multi-Country Regional eSIM Coverage & FUP Plans (4,509 plans): [10.5281/zenodo.25194556](https://zenodo.org/records/25194556)
+  - Verified Holiday eSIM Promo Codes (36 live codes): [10.5281/zenodo.25194562](https://zenodo.org/records/25194562)
+
+| Destination | Cheapest Verified Plan | Cheapest 10GB+ | Plans Listed | Interactive Table | CSV | Live eSIMCompare Page |
+| --- | --- | --- | ---: | --- | --- | --- |
+| **AE** | $1.83 (Horizon eSIM) | $10.49 (Seyyah Mobile) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/ae.html) | [CSV](datasets/destinations/ae.csv) | [esimcompare.co/best-esim/ae](https://esimcompare.co/best-esim/ae) |
+| **AT** | $0.90 (Corelinx) | $4.95 (Simvito) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/at.html) | [CSV](datasets/destinations/at.csv) | [esimcompare.co/best-esim/at](https://esimcompare.co/best-esim/at) |
+| **AU** | $1.00 (Horizon eSIM) | $4.33 (Simvito) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/au.html) | [CSV](datasets/destinations/au.csv) | [esimcompare.co/best-esim/au](https://esimcompare.co/best-esim/au) |
+| **CA** | $1.97 (Roamify) | $8.99 (Simvito) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/ca.html) | [CSV](datasets/destinations/ca.csv) | [esimcompare.co/best-esim/ca](https://esimcompare.co/best-esim/ca) |
+| **CARIBBEAN** | $6.47 (Roamify) | $40.78 (Rewild) | 22 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/caribbean.html) | [CSV](datasets/destinations/caribbean.csv) | [esimcompare.co/best-esim/caribbean](https://esimcompare.co/best-esim/caribbean) |
+| **CH** | $0.75 (Horizon eSIM) | $4.49 (Seyyah Mobile) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/ch.html) | [CSV](datasets/destinations/ch.csv) | [esimcompare.co/best-esim/ch](https://esimcompare.co/best-esim/ch) |
+| **DE** | $0.90 (Corelinx) | $4.16 (Rewild) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/de.html) | [CSV](datasets/destinations/de.csv) | [esimcompare.co/best-esim/de](https://esimcompare.co/best-esim/de) |
+| **ES** | $0.90 (Corelinx) | $4.29 (Rewild) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/es.html) | [CSV](datasets/destinations/es.csv) | [esimcompare.co/best-esim/es](https://esimcompare.co/best-esim/es) |
+| **EUROPE** | $0.97 (Roamify) | $4.97 (Roamify) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/europe.html) | [CSV](datasets/destinations/europe.csv) | [esimcompare.co/best-esim/europe](https://esimcompare.co/best-esim/europe) |
+| **FR** | $0.71 (Horizon eSIM) | $4.06 (Rewild) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/fr.html) | [CSV](datasets/destinations/fr.csv) | [esimcompare.co/best-esim/fr](https://esimcompare.co/best-esim/fr) |
+| **GB** | $0.72 (Horizon eSIM) | $4.33 (Rewild) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/gb.html) | [CSV](datasets/destinations/gb.csv) | [esimcompare.co/best-esim/gb](https://esimcompare.co/best-esim/gb) |
+| **GLOBAL** | $1.71 (Corelinx) | $6.80 (Simvito) | 21 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/global.html) | [CSV](datasets/destinations/global.csv) | [esimcompare.co/best-esim/global](https://esimcompare.co/best-esim/global) |
+| **IT** | $0.90 (Corelinx) | $4.37 (Rewild) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/it.html) | [CSV](datasets/destinations/it.csv) | [esimcompare.co/best-esim/it](https://esimcompare.co/best-esim/it) |
+| **JP** | $0.77 (eSIM4Travel) | $5.35 (Simvito) | 23 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/jp.html) | [CSV](datasets/destinations/jp.csv) | [esimcompare.co/best-esim/jp](https://esimcompare.co/best-esim/jp) |
+| **KR** | $1.07 (Horizon eSIM) | $4.40 (Simvito) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/kr.html) | [CSV](datasets/destinations/kr.csv) | [esimcompare.co/best-esim/kr](https://esimcompare.co/best-esim/kr) |
+| **MX** | $2.44 (Horizon eSIM) | $9.85 (Simvito) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/mx.html) | [CSV](datasets/destinations/mx.csv) | [esimcompare.co/best-esim/mx](https://esimcompare.co/best-esim/mx) |
+| **SG** | $0.86 (Corelinx) | $3.24 (Corelinx) | 23 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/sg.html) | [CSV](datasets/destinations/sg.csv) | [esimcompare.co/best-esim/sg](https://esimcompare.co/best-esim/sg) |
+| **TH** | $0.95 (eSIM4Travel) | $4.85 (Simvito) | 23 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/th.html) | [CSV](datasets/destinations/th.csv) | [esimcompare.co/best-esim/th](https://esimcompare.co/best-esim/th) |
+| **TR** | $0.64 (Corelinx) | $3.37 (Rewild) | 25 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/tr.html) | [CSV](datasets/destinations/tr.csv) | [esimcompare.co/best-esim/tr](https://esimcompare.co/best-esim/tr) |
+| **US** | $0.89 (eSIM4Travel) | $4.89 (Simvito) | 24 | [HTML](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/us.html) | [CSV](datasets/destinations/us.csv) | [esimcompare.co/best-esim/us](https://esimcompare.co/best-esim/us) |
+
+---
+
 ## Structured Open Datasets (CC BY 4.0)
 - [holiday-esim-prices-2026-2027.csv](datasets/holiday-esim-prices-2026-2027.csv) (136 verified destination-provider rows)
 - [holiday-esim-prices-2026-2027.json](datasets/holiday-esim-prices-2026-2027.json) (JSON with metadata and live eSIMCompare links)
