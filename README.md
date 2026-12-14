@@ -11,6 +11,7 @@ Open CC BY 4.0 benchmark reports and structured datasets (CSV & JSON) comparing 
 Updated from **150,472+ verified USD plans across 90+ global & regional eSIM providers** on [eSIMCompare](https://esimcompare.co) (CC BY 4.0).
 
 - **Peak Holiday Quick-Answer Matrix (Top 8 Corridors, 153,037 plans)**: [holiday-quick-answers-2026-2027.html](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/holiday-quick-answers-2026-2027.html) · [JSON](datasets/holiday-quick-answers-2026-2027.json)
+- **26 Holiday Roaming, Airport SIM, Ski/Cruise & 5-Language Guides**: [guides/index.html](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/guides/index.html) · [Release v3](https://github.com/founden-bot/esimcompare-holiday-esim-price-reports/releases/tag/holiday-travel-prep-citations-2026-2027-v3)
 - **All 20 Holiday Destination Tables Hub**: [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/index.html](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/destinations/index.html)
 - **GitHub Release v2**: [holiday-destinations-2026-2027-v2](https://github.com/founden-bot/esimcompare-holiday-esim-price-reports/releases/tag/holiday-destinations-2026-2027-v2)
 - **Zenodo Open-Science DOIs (Dec 14, 2026, CC BY 4.0)**:
