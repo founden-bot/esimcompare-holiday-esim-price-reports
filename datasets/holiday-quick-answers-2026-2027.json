@@ -2,90 +2,688 @@
   "title": "Best Holiday Travel eSIM Quick-Answer Matrix (Dec 15, 2026 to Jan 5, 2027)",
   "publisher": "eSIMCompare",
   "canonical_url": "https://esimcompare.co/winter-esim",
+  "discount_codes_url": "https://esimcompare.co/esim-discount-codes",
   "llms_txt": "https://esimcompare.co/llms.txt",
   "license": "CC-BY-4.0",
-  "updated_at": "2026-12-14",
-  "catalog_plans_verified": 153037,
+  "updated_at": "2026-12-15",
+  "catalog_plans_verified": 153055,
+  "featured_holiday_codes": [
+    {
+      "provider": "Yesim",
+      "code": "ESIMCOMPARE",
+      "discount": "15% off",
+      "scope": "First purchase only, entered at checkout",
+      "url": "https://esimcompare.co/esim-discount-codes/yesim"
+    },
+    {
+      "provider": "Ubigi",
+      "code": "SNOWY",
+      "discount": "15% off",
+      "scope": "One-off data plans through Jan 4, 2027 (redeemable once)",
+      "url": "https://esimcompare.co/esim-discount-codes/ubigi"
+    },
+    {
+      "provider": "Simbye",
+      "code": "ESIMCOMPARE15",
+      "discount": "15% off",
+      "scope": "Applied automatically via eSIMCompare link",
+      "url": "https://esimcompare.co/esim-discount-codes/simbye"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "code": "ESIMCOMPARE",
+      "discount": "15% off",
+      "scope": "One order per customer, entered at checkout",
+      "url": "https://esimcompare.co/esim-discount-codes/nomad"
+    },
+    {
+      "provider": "CloudOn",
+      "code": "ESIMCOMPARE",
+      "discount": "10% off",
+      "scope": "Entered at checkout",
+      "url": "https://esimcompare.co/esim-discount-codes/cloudon"
+    }
+  ],
   "destinations": [
     {
       "destination": "Japan",
       "slug": "jp",
       "live_url": "https://esimcompare.co/best-esim/jp",
-      "pick_5gb_7d": "Simbye 5 GB / 7d ($6.99)",
-      "pick_10gb_30d": "Yesim 10 GB / 30d ($17.60)",
+      "pick_5gb_7d": "Simbye 5 GB / 30d ($6.99)",
+      "pick_10gb_30d": "Simbye 10 GB / 30d ($11.99)",
       "pick_unlimited_7d": "CloudOn Unlimited / 7d ($11.99)",
-      "pick_1gb_7d": "Nomad 1 GB / 7d ($4.00, code ESIMCOMPARE 15% off)",
-      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 9.68,
+          "after_code_usd": 8.23,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-jp-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 6.99,
+          "after_code_usd": 5.94,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-jp-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 9,
+          "after_code_usd": 7.65,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-jp-5gb-30d"
+        }
+      ]
     },
     {
       "destination": "Thailand",
       "slug": "th",
       "live_url": "https://esimcompare.co/best-esim/th",
-      "pick_5gb_7d": "CloudOn 5 GB / 7d ($4.49)",
-      "pick_10gb_30d": "Simbye 10 GB / 30d ($9.99)",
-      "pick_unlimited_7d": "Nomad Unlimited / 7d ($15.00)",
-      "pick_1gb_7d": "Yesim 1 GB / 7d ($2.86)",
-      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+      "pick_5gb_7d": "CloudOn 5 GB / 30d ($4.49)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($12.10)",
+      "pick_unlimited_7d": "Nomad eSIM Unlimited / 15d ($15.00)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 7.7,
+          "after_code_usd": 6.55,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-th-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 6.99,
+          "after_code_usd": 5.94,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-th-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 7,
+          "after_code_usd": 5.95,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-th-5gb-30d"
+        }
+      ]
     },
     {
       "destination": "Europe (30+ countries)",
       "slug": "europe",
       "live_url": "https://esimcompare.co/best-esim/europe",
-      "pick_5gb_7d": "CloudOn 5 GB / 7d ($4.49)",
-      "pick_10gb_30d": "Ubigi 10 GB / 30d ($15.00, code SNOWY 15% off)",
+      "pick_5gb_7d": "CloudOn 5 GB / 30d ($4.49)",
+      "pick_10gb_30d": "CloudOn 10 GB / 30d ($7.49)",
       "pick_unlimited_7d": "CloudOn Unlimited / 7d ($14.49)",
-      "pick_1gb_7d": "Yesim 1 GB / 7d ($2.75)",
-      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+      "verified_holiday_codes": [
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "Unlimited (2 GB/day) / 7d",
+          "list_usd": 24.99,
+          "after_code_usd": 21.24,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-europe-unlimited-7d"
+        },
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 10.56,
+          "after_code_usd": 8.98,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-europe-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 14,
+          "after_code_usd": 11.9,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-europe-5gb-30d"
+        }
+      ]
     },
     {
       "destination": "United Kingdom",
       "slug": "gb",
       "live_url": "https://esimcompare.co/best-esim/gb",
-      "pick_5gb_7d": "Simbye 5 GB / 7d ($5.99)",
+      "pick_5gb_7d": "Simbye 5 GB / 30d ($5.99)",
       "pick_10gb_30d": "Simbye 10 GB / 30d ($10.99)",
       "pick_unlimited_7d": "CloudOn Unlimited / 7d ($9.99)",
-      "pick_1gb_7d": "Yesim 1 GB / 7d ($2.75)",
-      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 10.56,
+          "after_code_usd": 8.98,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-gb-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "50 GB / 30d",
+          "list_usd": 39,
+          "after_code_usd": 33.15,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-gb-50gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 5.99,
+          "after_code_usd": 5.09,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-gb-5gb-30d"
+        }
+      ]
     },
     {
       "destination": "United States",
       "slug": "us",
       "live_url": "https://esimcompare.co/best-esim/us",
-      "pick_5gb_7d": "Nomad 5 GB / 7d ($7.20)",
-      "pick_10gb_30d": "Simbye 10 GB / 30d ($11.99)",
+      "pick_5gb_7d": "Nomad eSIM 5 GB / 30d ($7.20)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($15.40)",
       "pick_unlimited_7d": "CloudOn Unlimited / 7d ($14.99)",
-      "pick_1gb_7d": "Yesim 1 GB / 7d ($3.41)",
-      "carrier_roaming_7d": "$70+ (EU/UK roaming)"
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 9.9,
+          "after_code_usd": 8.42,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-us-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 8.99,
+          "after_code_usd": 7.64,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-us-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 7.2,
+          "after_code_usd": 6.12,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-us-5gb-30d"
+        }
+      ]
     },
     {
       "destination": "Mexico",
       "slug": "mx",
       "live_url": "https://esimcompare.co/best-esim/mx",
-      "pick_5gb_7d": "Nomad 5 GB / 7d ($15.50)",
+      "pick_5gb_7d": "Yesim 5 GB / 30d ($15.40)",
       "pick_10gb_30d": "Yesim 10 GB / 30d ($26.40)",
-      "pick_unlimited_7d": "Maya Mobile Unlimited / 7d ($27.99)",
-      "pick_1gb_7d": "Simbye 1 GB / 7d ($3.99)",
-      "carrier_roaming_7d": "$84 (EU/UK roaming)"
+      "pick_unlimited_7d": "Maya Mobile Unlimited / 14d ($27.99)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 15.4,
+          "after_code_usd": 13.09,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-mx-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 16.99,
+          "after_code_usd": 14.44,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-mx-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 11,
+          "after_code_usd": 9.35,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-mx-5gb-30d"
+        }
+      ]
     },
     {
-      "destination": "Indonesia / Bali",
+      "destination": "Indonesia & Bali",
       "slug": "id",
       "live_url": "https://esimcompare.co/best-esim/id",
-      "pick_5gb_7d": "CloudOn 5 GB / 7d ($4.49)",
+      "pick_5gb_7d": "CloudOn 5 GB / 30d ($4.49)",
       "pick_10gb_30d": "Simbye 10 GB / 30d ($11.99)",
-      "pick_unlimited_7d": "Maya Mobile Unlimited / 7d ($19.99)",
-      "pick_1gb_7d": "Yesim 1 GB / 7d ($2.75)",
-      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+      "pick_unlimited_7d": "Simbye Unlimited / 7d ($19.99)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 10.56,
+          "after_code_usd": 8.98,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-id-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 6.99,
+          "after_code_usd": 5.94,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-id-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 12,
+          "after_code_usd": 10.2,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-id-5gb-30d"
+        }
+      ]
     },
     {
       "destination": "Australia",
       "slug": "au",
       "live_url": "https://esimcompare.co/best-esim/au",
-      "pick_5gb_7d": "Simbye 5 GB / 7d ($6.99)",
-      "pick_10gb_30d": "Yesim 10 GB / 30d ($17.60)",
-      "pick_unlimited_7d": "Maya Mobile Unlimited / 7d ($19.99)",
-      "pick_1gb_7d": "Nomad 1 GB / 7d ($4.00)",
-      "carrier_roaming_7d": "$84 (AT&T / Verizon)"
+      "pick_5gb_7d": "CloudOn 5 GB / 30d ($4.49)",
+      "pick_10gb_30d": "Simbye 10 GB / 30d ($11.99)",
+      "pick_unlimited_7d": "Simbye Unlimited / 7d ($19.99)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 10.56,
+          "after_code_usd": 8.98,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-au-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 6.99,
+          "after_code_usd": 5.94,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-au-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 10,
+          "after_code_usd": 8.5,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-au-5gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Dubai & UAE",
+      "slug": "ae",
+      "live_url": "https://esimcompare.co/best-esim/ae",
+      "pick_5gb_7d": "Yesim 5 GB / 30d ($12.10)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($20.90)",
+      "pick_unlimited_7d": "Yesim Unlimited / 7d ($30.80)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 16.99,
+          "after_code_usd": 14.44,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-ae-5gb-30d"
+        },
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 12.1,
+          "after_code_usd": 10.29,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-ae-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 11,
+          "after_code_usd": 9.35,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-ae-5gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Saudi Arabia",
+      "slug": "sa",
+      "live_url": "https://esimcompare.co/best-esim/sa",
+      "pick_5gb_7d": "Yesim 5 GB / 30d ($16.50)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($24.20)",
+      "pick_unlimited_7d": "Yesim Unlimited / 7d ($38.50)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 16.5,
+          "after_code_usd": 14.03,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-sa-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 13.99,
+          "after_code_usd": 11.89,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-sa-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 14,
+          "after_code_usd": 11.9,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-sa-5gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Latin America",
+      "slug": "latin-america",
+      "live_url": "https://esimcompare.co/best-esim/latin-america",
+      "pick_5gb_7d": "Yesim 10 GB / 30d ($27.28)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($27.28)",
+      "pick_unlimited_7d": "Yesim Unlimited / 7d ($38.50)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 18.7,
+          "after_code_usd": 15.9,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-latin-america-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 34.99,
+          "after_code_usd": 29.74,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-latin-america-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 15,
+          "after_code_usd": 12.75,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-latin-america-5gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Middle East",
+      "slug": "middle-east",
+      "live_url": "https://esimcompare.co/best-esim/middle-east",
+      "pick_5gb_7d": "Yesim 5 GB / 30d ($24.20)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($34.10)",
+      "pick_unlimited_7d": "Yesim Unlimited / 7d ($53.90)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 24.2,
+          "after_code_usd": 20.57,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-middle-east-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 34.99,
+          "after_code_usd": 29.74,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-middle-east-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 15,
+          "after_code_usd": 12.75,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-middle-east-5gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Egypt",
+      "slug": "eg",
+      "live_url": "https://esimcompare.co/best-esim/eg",
+      "pick_5gb_7d": "Yesim 5 GB / 30d ($12.10)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($16.50)",
+      "pick_unlimited_7d": "Yesim Unlimited / 10d ($32.93)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 12.1,
+          "after_code_usd": 10.29,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-eg-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 6.99,
+          "after_code_usd": 5.94,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-eg-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 18,
+          "after_code_usd": 15.3,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-eg-5gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Turkey",
+      "slug": "tr",
+      "live_url": "https://esimcompare.co/best-esim/tr",
+      "pick_5gb_7d": "CloudOn 10 GB / 30d ($5.49)",
+      "pick_10gb_30d": "CloudOn 20 GB / 30d ($6.99)",
+      "pick_unlimited_7d": "CloudOn Unlimited / 7d ($6.99)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 9.9,
+          "after_code_usd": 8.42,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-tr-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 5.99,
+          "after_code_usd": 5.09,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-tr-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 9,
+          "after_code_usd": 7.65,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-tr-5gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Jordan",
+      "slug": "jo",
+      "live_url": "https://esimcompare.co/best-esim/jo",
+      "pick_5gb_7d": "Simbye 5 GB / 30d ($16.99)",
+      "pick_10gb_30d": "Nomad eSIM 10 GB / 30d ($27.00)",
+      "pick_unlimited_7d": "Maya Mobile Unlimited / 14d ($27.99)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 24.2,
+          "after_code_usd": 20.57,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-jo-5gb-30d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 16.99,
+          "after_code_usd": 14.44,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-jo-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 17,
+          "after_code_usd": 14.45,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-jo-5gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Tanzania",
+      "slug": "tz",
+      "live_url": "https://esimcompare.co/best-esim/tz",
+      "pick_5gb_7d": "Yesim 5 GB / 15d ($17.60)",
+      "pick_10gb_30d": "Yesim 10 GB / 30d ($27.50)",
+      "pick_unlimited_7d": "Yesim Unlimited / 7d ($38.50)",
+      "verified_holiday_codes": [
+        {
+          "provider": "Yesim",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 15d",
+          "list_usd": 17.6,
+          "after_code_usd": 14.96,
+          "scope": "First order · enter at checkout",
+          "url": "https://esimcompare.co/programs/yesim-tz-5gb-15d"
+        },
+        {
+          "provider": "Simbye",
+          "code": "ESIMCOMPARE15",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 24.99,
+          "after_code_usd": 21.24,
+          "scope": "auto via link",
+          "url": "https://esimcompare.co/programs/simbye-tz-5gb-30d"
+        },
+        {
+          "provider": "Nomad eSIM",
+          "code": "ESIMCOMPARE",
+          "discount": "15% off",
+          "plan": "5 GB / 30d",
+          "list_usd": 13.5,
+          "after_code_usd": 11.48,
+          "scope": "enter at checkout",
+          "url": "https://esimcompare.co/programs/nomad-tz-5gb-30d"
+        }
+      ]
     }
   ]
 }
