@@ -1,0 +1,292 @@
+{
+  "title": "Dec 16, 2026 to Jan 2, 2027 Peak Holiday Travel eSIM, Carrier Bill-Shock & Airport SIM Benchmarks",
+  "published": "2026-12-16",
+  "license": "CC BY 4.0",
+  "source": "https://esimcompare.co",
+  "catalogue": {
+    "plans": 161918,
+    "providers": 94,
+    "countries": 218,
+    "median_5gb_7d_usd": 6.9
+  },
+  "mcp_endpoint": "https://esimcompare.co/mcp",
+  "llms_index": "https://esimcompare.co/llms.txt",
+  "winter_and_carrier_guides": [
+    {
+      "title": "Saudi Arabia Winter, Riyadh Season & Umrah",
+      "url": "https://esimcompare.co/winter-esim/saudi-arabia-winter-esim",
+      "highlight": "AT&T $120 (10d) vs eSIM from $17.10",
+      "market_or_dest": "sa"
+    },
+    {
+      "title": "Egypt, Hurghada & Sharm el-Sheikh Winter Sun",
+      "url": "https://esimcompare.co/winter-esim/egypt-red-sea-winter-esim",
+      "highlight": "Non-EU roaming vs Cairo/HRG/SSH eSIM",
+      "market_or_dest": "eg"
+    },
+    {
+      "title": "Turkey, Istanbul & Antalya New Year",
+      "url": "https://esimcompare.co/winter-esim/turkey-istanbul-winter-esim",
+      "highlight": "Excluded from EU roaming; install pre-flight",
+      "market_or_dest": "tr"
+    },
+    {
+      "title": "Morocco, Marrakech & Agadir Winter Sun",
+      "url": "https://esimcompare.co/winter-esim/morocco-winter-esim",
+      "highlight": "Excluded from EU roaming; Maroc Telecom/Orange",
+      "market_or_dest": "ma"
+    },
+    {
+      "title": "Qatar & Doha Winter Stopovers",
+      "url": "https://esimcompare.co/winter-esim/qatar-oman-winter-esim",
+      "highlight": "Ooredoo & Vodafone Qatar ready at DOH",
+      "market_or_dest": "qa"
+    },
+    {
+      "title": "South Africa, Cape Town & Safari Summer",
+      "url": "https://esimcompare.co/winter-esim/south-africa-summer-esim",
+      "highlight": "EE \u00a36/day (\u00a350/15d) vs Vodacom/MTN eSIM",
+      "market_or_dest": "za"
+    },
+    {
+      "title": "Brazil, Rio & Reveillon New Year",
+      "url": "https://esimcompare.co/winter-esim/brazil-new-year-esim",
+      "highlight": "No CPF tax ID needed; Vivo/Claro/TIM",
+      "market_or_dest": "br"
+    },
+    {
+      "title": "Telstra International Day Pass (A$10/Day) vs eSIM",
+      "url": "https://esimcompare.co/winter-esim/telstra-roaming-vs-esim",
+      "highlight": "A$100-A$140 per traveler vs eSIM",
+      "market_or_dest": "au"
+    },
+    {
+      "title": "Vodafone Germany EasyTravel vs eSIM",
+      "url": "https://esimcompare.co/winter-esim/vodafone-germany-roaming-vs-esim",
+      "highlight": "Non-EU winter holidays (US, TH, TR, EG, AE, JP)",
+      "market_or_dest": "de"
+    },
+    {
+      "title": "Orange France Pass Voyage vs eSIM",
+      "url": "https://esimcompare.co/winter-esim/orange-france-roaming-vs-esim",
+      "highlight": "Non-EU winter holidays (US, MA, CA, TH, JP, AE)",
+      "market_or_dest": "fr"
+    },
+    {
+      "title": "KPN Netherlands Buiten-EU Bundels vs eSIM",
+      "url": "https://esimcompare.co/winter-esim/kpn-roaming-vs-esim",
+      "highlight": "Non-EU winter holidays (US, TH, TR, AE, JP, ID)",
+      "market_or_dest": "nl"
+    }
+  ],
+  "new_winter_airport_benchmarks": [
+    {
+      "month": "2026-12",
+      "iata": "JED",
+      "airport": "Jeddah",
+      "country_slug": "sa",
+      "counter_seller": "stc",
+      "counter_product": "Sawa Visitor 26",
+      "counter_data": "6 GB, 1 hour local and international minutes",
+      "counter_days": "14",
+      "counter_price_local": "31 SAR",
+      "counter_price_usd": "8.27",
+      "esim_cheapest_usd": "9.30",
+      "esim_provider": "Simvito",
+      "esim_plan_url": "https://esimcompare.co/programs/simvito-sa-10gb-30d",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/jeddah-king-abdulaziz-jed"
+    },
+    {
+      "month": "2026-12",
+      "iata": "RUH",
+      "airport": "Riyadh",
+      "country_slug": "sa",
+      "counter_seller": "stc",
+      "counter_product": "Sawa Visitor 26",
+      "counter_data": "6 GB, 1 hour local and international minutes",
+      "counter_days": "14",
+      "counter_price_local": "31 SAR",
+      "counter_price_usd": "8.27",
+      "esim_cheapest_usd": "9.30",
+      "esim_provider": "Simvito",
+      "esim_plan_url": "https://esimcompare.co/programs/simvito-sa-10gb-30d",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/riyadh-king-khalid-ruh"
+    },
+    {
+      "month": "2026-12",
+      "iata": "CAI",
+      "airport": "Cairo",
+      "country_slug": "eg",
+      "counter_seller": "Vodafone Egypt",
+      "counter_product": "Airport Tourist SIM",
+      "counter_data": "9 GB",
+      "counter_days": "30",
+      "counter_price_local": "$6",
+      "counter_price_usd": "6.00",
+      "esim_cheapest_usd": "8.35",
+      "esim_provider": "Rewild",
+      "esim_plan_url": "https://esimcompare.co/programs/rewild-eg-10gb-30d",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/cairo-international-cai"
+    },
+    {
+      "month": "2026-12",
+      "iata": "HRG",
+      "airport": "Hurghada",
+      "country_slug": "eg",
+      "counter_seller": "Vodafone Egypt",
+      "counter_product": "Airport Tourist SIM",
+      "counter_data": "30 GB, 200 local minutes, 30 international minutes",
+      "counter_days": "30",
+      "counter_price_local": "$10",
+      "counter_price_usd": "10.00",
+      "esim_cheapest_usd": "20.12",
+      "esim_provider": "Simvito",
+      "esim_plan_url": "https://esimcompare.co/programs/simvito-eg-30gb-30d",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/hurghada-hrg"
+    },
+    {
+      "month": "2026-12",
+      "iata": "SSH",
+      "airport": "Sharm El Sheikh",
+      "country_slug": "eg",
+      "counter_seller": "Vodafone Egypt",
+      "counter_product": "Tourist SIM",
+      "counter_data": "21 GB",
+      "counter_days": "30",
+      "counter_price_local": "$11",
+      "counter_price_usd": "11.00",
+      "esim_cheapest_usd": "20.12",
+      "esim_provider": "Simvito",
+      "esim_plan_url": "https://esimcompare.co/programs/simvito-eg-30gb-30d",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/sharm-el-sheikh-ssh"
+    },
+    {
+      "month": "2026-12",
+      "iata": "DOH",
+      "airport": "Doha Hamad",
+      "country_slug": "qa",
+      "counter_seller": "Ooredoo Qatar",
+      "counter_product": "Visitor SIM Go",
+      "counter_data": "6 GB, 25 local minutes",
+      "counter_days": "7",
+      "counter_price_local": "$20.55",
+      "counter_price_usd": "20.55",
+      "esim_cheapest_usd": "9.99",
+      "esim_provider": "CloudOn",
+      "esim_plan_url": "https://esimcompare.co/programs/cloudon-qa-10gb-30d",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/doha-hamad-doh"
+    },
+    {
+      "month": "2026-12",
+      "iata": "AUH",
+      "airport": "Abu Dhabi",
+      "country_slug": "ae",
+      "counter_seller": "du",
+      "counter_product": "Tourist bundle, unlimited data, 7 days",
+      "counter_data": "unlimited, 100 local and international minutes",
+      "counter_days": "7",
+      "counter_price_local": "199 AED",
+      "counter_price_usd": "54.19",
+      "esim_cheapest_usd": "",
+      "esim_provider": "",
+      "esim_plan_url": "",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/abu-dhabi-zayed-auh"
+    },
+    {
+      "month": "2026-12",
+      "iata": "AYT",
+      "airport": "Antalya",
+      "country_slug": "tr",
+      "counter_seller": "T\u00fcrk Telekom",
+      "counter_product": "Tourist Welcome Package 10 GB, 7 days",
+      "counter_data": "10 GB, 250 minutes, 250 SMS",
+      "counter_days": "7",
+      "counter_price_local": "320 TRY",
+      "counter_price_usd": "6.29",
+      "esim_cheapest_usd": "3.37",
+      "esim_provider": "Rewild",
+      "esim_plan_url": "https://esimcompare.co/programs/rewild-tr-10gb-30d",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/antalya-ayt"
+    },
+    {
+      "month": "2026-12",
+      "iata": "ZRH",
+      "airport": "Zurich",
+      "country_slug": "ch",
+      "counter_seller": "Swisscom",
+      "counter_product": "Prepaid Flat 7",
+      "counter_data": "unlimited data (50 Mbit/s download), unlimited Swiss calls and SMS",
+      "counter_days": "7",
+      "counter_price_local": "20 CHF",
+      "counter_price_usd": "23.22",
+      "esim_cheapest_usd": "",
+      "esim_provider": "",
+      "esim_plan_url": "",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/zurich-zrh"
+    },
+    {
+      "month": "2026-12",
+      "iata": "GVA",
+      "airport": "Geneva",
+      "country_slug": "ch",
+      "counter_seller": "Swisscom",
+      "counter_product": "Prepaid Flat 7",
+      "counter_data": "unlimited data (50 Mbit/s download), unlimited Swiss calls and SMS",
+      "counter_days": "7",
+      "counter_price_local": "20 CHF",
+      "counter_price_usd": "23.22",
+      "esim_cheapest_usd": "",
+      "esim_provider": "",
+      "esim_plan_url": "",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/geneva-gva"
+    },
+    {
+      "month": "2026-12",
+      "iata": "AMS",
+      "airport": "Amsterdam Schiphol",
+      "country_slug": "nl",
+      "counter_seller": "Vodafone Netherlands",
+      "counter_product": "Prepaid 1 week Unlimited",
+      "counter_data": "unlimited data in the Netherlands",
+      "counter_days": "7",
+      "counter_price_local": "\u20ac14",
+      "counter_price_usd": "15.16",
+      "esim_cheapest_usd": "",
+      "esim_provider": "",
+      "esim_plan_url": "",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/amsterdam-schiphol-ams"
+    },
+    {
+      "month": "2026-12",
+      "iata": "MAD",
+      "airport": "Madrid Barajas",
+      "country_slug": "es",
+      "counter_seller": "Vodafone Spain",
+      "counter_product": "Prepago S, 28 days",
+      "counter_data": "100 GB in Spain (15 GB of it usable in the EU and UK)",
+      "counter_days": "28",
+      "counter_price_local": "\u20ac10",
+      "counter_price_usd": "10.83",
+      "esim_cheapest_usd": "41.47",
+      "esim_provider": "Roamify",
+      "esim_plan_url": "https://esimcompare.co/programs/roamify-es-100gb-30d",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/madrid-barajas-mad"
+    },
+    {
+      "month": "2026-12",
+      "iata": "LAX",
+      "airport": "Los Angeles LAX",
+      "country_slug": "us",
+      "counter_seller": "T-Mobile Prepaid",
+      "counter_product": "U.S. Pass eSIM, 7 days",
+      "counter_data": "14 GB high-speed hotspot data, unlimited talk and text",
+      "counter_days": "7",
+      "counter_price_local": "$25",
+      "counter_price_usd": "25.00",
+      "esim_cheapest_usd": "7.09",
+      "esim_provider": "Billion Connect",
+      "esim_plan_url": "https://esimcompare.co/programs/billionconnect-us-unlimited-7d",
+      "airport_page_url": "https://esimcompare.co/airport-sim-card/los-angeles-lax"
+    }
+  ]
+}
