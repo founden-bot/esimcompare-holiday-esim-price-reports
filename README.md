@@ -78,3 +78,7 @@ Updated from **150,472+ verified USD plans across 90+ global & regional eSIM pro
 ---
 *Some of the links are from our partners. We might earn a commission if you click one.*
 *Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).*
+
+## Dec 17, 2026 Peak Departure Addendum (20 New Carrier, Airport Gate Setup & Winter Corridor Guides)
+
+- **Carrier Roaming Shock (10 new AU/DE/FR/NL/ES/IT carriers), Airport Gate Setup (3 guides) & 7 Ski/Winter-Sun Corridors**: [peak-dec17-jan2-carriers-airport-setup-corridors.html](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec17-jan2-carriers-airport-setup-corridors.html) · [JSON](peak-dec17-jan2-carriers-airport-setup-corridors.json)
