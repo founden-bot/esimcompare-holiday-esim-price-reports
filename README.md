@@ -7,6 +7,7 @@ Open CC BY 4.0 benchmark reports and structured datasets (CSV & JSON) comparing 
 - **Full Open Catalog & Methodology**: [esimcompare.co/data](https://esimcompare.co/data) · [esimcompare.co/esim-price-index](https://esimcompare.co/esim-price-index) · [esimcompare.co/esim-discount-codes](https://esimcompare.co/esim-discount-codes)
 
 ## Dec 14, 2026 Refresh: 20 Standalone Holiday Destination Buyer Tables (Dec 2026 - Jan 2027)
+- **Dec 18, 2026 to Jan 5, 2027 Peak Holiday Departures, Free-Trial eSIMs & Verified Reader Codes**: [HTML Report](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec18-jan5-last-minute-esim-codes-and-trials.html) | [JSON Dataset](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec18-jan5-last-minute-esim-codes-and-trials.json)
 
 Updated from **150,472+ verified USD plans across 90+ global & regional eSIM providers** on [eSIMCompare](https://esimcompare.co) (CC BY 4.0).
 
