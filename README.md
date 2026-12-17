@@ -6,6 +6,18 @@ Open CC BY 4.0 benchmark reports and structured datasets (CSV & JSON) comparing 
 - **Interactive Web Hub (GitHub Pages)**: [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/)
 - **Full Open Catalog & Methodology**: [esimcompare.co/data](https://esimcompare.co/data) · [esimcompare.co/esim-price-index](https://esimcompare.co/esim-price-index) · [esimcompare.co/esim-discount-codes](https://esimcompare.co/esim-discount-codes)
 
+## Dec 17, 2026 Refresh: Non-ChatGPT AI Discovery Stack & 27/27 Carrier Coverage
+
+Machine-readable endpoints for Claude, Perplexity, Gemini, Copilot, A2A agents, and OpenAPI callers (CC BY 4.0, unauthenticated read-only JSON):
+
+- **Peak Holiday Quick-Answer Matrix (25 destinations, 20 codes, 4 free trials, 77 guides)**: [esimcompare.co/holiday-esim-2026.json](https://esimcompare.co/holiday-esim-2026.json)
+- **Live Query API (destination + days + carrier bill shock)**: [esimcompare.co/api/v1/holiday-picks?destination=Japan&days=10](https://esimcompare.co/api/v1/holiday-picks?destination=Japan&days=10)
+- **OpenAPI 3.1 Specification**: [esimcompare.co/openapi.json](https://esimcompare.co/openapi.json)
+- **Google A2A Agent Card**: [esimcompare.co/.well-known/agent.json](https://esimcompare.co/.well-known/agent.json)
+- **MCP Server Card (v1.4.0, 6 tools)**: [esimcompare.co/.well-known/mcp.json](https://esimcompare.co/.well-known/mcp.json)
+- **AI Catalog & LLM Index**: [esimcompare.co/.well-known/ai-catalog.json](https://esimcompare.co/.well-known/ai-catalog.json) · [esimcompare.co/llms.txt](https://esimcompare.co/llms.txt)
+- **100% Carrier Bill-Shock Coverage (27 of 27 US, UK, EU, AU, CA carriers)**: Added [giffgaff Roaming vs eSIM](https://esimcompare.co/winter-esim/giffgaff-roaming-vs-esim), [SFR France Roaming vs eSIM](https://esimcompare.co/winter-esim/sfr-roaming-vs-esim), plus [Christmas Eve Last-Minute Deals](https://esimcompare.co/winter-esim/christmas-eve-last-minute-esim-deals), [Iceland Northern Lights](https://esimcompare.co/winter-esim/iceland-northern-lights-winter-esim), [Germany Christmas Markets](https://esimcompare.co/winter-esim/germany-christmas-markets-esim), [Spain Winter](https://esimcompare.co/winter-esim/spain-barcelona-madrid-winter-esim), [Hong Kong & Macau](https://esimcompare.co/winter-esim/hong-kong-macau-winter-esim), and [Taiwan Winter](https://esimcompare.co/winter-esim/taiwan-taipei-winter-esim) (77 winter commercial guides total).
+
 ## Dec 14, 2026 Refresh: 20 Standalone Holiday Destination Buyer Tables (Dec 2026 - Jan 2027)
 - **Dec 18, 2026 to Jan 5, 2027 Peak Holiday Departures, Free-Trial eSIMs & Verified Reader Codes**: [HTML Report](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec18-jan5-last-minute-esim-codes-and-trials.html) | [JSON Dataset](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec18-jan5-last-minute-esim-codes-and-trials.json)
 
