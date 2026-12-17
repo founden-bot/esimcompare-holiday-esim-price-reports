@@ -1,0 +1,402 @@
+{
+  "title": "Peak Christmas & New Year Travel eSIM Departure Matrix, Free Trials & Reader Codes (Dec 18, 2026 to Jan 5, 2027)",
+  "published": "2026-12-17",
+  "license": "CC BY 4.0",
+  "source": "https://esimcompare.co",
+  "catalog": {
+    "plans": 167484,
+    "providers": 122,
+    "destinations": 226,
+    "winterGuides": 69
+  },
+  "free_trial_esims": [
+    {
+      "slug": "gigsky-trial",
+      "name": "GigSky free trial eSIM",
+      "facts": "100 MB for 7 days · 125 countries · no card",
+      "pitch": "GigSky gives a free trial eSIM: 100 MB valid for 7 days in 125 countries, no card required. Search your destination in GigSky's app to see whether it offers the free plan there; GigSky suggests installing it on Wi-Fi right before your trip.",
+      "detailsUrl": "https://esimcompare.co/winter-esim/free-trial-esim-holiday-travel"
+    },
+    {
+      "slug": "gigsky-visa",
+      "name": "GigSky free data for Visa cardholders",
+      "facts": "up to 3 GB · 175+ countries · eligible Visa cards",
+      "pitch": "An eligible Visa card (GigSky names Infinite, Signature and Platinum cards) can unlock up to 3 GB of free data valid in 175+ countries, and up to 30% off GigSky plans. You enter your card in GigSky's app, which checks whether it qualifies.",
+      "detailsUrl": "https://esimcompare.co/winter-esim/free-trial-esim-holiday-travel"
+    },
+    {
+      "slug": "eskimo-gift",
+      "name": "Eskimo: 1 GB of Global Data free",
+      "facts": "1 GB · new Eskimo users · code ESIMCOMPARE",
+      "pitch": "New Eskimo users get 1 GB of Eskimo's Global Data free with eSIMCompare's gift code ESIMCOMPARE (entered when signing up in Eskimo's app), until 5 November 2027. Check in Eskimo's app that its Global Data covers your destination.",
+      "detailsUrl": "https://esimcompare.co/winter-esim/free-trial-esim-holiday-travel"
+    },
+    {
+      "slug": "roamless-free",
+      "name": "Roamless: free trial eSIM data (up to 625 MB)",
+      "facts": "up to 625 MB free · 164 countries · no expiry · no card",
+      "pitch": "New Roamless users receive free non-expiring data (up to 625 MB in the US, UK, Germany, France and Turkey; 500 MB in Japan and Thailand; 164 countries covered) with no credit card required on one reusable global eSIM. Use code ESIMCOMPARE35 for 35% off paid plans (up to $10 total, valid through 15 January 2027).",
+      "detailsUrl": "https://esimcompare.co/winter-esim/free-trial-esim-holiday-travel"
+    }
+  ],
+  "peak_departure_corridors": [
+    {
+      "destination": "Japan",
+      "slug": "jp",
+      "days": 10,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 120,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 14.96,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 105.04,
+      "url": "https://esimcompare.co/best-esim/jp",
+      "reminderUrl": "https://esimcompare.co/best-esim/jp#trip-reminder"
+    },
+    {
+      "destination": "Europe (multi-country)",
+      "slug": "europe",
+      "days": 10,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 120,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 14.96,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 105.04,
+      "url": "https://esimcompare.co/best-esim/europe",
+      "reminderUrl": "https://esimcompare.co/best-esim/europe#trip-reminder"
+    },
+    {
+      "destination": "Thailand",
+      "slug": "th",
+      "days": 10,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 120,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 10.29,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 109.71,
+      "url": "https://esimcompare.co/best-esim/th",
+      "reminderUrl": "https://esimcompare.co/best-esim/th#trip-reminder"
+    },
+    {
+      "destination": "Mexico",
+      "slug": "mx",
+      "days": 7,
+      "carrier": "Vodafone (UK)",
+      "carrierUsd": 72.7,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 22.44,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 50.26,
+      "url": "https://esimcompare.co/best-esim/mx",
+      "reminderUrl": "https://esimcompare.co/best-esim/mx#trip-reminder"
+    },
+    {
+      "destination": "Dubai & UAE",
+      "slug": "ae",
+      "days": 7,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 84,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 17.77,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 66.23,
+      "url": "https://esimcompare.co/best-esim/ae",
+      "reminderUrl": "https://esimcompare.co/best-esim/ae#trip-reminder"
+    },
+    {
+      "destination": "Saudi Arabia",
+      "slug": "sa",
+      "days": 10,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 120,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 20.57,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 99.43,
+      "url": "https://esimcompare.co/best-esim/sa",
+      "reminderUrl": "https://esimcompare.co/best-esim/sa#trip-reminder"
+    },
+    {
+      "destination": "Egypt",
+      "slug": "eg",
+      "days": 7,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 84,
+      "pickProvider": "Voyafi",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 12.64,
+      "code": "ESIMCOMPARE",
+      "codeOff": "10% off",
+      "savingsUsd": 71.36,
+      "url": "https://esimcompare.co/best-esim/eg",
+      "reminderUrl": "https://esimcompare.co/best-esim/eg#trip-reminder"
+    },
+    {
+      "destination": "Turkey",
+      "slug": "tr",
+      "days": 7,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 84,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 13.09,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 70.91,
+      "url": "https://esimcompare.co/best-esim/tr",
+      "reminderUrl": "https://esimcompare.co/best-esim/tr#trip-reminder"
+    },
+    {
+      "destination": "Colombia",
+      "slug": "co",
+      "days": 10,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 120,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 23.19,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 96.81,
+      "url": "https://esimcompare.co/best-esim/co",
+      "reminderUrl": "https://esimcompare.co/best-esim/co#trip-reminder"
+    },
+    {
+      "destination": "Peru",
+      "slug": "pe",
+      "days": 10,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 120,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 23.38,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 96.62,
+      "url": "https://esimcompare.co/best-esim/pe",
+      "reminderUrl": "https://esimcompare.co/best-esim/pe#trip-reminder"
+    },
+    {
+      "destination": "Aruba",
+      "slug": "aw",
+      "days": 7,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 84,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 61.71,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 22.29,
+      "url": "https://esimcompare.co/best-esim/aw",
+      "reminderUrl": "https://esimcompare.co/best-esim/aw#trip-reminder"
+    },
+    {
+      "destination": "Portugal & Madeira",
+      "slug": "pt",
+      "days": 7,
+      "carrier": "AT&T (US)",
+      "carrierUsd": 84,
+      "pickProvider": "Yesim",
+      "pickData": "10 GB",
+      "pickValidityDays": 30,
+      "pickUsd": 14.96,
+      "code": "ESIMCOMPARE",
+      "codeOff": "15% off",
+      "savingsUsd": 69.04,
+      "url": "https://esimcompare.co/best-esim/pt",
+      "reminderUrl": "https://esimcompare.co/best-esim/pt#trip-reminder"
+    }
+  ],
+  "active_holiday_codes": [
+    {
+      "provider": "Roamless",
+      "code": "ESIMCOMPARE35",
+      "discount": "35% off (at most $10)",
+      "pct": 35,
+      "url": "https://esimcompare.co/esim-discount-codes/roamless"
+    },
+    {
+      "provider": "Kolet",
+      "code": "ESIMCOMPARE20",
+      "discount": "20% off",
+      "pct": 20,
+      "url": "https://esimcompare.co/esim-discount-codes/kolet"
+    },
+    {
+      "provider": "Airalo",
+      "code": "NEWTOAIRALO15",
+      "discount": "15% off (at most $3)",
+      "pct": 15,
+      "url": "https://esimcompare.co/esim-discount-codes/airalo"
+    },
+    {
+      "provider": "eSIMPal",
+      "code": "ESIMCOMPARE15",
+      "discount": "15% off",
+      "pct": 15,
+      "url": "https://esimcompare.co/esim-discount-codes/esimpal"
+    },
+    {
+      "provider": "GigSky",
+      "code": "eSIMCompare15",
+      "discount": "15% off",
+      "pct": 15,
+      "url": "https://esimcompare.co/esim-discount-codes/gigsky"
+    },
+    {
+      "provider": "Nomad eSIM",
+      "code": "ESIMCOMPARE",
+      "discount": "15% off",
+      "pct": 15,
+      "url": "https://esimcompare.co/esim-discount-codes/nomad"
+    },
+    {
+      "provider": "Simbye",
+      "code": "ESIMCOMPARE15",
+      "discount": "15% off",
+      "pct": 15,
+      "url": "https://esimcompare.co/esim-discount-codes/simbye"
+    },
+    {
+      "provider": "Tutu eSIM",
+      "code": "ESIMCOMPARE15",
+      "discount": "up to 15% off",
+      "pct": 15,
+      "url": "https://esimcompare.co/esim-discount-codes/tutuesim"
+    },
+    {
+      "provider": "Yatelo",
+      "code": "Our link",
+      "discount": "15% off",
+      "pct": 15,
+      "url": "https://esimcompare.co/esim-discount-codes/yatelo"
+    },
+    {
+      "provider": "Yesim",
+      "code": "ESIMCOMPARE",
+      "discount": "15% off",
+      "pct": 15,
+      "url": "https://esimcompare.co/esim-discount-codes/yesim"
+    },
+    {
+      "provider": "Ubigi",
+      "code": "SNOWY",
+      "discount": "15% off through 2027-01-04",
+      "pct": 15,
+      "url": "https://esimcompare.co/esim-discount-codes/ubigi"
+    },
+    {
+      "provider": "ALO eSIM",
+      "code": "ESIMCOMPARE",
+      "discount": "10% off",
+      "pct": 10,
+      "url": "https://esimcompare.co/esim-discount-codes/aloesim"
+    },
+    {
+      "provider": "alodata",
+      "code": "ESIMCOMPARE10",
+      "discount": "10% off",
+      "pct": 10,
+      "url": "https://esimcompare.co/esim-discount-codes/alodata"
+    },
+    {
+      "provider": "Atlas eSIM",
+      "code": "ESIMCOMPARE10",
+      "discount": "10% off",
+      "pct": 10,
+      "url": "https://esimcompare.co/esim-discount-codes/atlasesim"
+    },
+    {
+      "provider": "Billion Connect",
+      "code": "ESIMCOMPARE10",
+      "discount": "10% off",
+      "pct": 10,
+      "url": "https://esimcompare.co/esim-discount-codes/billionconnect"
+    },
+    {
+      "provider": "CloudOn",
+      "code": "ESIMCOMPARE",
+      "discount": "10% off",
+      "pct": 10,
+      "url": "https://esimcompare.co/esim-discount-codes/cloudon"
+    },
+    {
+      "provider": "eSIM Prime",
+      "code": "eSIMPRIME10",
+      "discount": "10% off",
+      "pct": 10,
+      "url": "https://esimcompare.co/esim-discount-codes/esimprime"
+    },
+    {
+      "provider": "eSIM24",
+      "code": "ESIMCOMPARE10",
+      "discount": "10% off",
+      "pct": 10,
+      "url": "https://esimcompare.co/esim-discount-codes/esim24"
+    }
+  ],
+  "new_dec18_jan5_guides": [
+    {
+      "slug": "free-trial-esim-holiday-travel",
+      "title": "Free Trial eSIMs for Christmas & New Year Travel (No Credit Card, 2026/2027)",
+      "shortTitle": "Free Trial eSIMs (No Card)",
+      "url": "https://esimcompare.co/winter-esim/free-trial-esim-holiday-travel"
+    },
+    {
+      "slug": "christmas-new-year-family-esim-setup",
+      "title": "Family Christmas & New Year eSIM Setup: Multiple Phones Without $48/Day Roaming (2026/2027)",
+      "shortTitle": "Family Multi-Phone Holiday eSIM",
+      "url": "https://esimcompare.co/winter-esim/christmas-new-year-family-esim-setup"
+    },
+    {
+      "slug": "colombia-cartagena-medellin-winter-esim",
+      "title": "Best eSIM for Colombia Winter & New Year Trips: Cartagena, Medellin & Bogota (2026/2027)",
+      "shortTitle": "Colombia Winter Sun",
+      "url": "https://esimcompare.co/winter-esim/colombia-cartagena-medellin-winter-esim"
+    },
+    {
+      "slug": "peru-machu-picchu-winter-esim",
+      "title": "Best eSIM for Peru Holiday Trips: Lima, Cusco & Machu Picchu (2026/2027)",
+      "shortTitle": "Peru & Cusco Holiday",
+      "url": "https://esimcompare.co/winter-esim/peru-machu-picchu-winter-esim"
+    },
+    {
+      "slug": "aruba-curacao-caribbean-winter-esim",
+      "title": "Best eSIM for Aruba Winter & New Year Beach Trips (2026/2027)",
+      "shortTitle": "Aruba Winter Beach",
+      "url": "https://esimcompare.co/winter-esim/aruba-curacao-caribbean-winter-esim"
+    },
+    {
+      "slug": "portugal-madeira-lisbon-winter-esim",
+      "title": "Best eSIM for Portugal, Lisbon & Madeira New Year Trips (2026/2027)",
+      "shortTitle": "Portugal & Madeira NYE",
+      "url": "https://esimcompare.co/winter-esim/portugal-madeira-lisbon-winter-esim"
+    }
+  ]
+}
