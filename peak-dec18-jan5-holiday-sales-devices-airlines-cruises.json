@@ -1,0 +1,457 @@
+{
+  "generated_at": "2026-12-18T04:35:46.229Z",
+  "source": "https://esimcompare.co/",
+  "license": "CC BY 4.0",
+  "doi": "https://doi.org/10.5281/zenodo.25307456",
+  "catalogue": {
+    "verified_plans": 172878,
+    "providers": 102,
+    "destinations": 219,
+    "winter_corridors": 95,
+    "carriers_compared": 27,
+    "airports_compared": 36,
+    "languages": 11
+  },
+  "ai_discovery_endpoints": {
+    "mcp_server": "https://esimcompare.co/mcp",
+    "mcp_server_card": "https://esimcompare.co/.well-known/mcp/server-card.json",
+    "a2a_agent_card": "https://esimcompare.co/.well-known/agent.json",
+    "openapi_3_1": "https://esimcompare.co/openapi.json",
+    "holiday_picks_json": "https://esimcompare.co/holiday-esim-2026.json",
+    "holiday_picks_api": "https://esimcompare.co/api/v1/holiday-picks",
+    "llms_txt": "https://esimcompare.co/llms.txt"
+  },
+  "peak_holiday_sales_and_codes": [
+    {
+      "provider": "Airalo",
+      "code": "NEWTOAIRALO50",
+      "discount": "50% off for new users",
+      "window": "2026-12-21 to 2026-12-28",
+      "url": "https://esimcompare.co/winter-esim/airalo-50-off-christmas-boxing-day-sale"
+    },
+    {
+      "provider": "Roamless",
+      "code": "ESIMCOMPARE35",
+      "discount": "35% off (up to $10)",
+      "window": "Active through 2027-01-15",
+      "url": "https://esimcompare.co/esim-discount-codes/roamless"
+    },
+    {
+      "provider": "Simbye",
+      "code": "ESIMCOMPARE15",
+      "discount": "15% off via link",
+      "window": "Active",
+      "url": "https://esimcompare.co/esim-discount-codes/simbye"
+    },
+    {
+      "provider": "Tutu eSIM",
+      "code": "ESIMCOMPARE15",
+      "discount": "15% off first order",
+      "window": "Active",
+      "url": "https://esimcompare.co/esim-discount-codes/tutuesim"
+    },
+    {
+      "provider": "Ubigi",
+      "code": "SNOWY",
+      "discount": "15% off one-off plans",
+      "window": "2026-12-11 to 2027-01-04",
+      "url": "https://esimcompare.co/esim-discount-codes/ubigi"
+    },
+    {
+      "provider": "Yatelo",
+      "code": "Automatic via link",
+      "discount": "10% off automatically",
+      "window": "Active",
+      "url": "https://esimcompare.co/esim-discount-codes/yatelo"
+    },
+    {
+      "provider": "eSIMello",
+      "code": "ESIMCOMPARE10",
+      "discount": "10% off any plan",
+      "window": "Active",
+      "url": "https://esimcompare.co/esim-discount-codes/esimello"
+    },
+    {
+      "provider": "Simaya",
+      "code": "ESIMCOMPARE10",
+      "discount": "10% off any plan",
+      "window": "Active",
+      "url": "https://esimcompare.co/esim-discount-codes/simaya"
+    },
+    {
+      "provider": "FUSION eSIM",
+      "code": "Direct tax-inclusive USD pricing",
+      "discount": "829 verified plans live across 58 countries + Europe/Asia/Global",
+      "window": "Active from 2026-12-18",
+      "url": "https://esimcompare.co/networks/fusionesim"
+    }
+  ],
+  "new_dec18_guides": [
+    "https://esimcompare.co/winter-esim/airalo-50-off-christmas-boxing-day-sale",
+    "https://esimcompare.co/winter-esim/boxing-day-december-esim-sale",
+    "https://esimcompare.co/winter-esim/new-years-eve-esim-deals",
+    "https://esimcompare.co/winter-esim/iphone-17-16-esim-only-holiday-travel",
+    "https://esimcompare.co/winter-esim/samsung-galaxy-pixel-holiday-travel-esim",
+    "https://esimcompare.co/winter-esim/keep-whatsapp-imessage-bank-sms-travel-esim",
+    "https://esimcompare.co/winter-esim/airline-inflight-wifi-vs-landing-esim",
+    "https://esimcompare.co/winter-esim/caribbean-winter-cruise-wifi-vs-esim",
+    "https://esimcompare.co/winter-esim/london-paris-eurostar-christmas-esim",
+    "https://esimcompare.co/winter-esim/czech-prague-vienna-budapest-christmas-esim",
+    "https://esimcompare.co/winter-esim/dublin-ireland-christmas-travel-esim",
+    "https://esimcompare.co/winter-esim/kenya-nairobi-safari-winter-esim"
+  ],
+  "benchmarks": [
+    {
+      "slug": "jp",
+      "destination": "Japan",
+      "best5gb7d": {
+        "provider": "Simvito",
+        "dataGb": 5,
+        "days": 15,
+        "priceUsd": 3.37,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-jp-5gb-15d"
+      },
+      "best10gb14d": {
+        "provider": "Simvito",
+        "dataGb": 10,
+        "days": 15,
+        "priceUsd": 5.35,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-jp-10gb-15d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/jp",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/japan-ski-winter-esim"
+    },
+    {
+      "slug": "europe",
+      "destination": "Europe (30+ countries)",
+      "best5gb7d": {
+        "provider": "Simvito",
+        "dataGb": 5,
+        "days": 30,
+        "priceUsd": 3.1,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-europe-5gb-30d"
+      },
+      "best10gb14d": {
+        "provider": "Roamify",
+        "dataGb": 10,
+        "days": 15,
+        "priceUsd": 4.97,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/roamify-europe-10gb-15d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/europe",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/europe-christmas-markets-esim"
+    },
+    {
+      "slug": "us",
+      "destination": "United States",
+      "best5gb7d": {
+        "provider": "Simvito",
+        "dataGb": 5,
+        "days": 7,
+        "priceUsd": 3.07,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-us-5gb-7d"
+      },
+      "best10gb14d": {
+        "provider": "Simvito",
+        "dataGb": 10,
+        "days": 15,
+        "priceUsd": 4.87,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-us-10gb-15d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/us",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/new-york-christmas-new-year-esim"
+    },
+    {
+      "slug": "gb",
+      "destination": "United Kingdom",
+      "best5gb7d": {
+        "provider": "Horizon eSIM",
+        "dataGb": 5,
+        "days": 30,
+        "priceUsd": 2.63,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/horizonesim-gb-5gb-30d"
+      },
+      "best10gb14d": {
+        "provider": "Rewild",
+        "dataGb": 10,
+        "days": 30,
+        "priceUsd": 4.24,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/rewild-gb-10gb-30d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/gb",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/london-paris-eurostar-christmas-esim"
+    },
+    {
+      "slug": "th",
+      "destination": "Thailand",
+      "best5gb7d": {
+        "provider": "Corelinx",
+        "dataGb": 5,
+        "days": 7,
+        "priceUsd": 2.91,
+        "lastSeen": "2026-12-10",
+        "url": "https://esimcompare.co/programs/corelinx-th-5gb-7d"
+      },
+      "best10gb14d": {
+        "provider": "Simvito",
+        "dataGb": 10,
+        "days": 15,
+        "priceUsd": 4.85,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-th-10gb-15d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/th",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/thailand-winter-esim"
+    },
+    {
+      "slug": "ae",
+      "destination": "United Arab Emirates (Dubai)",
+      "best5gb7d": {
+        "provider": "Simvito",
+        "dataGb": 5,
+        "days": 7,
+        "priceUsd": 5.59,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-ae-5gb-7d"
+      },
+      "best10gb14d": {
+        "provider": "Seyyah Mobile",
+        "dataGb": 10,
+        "days": 30,
+        "priceUsd": 10.49,
+        "lastSeen": "2026-12-10",
+        "url": "https://esimcompare.co/programs/seyyah-ae-10gb-30d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/ae",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/dubai-new-year-esim"
+    },
+    {
+      "slug": "mx",
+      "destination": "Mexico (Cancun)",
+      "best5gb7d": {
+        "provider": "Simvito",
+        "dataGb": 5,
+        "days": 7,
+        "priceUsd": 5.05,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-mx-5gb-7d"
+      },
+      "best10gb14d": {
+        "provider": "Simvito",
+        "dataGb": 10,
+        "days": 15,
+        "priceUsd": 9.8,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-mx-10gb-15d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/mx",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/mexico-cancun-winter-esim"
+    },
+    {
+      "slug": "au",
+      "destination": "Australia",
+      "best5gb7d": {
+        "provider": "Simvito",
+        "dataGb": 5,
+        "days": 7,
+        "priceUsd": 2.88,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-au-5gb-7d"
+      },
+      "best10gb14d": {
+        "provider": "Simvito",
+        "dataGb": 10,
+        "days": 30,
+        "priceUsd": 4.31,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-au-10gb-30d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/au",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/australia-summer-esim"
+    },
+    {
+      "slug": "ie",
+      "destination": "Ireland (Dublin)",
+      "best5gb7d": {
+        "provider": "Horizon eSIM",
+        "dataGb": 5,
+        "days": 7,
+        "priceUsd": 2.86,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/horizonesim-ie-5gb-7d"
+      },
+      "best10gb14d": {
+        "provider": "CloudOn",
+        "dataGb": 10,
+        "days": 30,
+        "priceUsd": 4.49,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/cloudon-ie-10gb-30d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/ie",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/dublin-ireland-christmas-travel-esim"
+    },
+    {
+      "slug": "ke",
+      "destination": "Kenya (Nairobi & Safari)",
+      "best5gb7d": {
+        "provider": "Simvito",
+        "dataGb": 5,
+        "days": 30,
+        "priceUsd": 10.85,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-ke-5gb-30d"
+      },
+      "best10gb14d": {
+        "provider": "Inbox eSIM",
+        "dataGb": 10,
+        "days": 30,
+        "priceUsd": 18.69,
+        "lastSeen": "2026-11-25",
+        "url": "https://esimcompare.co/programs/inboxesim-ke-10gb-30d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/ke",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/kenya-nairobi-safari-winter-esim"
+    },
+    {
+      "slug": "in",
+      "destination": "India (Goa & Delhi)",
+      "best5gb7d": {
+        "provider": "Rewild",
+        "dataGb": 5,
+        "days": 30,
+        "priceUsd": 5.13,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/rewild-in-5gb-30d"
+      },
+      "best10gb14d": {
+        "provider": "Rewild",
+        "dataGb": 10,
+        "days": 30,
+        "priceUsd": 8.22,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/rewild-in-10gb-30d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/in",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/india-goa-delhi-winter-esim"
+    },
+    {
+      "slug": "my",
+      "destination": "Malaysia (Kuala Lumpur)",
+      "best5gb7d": {
+        "provider": "Corelinx",
+        "dataGb": 5,
+        "days": 7,
+        "priceUsd": 2.26,
+        "lastSeen": "2026-12-10",
+        "url": "https://esimcompare.co/programs/corelinx-my-5gb-7d"
+      },
+      "best10gb14d": {
+        "provider": "Roamify",
+        "dataGb": 10,
+        "days": 15,
+        "priceUsd": 3.47,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/roamify-my-10gb-15d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/my",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/malaysia-kuala-lumpur-winter-esim"
+    },
+    {
+      "slug": "gr",
+      "destination": "Greece (Athens)",
+      "best5gb7d": {
+        "provider": "Horizon eSIM",
+        "dataGb": 5,
+        "days": 7,
+        "priceUsd": 2.86,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/horizonesim-gr-5gb-7d"
+      },
+      "best10gb14d": {
+        "provider": "Rewild",
+        "dataGb": 10,
+        "days": 30,
+        "priceUsd": 4.19,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/rewild-gr-10gb-30d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/gr",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/greece-athens-winter-esim"
+    },
+    {
+      "slug": "jo",
+      "destination": "Jordan (Petra & Amman)",
+      "best5gb7d": {
+        "provider": "Simvito",
+        "dataGb": 5,
+        "days": 30,
+        "priceUsd": 5.98,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-jo-5gb-30d"
+      },
+      "best10gb14d": {
+        "provider": "Seyyah Mobile",
+        "dataGb": 10,
+        "days": 30,
+        "priceUsd": 10.49,
+        "lastSeen": "2026-12-10",
+        "url": "https://esimcompare.co/programs/seyyah-jo-10gb-30d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/jo",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/jordan-petra-amman-winter-esim"
+    },
+    {
+      "slug": "tz",
+      "destination": "Tanzania (Zanzibar)",
+      "best5gb7d": {
+        "provider": "Simvito",
+        "dataGb": 5,
+        "days": 30,
+        "priceUsd": 9.15,
+        "lastSeen": "2026-12-15",
+        "url": "https://esimcompare.co/programs/simvito-tz-5gb-30d"
+      },
+      "best10gb14d": {
+        "provider": "CloudOn",
+        "dataGb": 10,
+        "days": 30,
+        "priceUsd": 17.99,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/cloudon-tz-10gb-30d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/tz",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/tanzania-zanzibar-safari-winter-esim"
+    },
+    {
+      "slug": "caribbean",
+      "destination": "Caribbean (Multi-Island)",
+      "best5gb7d": {
+        "provider": "Rewild",
+        "dataGb": 5,
+        "days": 30,
+        "priceUsd": 21.28,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/rewild-caribbean-5gb-30d"
+      },
+      "best10gb14d": {
+        "provider": "Ubigi",
+        "dataGb": 10,
+        "days": 30,
+        "priceUsd": 34,
+        "lastSeen": "2026-12-17",
+        "url": "https://esimcompare.co/programs/ubigi-caribbean-10gb-30d"
+      },
+      "destinationUrl": "https://esimcompare.co/best-esim/caribbean",
+      "winterGuideUrl": "https://esimcompare.co/winter-esim/caribbean-winter-cruise-wifi-vs-esim"
+    }
+  ]
+}
