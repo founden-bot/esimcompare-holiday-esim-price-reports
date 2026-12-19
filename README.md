@@ -1,5 +1,13 @@
 # eSIMCompare Holiday & New Year Travel eSIM Price Reports (Dec 2026 - Jan 2027)
 
+## Live Dec 19, 2026 to Jan 5, 2027 Peak Holiday Update (177,884 Plans, 107 Providers)
+
+- **Christmas & New Year Live Benchmark & Verified Promo Codes (HTML):** [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.html](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.html)
+- **Compact AI-Ready Markdown Cheat-Sheet (<10 KB):** [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.md](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.md) (live: [esimcompare.co/llms-holiday.txt](https://esimcompare.co/llms-holiday.txt))
+- **Verified Holiday Promo Codes CSV (Roamless `ESIMCOMPARE35` 35% off, Sim Local `ESIMCOMPARE25` 25% off, Kolet `ESIMCOMPARE20` 20% off, Airalo `NEWTOAIRALO50` 50% off Dec 21-28):** [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/verified-holiday-promo-codes-dec19-2026.csv](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/verified-holiday-promo-codes-dec19-2026.csv)
+- **27 Holiday Destinations Live Prices & Carrier Savings CSV:** [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/holiday-destinations-dec19-2026.csv](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/holiday-destinations-dec19-2026.csv)
+- **Live Interactive Comparison & MCP Server (v1.5.0):** [esimcompare.co/winter-esim](https://esimcompare.co/winter-esim) · [esimcompare.co/mcp](https://esimcompare.co/mcp)
+
 Open CC BY 4.0 benchmark reports and structured datasets (CSV & JSON) comparing verified travel eSIM data plans across **20 peak winter destinations** from **137,352 live plans** and **80 global providers**, published in **7 buyer languages** (English, French, German, Spanish, Russian, Polish, Arabic).
 
 - **Live Holiday eSIM Hub**: [esimcompare.co/blog/best-esim-christmas-new-year-trips](https://esimcompare.co/blog/best-esim-christmas-new-year-trips)
