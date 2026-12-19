@@ -4,8 +4,8 @@
   "attribution": "eSIMCompare (https://esimcompare.co)",
   "disclosure": "Some of the links on eSIMCompare are from our partners. We might earn a commission if you click one. We order plans by value for your trip (the price for the data and days you need), and partners can rank higher.",
   "catalog": {
-    "plans": 177884,
-    "providers": 107,
+    "plans": 182581,
+    "providers": 108,
     "destinations": 226,
     "winter_and_carrier_guides": 101
   },
@@ -365,6 +365,8 @@
       "sample_trip_days": 10,
       "estimated_data_gb": 9,
       "page_url": "https://esimcompare.co/best-esim/jp",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/japan-ski-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/jp",
       "trip_reminder_url": "https://esimcompare.co/best-esim/jp#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -385,26 +387,26 @@
           "buy_url": "https://esimcompare.co/go/yesim-jp-10gb-30d"
         },
         {
-          "provider": "Simbye",
-          "data": "Unlimited (2 GB/day)",
-          "validity_days": 15,
-          "price_usd": 34.99,
-          "price_after_code_usd": 29.74,
-          "reader_code": "ESIMCOMPARE15",
-          "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/simbye-jp-unlimited-15d",
-          "buy_url": "https://esimcompare.co/go/simbye-jp-unlimited-15d"
-        },
-        {
           "provider": "Ubigi",
-          "data": "10 GB",
-          "validity_days": 30,
-          "price_usd": 16.5,
-          "price_after_code_usd": 14.03,
+          "data": "Unlimited",
+          "validity_days": 15,
+          "price_usd": 39,
+          "price_after_code_usd": 33.15,
           "reader_code": "SNOWY",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/ubigi-jp-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/ubigi-jp-10gb-30d"
+          "plan_url": "https://esimcompare.co/programs/ubigi-jp-unlimited-15d",
+          "buy_url": "https://esimcompare.co/go/ubigi-jp-unlimited-15d"
+        },
+        {
+          "provider": "Horizon eSIM",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 11.49,
+          "price_after_code_usd": 10.35,
+          "reader_code": "ESIMCOMPARE10",
+          "reader_discount": "10% off",
+          "plan_url": "https://esimcompare.co/programs/horizonesim-jp-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/horizonesim-jp-10gb-30d"
         }
       ]
     },
@@ -414,6 +416,8 @@
       "sample_trip_days": 10,
       "estimated_data_gb": 9,
       "page_url": "https://esimcompare.co/best-esim/europe",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/europe-christmas-markets-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/europe",
       "trip_reminder_url": "https://esimcompare.co/best-esim/europe#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -463,6 +467,7 @@
       "sample_trip_days": 14,
       "estimated_data_gb": 13,
       "page_url": "https://esimcompare.co/best-esim/asia",
+      "top_up_url": "https://esimcompare.co/esim-top-up/asia",
       "trip_reminder_url": "https://esimcompare.co/best-esim/asia#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -512,6 +517,7 @@
       "sample_trip_days": 10,
       "estimated_data_gb": 9,
       "page_url": "https://esimcompare.co/best-esim/north-america",
+      "top_up_url": "https://esimcompare.co/esim-top-up/north-america",
       "trip_reminder_url": "https://esimcompare.co/best-esim/north-america#trip-reminder",
       "carrier_roaming_benchmark": null,
       "top_picks": [
@@ -556,6 +562,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/gb",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/uk-christmas-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/gb",
       "trip_reminder_url": "https://esimcompare.co/best-esim/gb#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -605,6 +613,8 @@
       "sample_trip_days": 10,
       "estimated_data_gb": 9,
       "page_url": "https://esimcompare.co/best-esim/us",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/usa-holiday-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/us",
       "trip_reminder_url": "https://esimcompare.co/best-esim/us#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "Vodafone (UK)",
@@ -636,15 +646,15 @@
           "buy_url": "https://esimcompare.co/go/seyyah-us-unlimited-10d"
         },
         {
-          "provider": "Simbye",
+          "provider": "Horizon eSIM",
           "data": "10 GB",
           "validity_days": 30,
-          "price_usd": 11.99,
-          "price_after_code_usd": 10.19,
-          "reader_code": "ESIMCOMPARE15",
-          "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/simbye-us-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/simbye-us-10gb-30d"
+          "price_usd": 10.8,
+          "price_after_code_usd": 9.73,
+          "reader_code": "ESIMCOMPARE10",
+          "reader_discount": "10% off",
+          "plan_url": "https://esimcompare.co/programs/horizonesim-us-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/horizonesim-us-10gb-30d"
         }
       ]
     },
@@ -654,14 +664,38 @@
       "sample_trip_days": 10,
       "estimated_data_gb": 9,
       "page_url": "https://esimcompare.co/best-esim/th",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/thailand-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/th",
       "trip_reminder_url": "https://esimcompare.co/best-esim/th#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
         "offer": "International Day Pass",
         "total_usd": 120,
-        "estimated_savings_usd": 111.51
+        "estimated_savings_usd": 109.71
       },
       "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 12.1,
+          "price_after_code_usd": 10.29,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-th-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-th-10gb-30d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "Unlimited",
+          "validity_days": 15,
+          "price_usd": 35,
+          "price_after_code_usd": 29.75,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-th-unlimited-15d",
+          "buy_url": "https://esimcompare.co/go/ubigi-th-unlimited-15d"
+        },
         {
           "provider": "Simbye",
           "data": "10 GB",
@@ -672,28 +706,6 @@
           "reader_discount": "15% off",
           "plan_url": "https://esimcompare.co/programs/simbye-th-10gb-30d",
           "buy_url": "https://esimcompare.co/go/simbye-th-10gb-30d"
-        },
-        {
-          "provider": "Yesim",
-          "data": "Unlimited",
-          "validity_days": 10,
-          "price_usd": 25.85,
-          "price_after_code_usd": 21.97,
-          "reader_code": "ESIMCOMPARE",
-          "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/yesim-th-unlimited-10d",
-          "buy_url": "https://esimcompare.co/go/yesim-th-unlimited-10d"
-        },
-        {
-          "provider": "Horizon eSIM",
-          "data": "10 GB",
-          "validity_days": 30,
-          "price_usd": 7.92,
-          "price_after_code_usd": 7.14,
-          "reader_code": "ESIMCOMPARE10",
-          "reader_discount": "10% off",
-          "plan_url": "https://esimcompare.co/programs/horizonesim-th-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/horizonesim-th-10gb-30d"
         }
       ]
     },
@@ -703,6 +715,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/mx",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/mexico-cancun-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/mx",
       "trip_reminder_url": "https://esimcompare.co/best-esim/mx#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "Vodafone (UK)",
@@ -752,6 +766,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/ae",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/dubai-new-year-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/ae",
       "trip_reminder_url": "https://esimcompare.co/best-esim/ae#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -796,18 +812,269 @@
       ]
     },
     {
-      "destination": "Saudi Arabia",
-      "slug": "sa",
-      "sample_trip_days": 10,
-      "estimated_data_gb": 9,
-      "page_url": "https://esimcompare.co/best-esim/sa",
-      "trip_reminder_url": "https://esimcompare.co/best-esim/sa#trip-reminder",
+      "destination": "Switzerland (Alps Ski)",
+      "slug": "ch",
+      "sample_trip_days": 7,
+      "estimated_data_gb": 7,
+      "page_url": "https://esimcompare.co/best-esim/ch",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/swiss-alps-ski-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/ch",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/ch#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
         "offer": "International Day Pass",
-        "total_usd": 120,
-        "estimated_savings_usd": 99.43
+        "total_usd": 84,
+        "estimated_savings_usd": 69.04
       },
+      "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 17.6,
+          "price_after_code_usd": 14.96,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-ch-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-ch-10gb-30d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "Unlimited",
+          "validity_days": 7,
+          "price_usd": 19,
+          "price_after_code_usd": 16.15,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-ch-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-ch-unlimited-7d"
+        },
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 11.99,
+          "price_after_code_usd": 10.19,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-ch-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-ch-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Austria (Tyrol & Alps Ski)",
+      "slug": "at",
+      "sample_trip_days": 7,
+      "estimated_data_gb": 7,
+      "page_url": "https://esimcompare.co/best-esim/at",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/austria-ski-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/at",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/at#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "AT&T (US)",
+        "offer": "International Day Pass",
+        "total_usd": 84,
+        "estimated_savings_usd": 69.04
+      },
+      "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 17.6,
+          "price_after_code_usd": 14.96,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-at-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-at-10gb-30d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "Unlimited",
+          "validity_days": 7,
+          "price_usd": 19,
+          "price_after_code_usd": 16.15,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-at-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-at-unlimited-7d"
+        },
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 9.99,
+          "price_after_code_usd": 8.49,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-at-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-at-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "France (Alps Ski & Paris)",
+      "slug": "fr",
+      "sample_trip_days": 7,
+      "estimated_data_gb": 7,
+      "page_url": "https://esimcompare.co/best-esim/fr",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/france-alps-ski-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/fr",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/fr#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "AT&T (US)",
+        "offer": "International Day Pass",
+        "total_usd": 84,
+        "estimated_savings_usd": 69.04
+      },
+      "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 17.6,
+          "price_after_code_usd": 14.96,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-fr-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-fr-10gb-30d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "Unlimited",
+          "validity_days": 7,
+          "price_usd": 20,
+          "price_after_code_usd": 17,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-fr-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-fr-unlimited-7d"
+        },
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 9.99,
+          "price_after_code_usd": 8.49,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-fr-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-fr-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Italy (Dolomites Ski)",
+      "slug": "it",
+      "sample_trip_days": 7,
+      "estimated_data_gb": 7,
+      "page_url": "https://esimcompare.co/best-esim/it",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/italy-dolomites-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/it",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/it#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "AT&T (US)",
+        "offer": "International Day Pass",
+        "total_usd": 84,
+        "estimated_savings_usd": 69.04
+      },
+      "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 17.6,
+          "price_after_code_usd": 14.96,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-it-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-it-10gb-30d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "Unlimited",
+          "validity_days": 7,
+          "price_usd": 19,
+          "price_after_code_usd": 16.15,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-it-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-it-unlimited-7d"
+        },
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 11.99,
+          "price_after_code_usd": 10.19,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-it-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-it-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Andorra (Grandvalira Ski)",
+      "slug": "ad",
+      "sample_trip_days": 7,
+      "estimated_data_gb": 7,
+      "page_url": "https://esimcompare.co/best-esim/ad",
+      "top_up_url": "https://esimcompare.co/esim-top-up/ad",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/ad#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "AT&T (US)",
+        "offer": "International Day Pass",
+        "total_usd": 84,
+        "estimated_savings_usd": 67.17
+      },
+      "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 19.8,
+          "price_after_code_usd": 16.83,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-ad-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-ad-10gb-30d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "Unlimited",
+          "validity_days": 7,
+          "price_usd": 28,
+          "price_after_code_usd": 23.8,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-ad-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-ad-unlimited-7d"
+        },
+        {
+          "provider": "CloudOn",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 14.99,
+          "price_after_code_usd": 13.49,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "10% off",
+          "plan_url": "https://esimcompare.co/programs/cloudon-ad-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/cloudon-ad-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Canada (Whistler & Banff Ski)",
+      "slug": "ca",
+      "sample_trip_days": 7,
+      "estimated_data_gb": 7,
+      "page_url": "https://esimcompare.co/best-esim/ca",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/canada-ski-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/ca",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/ca#trip-reminder",
+      "carrier_roaming_benchmark": null,
       "top_picks": [
         {
           "provider": "Yesim",
@@ -817,20 +1084,49 @@
           "price_after_code_usd": 20.57,
           "reader_code": "ESIMCOMPARE",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/yesim-sa-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/yesim-sa-10gb-30d"
+          "plan_url": "https://esimcompare.co/programs/yesim-ca-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-ca-10gb-30d"
         },
         {
-          "provider": "Nomad eSIM",
-          "data": "Unlimited (2 GB/day)",
-          "validity_days": 10,
-          "price_usd": 33,
-          "price_after_code_usd": null,
-          "reader_code": null,
-          "reader_discount": null,
-          "plan_url": "https://esimcompare.co/programs/nomad-sa-unlimited-10d",
-          "buy_url": "https://esimcompare.co/go/nomad-sa-unlimited-10d"
+          "provider": "Ubigi",
+          "data": "Unlimited",
+          "validity_days": 7,
+          "price_usd": 29,
+          "price_after_code_usd": 24.65,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-ca-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-ca-unlimited-7d"
         },
+        {
+          "provider": "CloudOn",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 20.99,
+          "price_after_code_usd": 18.89,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "10% off",
+          "plan_url": "https://esimcompare.co/programs/cloudon-ca-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/cloudon-ca-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Saudi Arabia",
+      "slug": "sa",
+      "sample_trip_days": 10,
+      "estimated_data_gb": 9,
+      "page_url": "https://esimcompare.co/best-esim/sa",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/saudi-arabia-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/sa",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/sa#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "AT&T (US)",
+        "offer": "International Day Pass",
+        "total_usd": 120,
+        "estimated_savings_usd": 98.75
+      },
+      "top_picks": [
         {
           "provider": "Ubigi",
           "data": "10 GB",
@@ -841,6 +1137,28 @@
           "reader_discount": "15% off",
           "plan_url": "https://esimcompare.co/programs/ubigi-sa-10gb-30d",
           "buy_url": "https://esimcompare.co/go/ubigi-sa-10gb-30d"
+        },
+        {
+          "provider": "Yesim",
+          "data": "Unlimited",
+          "validity_days": 10,
+          "price_usd": 44.27,
+          "price_after_code_usd": 37.63,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-sa-unlimited-10d",
+          "buy_url": "https://esimcompare.co/go/yesim-sa-unlimited-10d"
+        },
+        {
+          "provider": "CloudOn",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 16.99,
+          "price_after_code_usd": 15.29,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "10% off",
+          "plan_url": "https://esimcompare.co/programs/cloudon-sa-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/cloudon-sa-10gb-30d"
         }
       ]
     },
@@ -850,14 +1168,38 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/eg",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/egypt-red-sea-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/eg",
       "trip_reminder_url": "https://esimcompare.co/best-esim/eg#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
         "offer": "International Day Pass",
         "total_usd": 84,
-        "estimated_savings_usd": 60.2
+        "estimated_savings_usd": 67.64
       },
       "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 19.25,
+          "price_after_code_usd": 16.36,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-eg-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-eg-10gb-30d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "Unlimited (5 GB/day)",
+          "validity_days": 7,
+          "price_usd": 27,
+          "price_after_code_usd": 22.95,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-eg-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-eg-unlimited-7d"
+        },
         {
           "provider": "Nomad eSIM",
           "data": "10 GB",
@@ -868,28 +1210,57 @@
           "reader_discount": "15% off",
           "plan_url": "https://esimcompare.co/programs/nomad-eg-10gb-30d",
           "buy_url": "https://esimcompare.co/go/nomad-eg-10gb-30d"
-        },
+        }
+      ]
+    },
+    {
+      "destination": "Morocco",
+      "slug": "ma",
+      "sample_trip_days": 7,
+      "estimated_data_gb": 7,
+      "page_url": "https://esimcompare.co/best-esim/ma",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/morocco-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/ma",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/ma#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "Vodafone (UK)",
+        "offer": "Zone D daily charge (automatic)",
+        "total_usd": 72.7,
+        "estimated_savings_usd": 55.87
+      },
+      "top_picks": [
         {
           "provider": "Yesim",
-          "data": "Unlimited",
-          "validity_days": 7,
-          "price_usd": 26.95,
-          "price_after_code_usd": 22.91,
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 19.8,
+          "price_after_code_usd": 16.83,
           "reader_code": "ESIMCOMPARE",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/yesim-eg-unlimited-7d",
-          "buy_url": "https://esimcompare.co/go/yesim-eg-unlimited-7d"
+          "plan_url": "https://esimcompare.co/programs/yesim-ma-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-ma-10gb-30d"
         },
         {
           "provider": "Ubigi",
-          "data": "10 GB",
+          "data": "Unlimited",
           "validity_days": 7,
-          "price_usd": 17,
-          "price_after_code_usd": 14.45,
+          "price_usd": 25,
+          "price_after_code_usd": 21.25,
           "reader_code": "SNOWY",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/ubigi-eg-10gb-7d",
-          "buy_url": "https://esimcompare.co/go/ubigi-eg-10gb-7d"
+          "plan_url": "https://esimcompare.co/programs/ubigi-ma-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-ma-unlimited-7d"
+        },
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 20.99,
+          "price_after_code_usd": 17.84,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-ma-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-ma-10gb-30d"
         }
       ]
     },
@@ -899,6 +1270,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/tr",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/turkey-istanbul-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/tr",
       "trip_reminder_url": "https://esimcompare.co/best-esim/tr#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -948,6 +1321,8 @@
       "sample_trip_days": 10,
       "estimated_data_gb": 9,
       "page_url": "https://esimcompare.co/best-esim/id",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/bali-indonesia-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/id",
       "trip_reminder_url": "https://esimcompare.co/best-esim/id#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -968,41 +1343,43 @@
           "buy_url": "https://esimcompare.co/go/yesim-id-10gb-30d"
         },
         {
-          "provider": "Simbye",
-          "data": "Unlimited (2 GB/day)",
-          "validity_days": 15,
-          "price_usd": 34.99,
-          "price_after_code_usd": 29.74,
-          "reader_code": "ESIMCOMPARE15",
-          "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/simbye-id-unlimited-15d",
-          "buy_url": "https://esimcompare.co/go/simbye-id-unlimited-15d"
-        },
-        {
           "provider": "Ubigi",
-          "data": "10 GB",
-          "validity_days": 30,
-          "price_usd": 16,
-          "price_after_code_usd": 13.6,
+          "data": "Unlimited",
+          "validity_days": 15,
+          "price_usd": 36,
+          "price_after_code_usd": 30.6,
           "reader_code": "SNOWY",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/ubigi-id-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/ubigi-id-10gb-30d"
+          "plan_url": "https://esimcompare.co/programs/ubigi-id-unlimited-15d",
+          "buy_url": "https://esimcompare.co/go/ubigi-id-unlimited-15d"
+        },
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 11.99,
+          "price_after_code_usd": 10.19,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-id-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-id-10gb-30d"
         }
       ]
     },
     {
-      "destination": "Switzerland",
-      "slug": "ch",
-      "sample_trip_days": 7,
-      "estimated_data_gb": 7,
-      "page_url": "https://esimcompare.co/best-esim/ch",
-      "trip_reminder_url": "https://esimcompare.co/best-esim/ch#trip-reminder",
+      "destination": "Vietnam",
+      "slug": "vn",
+      "sample_trip_days": 10,
+      "estimated_data_gb": 9,
+      "page_url": "https://esimcompare.co/best-esim/vn",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/vietnam-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/vn",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/vn#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
         "offer": "International Day Pass",
-        "total_usd": 84,
-        "estimated_savings_usd": 69.04
+        "total_usd": 120,
+        "estimated_savings_usd": 105.04
       },
       "top_picks": [
         {
@@ -1013,30 +1390,81 @@
           "price_after_code_usd": 14.96,
           "reader_code": "ESIMCOMPARE",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/yesim-ch-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/yesim-ch-10gb-30d"
+          "plan_url": "https://esimcompare.co/programs/yesim-vn-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-vn-10gb-30d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "Unlimited",
+          "validity_days": 15,
+          "price_usd": 33,
+          "price_after_code_usd": 28.05,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-vn-unlimited-15d",
+          "buy_url": "https://esimcompare.co/go/ubigi-vn-unlimited-15d"
         },
         {
           "provider": "Simbye",
-          "data": "Unlimited (2 GB/day)",
-          "validity_days": 7,
-          "price_usd": 18.99,
-          "price_after_code_usd": 16.14,
-          "reader_code": "ESIMCOMPARE15",
-          "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/simbye-ch-unlimited-7d",
-          "buy_url": "https://esimcompare.co/go/simbye-ch-unlimited-7d"
-        },
-        {
-          "provider": "Nomad eSIM",
           "data": "10 GB",
           "validity_days": 30,
-          "price_usd": 14,
-          "price_after_code_usd": 11.9,
+          "price_usd": 11.99,
+          "price_after_code_usd": 10.19,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-vn-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-vn-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Philippines",
+      "slug": "ph",
+      "sample_trip_days": 10,
+      "estimated_data_gb": 9,
+      "page_url": "https://esimcompare.co/best-esim/ph",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/philippines-boracay-palawan-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/ph",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/ph#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "AT&T (US)",
+        "offer": "International Day Pass",
+        "total_usd": 120,
+        "estimated_savings_usd": 107.26
+      },
+      "top_picks": [
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 14.99,
+          "price_after_code_usd": 12.74,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-ph-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-ph-10gb-30d"
+        },
+        {
+          "provider": "Yesim",
+          "data": "Unlimited",
+          "validity_days": 10,
+          "price_usd": 31.63,
+          "price_after_code_usd": 26.89,
           "reader_code": "ESIMCOMPARE",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/nomad-ch-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/nomad-ch-10gb-30d"
+          "plan_url": "https://esimcompare.co/programs/yesim-ph-unlimited-10d",
+          "buy_url": "https://esimcompare.co/go/yesim-ph-unlimited-10d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 16,
+          "price_after_code_usd": 13.6,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-ph-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/ubigi-ph-10gb-30d"
         }
       ]
     },
@@ -1046,6 +1474,8 @@
       "sample_trip_days": 10,
       "estimated_data_gb": 9,
       "page_url": "https://esimcompare.co/best-esim/au",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/australia-summer-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/au",
       "trip_reminder_url": "https://esimcompare.co/best-esim/au#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1066,26 +1496,77 @@
           "buy_url": "https://esimcompare.co/go/yesim-au-10gb-30d"
         },
         {
-          "provider": "Simbye",
-          "data": "Unlimited (2 GB/day)",
+          "provider": "Ubigi",
+          "data": "Unlimited",
           "validity_days": 15,
-          "price_usd": 34.99,
-          "price_after_code_usd": 29.74,
+          "price_usd": 42,
+          "price_after_code_usd": 35.7,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-au-unlimited-15d",
+          "buy_url": "https://esimcompare.co/go/ubigi-au-unlimited-15d"
+        },
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 11.99,
+          "price_after_code_usd": 10.19,
           "reader_code": "ESIMCOMPARE15",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/simbye-au-unlimited-15d",
-          "buy_url": "https://esimcompare.co/go/simbye-au-unlimited-15d"
+          "plan_url": "https://esimcompare.co/programs/simbye-au-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-au-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "New Zealand",
+      "slug": "nz",
+      "sample_trip_days": 10,
+      "estimated_data_gb": 9,
+      "page_url": "https://esimcompare.co/best-esim/nz",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/new-zealand-summer-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/nz",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/nz#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "AT&T (US)",
+        "offer": "International Day Pass",
+        "total_usd": 120,
+        "estimated_savings_usd": 105.04
+      },
+      "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 17.6,
+          "price_after_code_usd": 14.96,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-nz-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-nz-10gb-30d"
         },
         {
           "provider": "Ubigi",
-          "data": "10 GB",
-          "validity_days": 30,
-          "price_usd": 16,
-          "price_after_code_usd": 13.6,
+          "data": "Unlimited",
+          "validity_days": 15,
+          "price_usd": 44,
+          "price_after_code_usd": 37.4,
           "reader_code": "SNOWY",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/ubigi-au-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/ubigi-au-10gb-30d"
+          "plan_url": "https://esimcompare.co/programs/ubigi-nz-unlimited-15d",
+          "buy_url": "https://esimcompare.co/go/ubigi-nz-unlimited-15d"
+        },
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 11.99,
+          "price_after_code_usd": 10.19,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-nz-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-nz-10gb-30d"
         }
       ]
     },
@@ -1095,6 +1576,8 @@
       "sample_trip_days": 10,
       "estimated_data_gb": 9,
       "page_url": "https://esimcompare.co/best-esim/kr",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/south-korea-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/kr",
       "trip_reminder_url": "https://esimcompare.co/best-esim/kr#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1144,6 +1627,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/sg",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/singapore-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/sg",
       "trip_reminder_url": "https://esimcompare.co/best-esim/sg#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1164,26 +1649,26 @@
           "buy_url": "https://esimcompare.co/go/yesim-sg-10gb-30d"
         },
         {
-          "provider": "Simbye",
-          "data": "Unlimited (2 GB/day)",
+          "provider": "Ubigi",
+          "data": "Unlimited",
           "validity_days": 7,
-          "price_usd": 18.99,
-          "price_after_code_usd": 16.14,
-          "reader_code": "ESIMCOMPARE15",
+          "price_usd": 19,
+          "price_after_code_usd": 16.15,
+          "reader_code": "SNOWY",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/simbye-sg-unlimited-7d",
-          "buy_url": "https://esimcompare.co/go/simbye-sg-unlimited-7d"
+          "plan_url": "https://esimcompare.co/programs/ubigi-sg-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-sg-unlimited-7d"
         },
         {
-          "provider": "Horizon eSIM",
+          "provider": "Simbye",
           "data": "10 GB",
           "validity_days": 30,
-          "price_usd": 8.37,
-          "price_after_code_usd": 7.54,
-          "reader_code": "ESIMCOMPARE10",
-          "reader_discount": "10% off",
-          "plan_url": "https://esimcompare.co/programs/horizonesim-sg-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/horizonesim-sg-10gb-30d"
+          "price_usd": 12.99,
+          "price_after_code_usd": 11.04,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-sg-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-sg-10gb-30d"
         }
       ]
     },
@@ -1193,6 +1678,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/de",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/germany-christmas-markets-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/de",
       "trip_reminder_url": "https://esimcompare.co/best-esim/de#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1237,11 +1724,13 @@
       ]
     },
     {
-      "destination": "Spain",
+      "destination": "Spain & Canary Islands",
       "slug": "es",
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/es",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/canary-islands-tenerife-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/es",
       "trip_reminder_url": "https://esimcompare.co/best-esim/es#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1262,26 +1751,26 @@
           "buy_url": "https://esimcompare.co/go/yesim-es-10gb-30d"
         },
         {
-          "provider": "Simbye",
-          "data": "Unlimited (2 GB/day)",
+          "provider": "Ubigi",
+          "data": "Unlimited",
           "validity_days": 7,
-          "price_usd": 17.99,
-          "price_after_code_usd": 15.29,
-          "reader_code": "ESIMCOMPARE15",
+          "price_usd": 18,
+          "price_after_code_usd": 15.3,
+          "reader_code": "SNOWY",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/simbye-es-unlimited-7d",
-          "buy_url": "https://esimcompare.co/go/simbye-es-unlimited-7d"
+          "plan_url": "https://esimcompare.co/programs/ubigi-es-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-es-unlimited-7d"
         },
         {
-          "provider": "Nomad eSIM",
+          "provider": "Simbye",
           "data": "10 GB",
           "validity_days": 30,
-          "price_usd": 13,
-          "price_after_code_usd": 11.05,
-          "reader_code": "ESIMCOMPARE",
+          "price_usd": 11.99,
+          "price_after_code_usd": 10.19,
+          "reader_code": "ESIMCOMPARE15",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/nomad-es-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/nomad-es-10gb-30d"
+          "plan_url": "https://esimcompare.co/programs/simbye-es-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-es-10gb-30d"
         }
       ]
     },
@@ -1291,6 +1780,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/pt",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/portugal-madeira-lisbon-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/pt",
       "trip_reminder_url": "https://esimcompare.co/best-esim/pt#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1311,26 +1802,26 @@
           "buy_url": "https://esimcompare.co/go/yesim-pt-10gb-30d"
         },
         {
-          "provider": "Simbye",
-          "data": "Unlimited (2 GB/day)",
-          "validity_days": 7,
-          "price_usd": 18.99,
-          "price_after_code_usd": 16.14,
-          "reader_code": "ESIMCOMPARE15",
-          "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/simbye-pt-unlimited-7d",
-          "buy_url": "https://esimcompare.co/go/simbye-pt-unlimited-7d"
-        },
-        {
           "provider": "Ubigi",
-          "data": "10 GB",
+          "data": "Unlimited",
           "validity_days": 7,
-          "price_usd": 9,
-          "price_after_code_usd": 7.65,
+          "price_usd": 19,
+          "price_after_code_usd": 16.15,
           "reader_code": "SNOWY",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/ubigi-pt-10gb-7d",
-          "buy_url": "https://esimcompare.co/go/ubigi-pt-10gb-7d"
+          "plan_url": "https://esimcompare.co/programs/ubigi-pt-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-pt-unlimited-7d"
+        },
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 10.99,
+          "price_after_code_usd": 9.34,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-pt-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-pt-10gb-30d"
         }
       ]
     },
@@ -1340,6 +1831,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/is",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/iceland-northern-lights-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/is",
       "trip_reminder_url": "https://esimcompare.co/best-esim/is#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1360,26 +1853,26 @@
           "buy_url": "https://esimcompare.co/go/yesim-is-10gb-30d"
         },
         {
-          "provider": "Simbye",
-          "data": "Unlimited (2 GB/day)",
+          "provider": "Ubigi",
+          "data": "Unlimited",
           "validity_days": 7,
-          "price_usd": 18.99,
-          "price_after_code_usd": 16.14,
-          "reader_code": "ESIMCOMPARE15",
+          "price_usd": 19,
+          "price_after_code_usd": 16.15,
+          "reader_code": "SNOWY",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/simbye-is-unlimited-7d",
-          "buy_url": "https://esimcompare.co/go/simbye-is-unlimited-7d"
+          "plan_url": "https://esimcompare.co/programs/ubigi-is-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-is-unlimited-7d"
         },
         {
-          "provider": "Nomad eSIM",
+          "provider": "Simbye",
           "data": "10 GB",
           "validity_days": 30,
-          "price_usd": 16,
-          "price_after_code_usd": 13.6,
-          "reader_code": "ESIMCOMPARE",
+          "price_usd": 11.99,
+          "price_after_code_usd": 10.19,
+          "reader_code": "ESIMCOMPARE15",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/nomad-is-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/nomad-is-10gb-30d"
+          "plan_url": "https://esimcompare.co/programs/simbye-is-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-is-10gb-30d"
         }
       ]
     },
@@ -1389,6 +1882,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/hk",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/hong-kong-macau-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/hk",
       "trip_reminder_url": "https://esimcompare.co/best-esim/hk#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1438,6 +1933,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/tw",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/taiwan-taipei-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/tw",
       "trip_reminder_url": "https://esimcompare.co/best-esim/tw#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1458,26 +1955,179 @@
           "buy_url": "https://esimcompare.co/go/simbye-tw-10gb-30d"
         },
         {
-          "provider": "Yesim",
+          "provider": "Ubigi",
           "data": "Unlimited",
           "validity_days": 7,
-          "price_usd": 20.9,
-          "price_after_code_usd": 17.77,
+          "price_usd": 22,
+          "price_after_code_usd": 18.7,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-tw-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-tw-unlimited-7d"
+        },
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 13.2,
+          "price_after_code_usd": 11.22,
           "reader_code": "ESIMCOMPARE",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/yesim-tw-unlimited-7d",
-          "buy_url": "https://esimcompare.co/go/yesim-tw-unlimited-7d"
+          "plan_url": "https://esimcompare.co/programs/yesim-tw-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-tw-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Dominican Republic",
+      "slug": "do",
+      "sample_trip_days": 7,
+      "estimated_data_gb": 7,
+      "page_url": "https://esimcompare.co/best-esim/do",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/caribbean-dominican-republic-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/do",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/do#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "AT&T (US)",
+        "offer": "International Day Pass",
+        "total_usd": 84,
+        "estimated_savings_usd": 42.86
+      },
+      "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 48.4,
+          "price_after_code_usd": 41.14,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-do-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-do-10gb-30d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "Unlimited",
+          "validity_days": 7,
+          "price_usd": 34,
+          "price_after_code_usd": 28.9,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-do-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/ubigi-do-unlimited-7d"
         },
         {
           "provider": "Nomad eSIM",
           "data": "10 GB",
           "validity_days": 30,
-          "price_usd": 16,
-          "price_after_code_usd": 13.6,
+          "price_usd": 27,
+          "price_after_code_usd": 22.95,
           "reader_code": "ESIMCOMPARE",
           "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/nomad-tw-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/nomad-tw-10gb-30d"
+          "plan_url": "https://esimcompare.co/programs/nomad-do-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/nomad-do-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Costa Rica",
+      "slug": "cr",
+      "sample_trip_days": 10,
+      "estimated_data_gb": 9,
+      "page_url": "https://esimcompare.co/best-esim/cr",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/costa-rica-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/cr",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/cr#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "AT&T (US)",
+        "offer": "International Day Pass",
+        "total_usd": 120,
+        "estimated_savings_usd": 100.36
+      },
+      "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 23.1,
+          "price_after_code_usd": 19.64,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-cr-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-cr-10gb-30d"
+        },
+        {
+          "provider": "Ubigi",
+          "data": "Unlimited",
+          "validity_days": 15,
+          "price_usd": 45,
+          "price_after_code_usd": 38.25,
+          "reader_code": "SNOWY",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/ubigi-cr-unlimited-15d",
+          "buy_url": "https://esimcompare.co/go/ubigi-cr-unlimited-15d"
+        },
+        {
+          "provider": "Simbye",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 29.99,
+          "price_after_code_usd": 25.49,
+          "reader_code": "ESIMCOMPARE15",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/simbye-cr-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/simbye-cr-10gb-30d"
+        }
+      ]
+    },
+    {
+      "destination": "Maldives",
+      "slug": "mv",
+      "sample_trip_days": 7,
+      "estimated_data_gb": 7,
+      "page_url": "https://esimcompare.co/best-esim/mv",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/maldives-sri-lanka-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/mv",
+      "trip_reminder_url": "https://esimcompare.co/best-esim/mv#trip-reminder",
+      "carrier_roaming_benchmark": {
+        "carrier": "AT&T (US)",
+        "offer": "International Day Pass",
+        "total_usd": 84,
+        "estimated_savings_usd": 38.18
+      },
+      "top_picks": [
+        {
+          "provider": "Yesim",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 53.9,
+          "price_after_code_usd": 45.82,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-mv-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-mv-10gb-30d"
+        },
+        {
+          "provider": "MeSIM",
+          "data": "Unlimited (3 GB/day)",
+          "validity_days": 7,
+          "price_usd": 153.73,
+          "price_after_code_usd": null,
+          "reader_code": null,
+          "reader_discount": null,
+          "plan_url": "https://esimcompare.co/programs/mesim-mv-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/mesim-mv-unlimited-7d"
+        },
+        {
+          "provider": "CloudOn",
+          "data": "10 GB",
+          "validity_days": 30,
+          "price_usd": 49.49,
+          "price_after_code_usd": 44.54,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "10% off",
+          "plan_url": "https://esimcompare.co/programs/cloudon-mv-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/cloudon-mv-10gb-30d"
         }
       ]
     },
@@ -1487,6 +2137,8 @@
       "sample_trip_days": 10,
       "estimated_data_gb": 9,
       "page_url": "https://esimcompare.co/best-esim/co",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/colombia-cartagena-medellin-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/co",
       "trip_reminder_url": "https://esimcompare.co/best-esim/co#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1518,15 +2170,15 @@
           "buy_url": "https://esimcompare.co/go/ubigi-co-unlimited-15d"
         },
         {
-          "provider": "Simbye",
+          "provider": "CloudOn",
           "data": "10 GB",
           "validity_days": 30,
-          "price_usd": 24.99,
-          "price_after_code_usd": 21.24,
-          "reader_code": "ESIMCOMPARE15",
-          "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/simbye-co-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/simbye-co-10gb-30d"
+          "price_usd": 25.49,
+          "price_after_code_usd": 22.94,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "10% off",
+          "plan_url": "https://esimcompare.co/programs/cloudon-co-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/cloudon-co-10gb-30d"
         }
       ]
     },
@@ -1536,6 +2188,8 @@
       "sample_trip_days": 10,
       "estimated_data_gb": 9,
       "page_url": "https://esimcompare.co/best-esim/pe",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/peru-machu-picchu-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/pe",
       "trip_reminder_url": "https://esimcompare.co/best-esim/pe#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1556,15 +2210,15 @@
           "buy_url": "https://esimcompare.co/go/yesim-pe-10gb-30d"
         },
         {
-          "provider": "Nomad eSIM",
-          "data": "Unlimited (2 GB/day)",
+          "provider": "CloudOn",
+          "data": "Unlimited (3 GB/day)",
           "validity_days": 10,
-          "price_usd": 33,
-          "price_after_code_usd": null,
-          "reader_code": null,
-          "reader_discount": null,
-          "plan_url": "https://esimcompare.co/programs/nomad-pe-unlimited-10d",
-          "buy_url": "https://esimcompare.co/go/nomad-pe-unlimited-10d"
+          "price_usd": 34.49,
+          "price_after_code_usd": 31.04,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "10% off",
+          "plan_url": "https://esimcompare.co/programs/cloudon-pe-unlimited-10d",
+          "buy_url": "https://esimcompare.co/go/cloudon-pe-unlimited-10d"
         },
         {
           "provider": "Ubigi",
@@ -1585,6 +2239,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/aw",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/aruba-curacao-caribbean-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/aw",
       "trip_reminder_url": "https://esimcompare.co/best-esim/aw#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1605,15 +2261,15 @@
           "buy_url": "https://esimcompare.co/go/ubigi-aw-10gb-7d"
         },
         {
-          "provider": "Nomad eSIM",
-          "data": "Unlimited (2 GB/day)",
-          "validity_days": 7,
-          "price_usd": 41,
-          "price_after_code_usd": null,
-          "reader_code": null,
-          "reader_discount": null,
-          "plan_url": "https://esimcompare.co/programs/nomad-aw-unlimited-7d",
-          "buy_url": "https://esimcompare.co/go/nomad-aw-unlimited-7d"
+          "provider": "Seyyah Mobile",
+          "data": "Unlimited (1 GB/day)",
+          "validity_days": 10,
+          "price_usd": 63.49,
+          "price_after_code_usd": 57.14,
+          "reader_code": "ESIMCOMPARE10",
+          "reader_discount": "10% off",
+          "plan_url": "https://esimcompare.co/programs/seyyah-aw-unlimited-10d",
+          "buy_url": "https://esimcompare.co/go/seyyah-aw-unlimited-10d"
         },
         {
           "provider": "Yesim",
@@ -1634,6 +2290,8 @@
       "sample_trip_days": 7,
       "estimated_data_gb": 7,
       "page_url": "https://esimcompare.co/best-esim/caribbean",
+      "winter_guide_url": "https://esimcompare.co/winter-esim/caribbean-bahamas-jamaica-winter-esim",
+      "top_up_url": "https://esimcompare.co/esim-top-up/caribbean",
       "trip_reminder_url": "https://esimcompare.co/best-esim/caribbean#trip-reminder",
       "carrier_roaming_benchmark": {
         "carrier": "AT&T (US)",
@@ -1654,26 +2312,26 @@
           "buy_url": "https://esimcompare.co/go/ubigi-caribbean-10gb-7d"
         },
         {
-          "provider": "Yesim",
-          "data": "Unlimited",
+          "provider": "MeSIM",
+          "data": "Unlimited (1 GB/day)",
           "validity_days": 7,
-          "price_usd": 138.6,
-          "price_after_code_usd": 117.81,
-          "reader_code": "ESIMCOMPARE",
-          "reader_discount": "15% off",
-          "plan_url": "https://esimcompare.co/programs/yesim-caribbean-unlimited-7d",
-          "buy_url": "https://esimcompare.co/go/yesim-caribbean-unlimited-7d"
+          "price_usd": 66.07,
+          "price_after_code_usd": null,
+          "reader_code": null,
+          "reader_discount": null,
+          "plan_url": "https://esimcompare.co/programs/mesim-caribbean-unlimited-7d",
+          "buy_url": "https://esimcompare.co/go/mesim-caribbean-unlimited-7d"
         },
         {
-          "provider": "Roamless",
+          "provider": "Yesim",
           "data": "10 GB",
           "validity_days": 30,
-          "price_usd": 46.95,
-          "price_after_code_usd": 36.95,
-          "reader_code": "ESIMCOMPARE35",
-          "reader_discount": "21% off",
-          "plan_url": "https://esimcompare.co/programs/roamless-caribbean-10gb-30d",
-          "buy_url": "https://esimcompare.co/go/roamless-caribbean-10gb-30d"
+          "price_usd": 63.8,
+          "price_after_code_usd": 54.23,
+          "reader_code": "ESIMCOMPARE",
+          "reader_discount": "15% off",
+          "plan_url": "https://esimcompare.co/programs/yesim-caribbean-10gb-30d",
+          "buy_url": "https://esimcompare.co/go/yesim-caribbean-10gb-30d"
         }
       ]
     }
