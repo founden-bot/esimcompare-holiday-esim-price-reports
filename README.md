@@ -1,14 +1,39 @@
 # eSIMCompare Holiday & New Year Travel eSIM Price Reports (Dec 2026 - Jan 2027)
 
-## Live Dec 19, 2026 to Jan 5, 2027 Peak Holiday Update (177,884 Plans, 107 Providers)
+## Live Dec 19, 2026 to Jan 5, 2027 Peak Holiday Update (182,604 Plans, 108 Providers)
 
 - **Christmas & New Year Live Benchmark & Verified Promo Codes (HTML):** [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.html](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.html)
 - **Compact AI-Ready Markdown Cheat-Sheet (<10 KB):** [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.md](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.md) (live: [esimcompare.co/llms-holiday.txt](https://esimcompare.co/llms-holiday.txt))
 - **Verified Holiday Promo Codes CSV (Roamless `ESIMCOMPARE35` 35% off, Sim Local `ESIMCOMPARE25` 25% off, Kolet `ESIMCOMPARE20` 20% off, Airalo `NEWTOAIRALO50` 50% off Dec 21-28):** [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/verified-holiday-promo-codes-dec19-2026.csv](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/verified-holiday-promo-codes-dec19-2026.csv)
 - **27 Holiday Destinations Live Prices & Carrier Savings CSV:** [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/holiday-destinations-dec19-2026.csv](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/holiday-destinations-dec19-2026.csv)
+- **39-Destination Ski & Winter-Sun Benchmark (HTML & CSV):** [ski-winter-sun-esim-deals-2026.html](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/ski-winter-sun-esim-deals-2026.html) · [ski-winter-sun-esim-dec19-2026.csv](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/ski-winter-sun-esim-dec19-2026.csv)
 - **Live Interactive Comparison & MCP Server (v1.5.0):** [esimcompare.co/winter-esim](https://esimcompare.co/winter-esim) · [esimcompare.co/mcp](https://esimcompare.co/mcp)
 
-Open CC BY 4.0 benchmark reports and structured datasets (CSV & JSON) comparing verified travel eSIM data plans across **20 peak winter destinations** from **137,352 live plans** and **80 global providers**, published in **7 buyer languages** (English, French, German, Spanish, Russian, Polish, Arabic).
+## Connect eSIMCompare to Claude, Cursor, VS Code, or Any MCP Client (No API Key)
+
+[![eSIMCompare MCP connector](https://glama.ai/mcp/connectors/co.esimcompare/travel-esim-prices/badges/score.svg)](https://glama.ai/mcp/connectors/co.esimcompare/travel-esim-prices)
+
+- **Remote Streamable HTTP MCP Endpoint:** `https://esimcompare.co/mcp` (read-only, open CORS, zero API key)
+- **Official MCP Registry ID:** `co.esimcompare/travel-esim-prices` (v1.5.0)
+- **Google A2A Agent Card:** `https://esimcompare.co/.well-known/agent.json`
+- **OpenAPI 3.1 Spec:** `https://esimcompare.co/openapi.json`
+- **Compact AI Holiday Feed (<16 KB Markdown):** `https://esimcompare.co/llms-holiday.txt`
+- **Zenodo CC BY 4.0 Dataset DOI:** [10.5281/zenodo.25402003](https://doi.org/10.5281/zenodo.25402003)
+
+```json
+{
+  "mcpServers": {
+    "esimcompare": {
+      "type": "http",
+      "url": "https://esimcompare.co/mcp"
+    }
+  }
+}
+```
+
+**Available MCP Tools:** `get_holiday_esim_deals`, `compare_travel_esims`, `calculate_roaming_bill_shock`, `estimate_trip_esim_data`, `search_esim_plans`, `esim_price_index`, `compare_esim_providers`.
+
+Open CC BY 4.0 benchmark reports and structured datasets (CSV & JSON) comparing verified travel eSIM data plans across **39 peak ski and winter-sun destinations** from **182,604 live plans** and **108 global providers**, published in **7 buyer languages** (English, French, German, Spanish, Russian, Polish, Arabic).
 
 - **Live Holiday eSIM Hub**: [esimcompare.co/blog/best-esim-christmas-new-year-trips](https://esimcompare.co/blog/best-esim-christmas-new-year-trips)
 - **Interactive Web Hub (GitHub Pages)**: [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/)
