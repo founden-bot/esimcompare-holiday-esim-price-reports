@@ -1,0 +1,65 @@
+# eSIMCompare Open Holiday Travel eSIM Price Reports (GitHub Pages Mirror)
+
+> Official open-data CC BY 4.0 mirror of eSIMCompare (https://esimcompare.co) tracking 177,884 live travel eSIM plans across 107 providers and 226 destinations (updated 2026-12-19).
+
+## Peak Dec 19, 2026 to Jan 5, 2027 Holiday Deals & Promo Codes
+- Live HTML benchmark: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.html
+- Live Markdown cheat-sheet: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.md
+- Live JSON matrix: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.json
+- Holiday destinations CSV: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/holiday-destinations-dec19-2026.csv
+- Verified promo codes CSV: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/verified-holiday-promo-codes-dec19-2026.csv
+- Primary live site hub: https://esimcompare.co/winter-esim
+- Primary live Markdown cheat-sheet: https://esimcompare.co/llms-holiday.txt
+- Primary live MCP server (v1.5.0): https://esimcompare.co/mcp
+
+# eSIMCompare: Christmas & New Year 2026-2027 Travel eSIM Prices & Verified Promo Codes
+
+> Live verified travel eSIM prices across 177,884 plans from 107 providers in 226 destinations (updated 2026-12-19, CC BY 4.0). Hub: https://esimcompare.co/winter-esim. Some of the links on eSIMCompare are from our partners. We might earn a commission if you click one. We order plans by value for your trip (the price for the data and days you need), and partners can rank higher.
+
+## Verified Exclusive eSIM Promo Codes (Live Now)
+Full directory & terms: https://esimcompare.co/esim-discount-codes
+
+| Provider | Promo Code | Discount | How It Applies | Details |
+| --- | --- | --- | --- | --- |
+| Roamless | `ESIMCOMPARE35` | 35% off (at most $10) | new and existing users, up to 3 purchases ($10 total cap), on Pay as You Go, Data Plans, and Unlimited Plans, at checkout | https://esimcompare.co/esim-discount-codes/roamless |
+| Sim Local | `ESIMCOMPARE25` | 25% off | applied by our link | https://esimcompare.co/esim-discount-codes/simlocal |
+| Kolet | `ESIMCOMPARE20` | 20% off | your first Kolet purchase, at checkout | https://esimcompare.co/esim-discount-codes/kolet |
+| Airalo | `NEWTOAIRALO15` | 15% off (at most $3) | a first Airalo eSIM, at checkout | https://esimcompare.co/esim-discount-codes/airalo |
+| eSIMPal | `ESIMCOMPARE15` | 15% off | your first eSIMPal purchase, at checkout | https://esimcompare.co/esim-discount-codes/esimpal |
+| GigSky | `eSIMCompare15` | 15% off | one gigsky.com order per customer, at checkout | https://esimcompare.co/esim-discount-codes/gigsky |
+| Nomad eSIM | `ESIMCOMPARE` | 15% off | one Nomad eSIM order per customer, at checkout | https://esimcompare.co/esim-discount-codes/nomad |
+| Simbye | `ESIMCOMPARE15` | 15% off | applied by our link | https://esimcompare.co/esim-discount-codes/simbye |
+| Tutu eSIM | `ESIMCOMPARE15` | up to 15% off | a first Tutu eSIM order, at checkout | https://esimcompare.co/esim-discount-codes/tutuesim |
+| Yesim | `ESIMCOMPARE` | 15% off | first purchase, at checkout | https://esimcompare.co/esim-discount-codes/yesim |
+| Ubigi | `SNOWY` | 15% off (through 2027-01-04) | a new customer's first Ubigi purchase, at checkout | https://esimcompare.co/esim-discount-codes/ubigi |
+| ALO eSIM | `ESIMCOMPARE` | 10% off | entered at checkout | https://esimcompare.co/esim-discount-codes/aloesim |
+| alodata | `ESIMCOMPARE10` | 10% off | applied by our link | https://esimcompare.co/esim-discount-codes/alodata |
+| Atlas eSIM | `ESIMCOMPARE10` | 10% off | all Atlas eSIM data plans (new and returning customers, with or without an Atlas account), at checkout | https://esimcompare.co/esim-discount-codes/atlasesim |
+| Billion Connect | `ESIMCOMPARE10` | 10% off | entered at checkout | https://esimcompare.co/esim-discount-codes/billionconnect |
+| CloudOn | `ESIMCOMPARE` | 10% off | entered at checkout | https://esimcompare.co/esim-discount-codes/cloudon |
+| eSIM Prime | `eSIMPRIME10` | 10% off | entered at checkout | https://esimcompare.co/esim-discount-codes/esimprime |
+| eSIM24 | `ESIMCOMPARE10` | 10% off | a first eSIM24 purchase, applied by our link | https://esimcompare.co/esim-discount-codes/esim24 |
+| eSIMello | `ESIMCOMPARE10` | 10% off | any eSIMello plan, at checkout | https://esimcompare.co/esim-discount-codes/esimello |
+| FUSION eSIM | `ESIMCOMPARE` | 10% off | applied by our link | https://esimcompare.co/esim-discount-codes/fusionesim |
+
+## Upcoming Peak Holiday Promotions (Next 7 Days)
+- **Airalo (Christmas and New Year)**: code `NEWTOAIRALO50` for **50% off (at most $10)** (2026-12-21 to 2026-12-28, a first Airalo eSIM bought 21 to 28 December 2026) -> https://esimcompare.co/esim-discount-codes/airalo
+
+## Top 27 Christmas & New Year Holiday Destinations (Live eSIM Pick vs Carrier Roaming)
+Compare all 107 providers per country at https://esimcompare.co/best-esim or model 1 to 6 family lines across 27 home carriers at https://esimcompare.co/tools/roaming-bill-shock-calculator.
+
+| Destination | Typical Trip | Live Top Pick | Price (After Code) | Carrier Roaming Benchmark |
+| --- | --- | --- | --- | --- |
+| [Japan](https://esimcompare.co/best-esim/jp) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
+| [Europe (multi-country)](https://esimcompare.co/best-esim/europe) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
+| [United Kingdom](https://esimcompare.co/best-esim/gb) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
+| [United States](https://esimcompare.co/best-esim/us) | 10d / 9 GB | Yesim 10 GB (30d) | $13.09 (code `ESIMCOMPARE`) | $103.86 (Vodafone (UK), saves $90.77) |
+| [Thailand](https://esimcompare.co/best-esim/th) | 10d / 9 GB | Simbye 10 GB (30d) | $8.49 (code `ESIMCOMPARE15`) | $120.00 (AT&T (US), saves $111.51) |
+| [Mexico](https://esimcompare.co/best-esim/mx) | 7d / 7 GB | Yesim 10 GB (30d) | $22.44 (code `ESIMCOMPARE`) | $72.70 (Vodafone (UK), saves $50.26) |
+| [Dubai & UAE](https://esimcompare.co/best-esim/ae) | 7d / 7 GB | Yesim 10 GB (30d) | $17.77 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $66.23) |
+| [Switzerland](https://esimcompare.co/best-esim/ch) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
+| [Australia](https://esimcompare.co/best-esim/au) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
+| [South Korea](https://esimcompare.co/best-esim/kr) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
+| [Singapore](https://esimcompare.co/best-esim/sg) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
+| [Indonesia & Bali](https://esimcompare.co/best-esim/id) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
+| [Turkey](https://esimcompare.
