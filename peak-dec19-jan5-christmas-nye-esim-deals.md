@@ -1,6 +1,6 @@
-# eSIMCompare: Christmas & New Year 2026-2027 Travel eSIM Prices & Verified Promo Codes
+# eSIMCompare: Christmas, New Year, Ski & Winter-Sun 2026-2027 Travel eSIM Prices & Verified Promo Codes
 
-> Live verified travel eSIM prices across 177,884 plans from 107 providers in 226 destinations (updated 2026-12-19, CC BY 4.0). Hub: https://esimcompare.co/winter-esim. Some of the links on eSIMCompare are from our partners. We might earn a commission if you click one. We order plans by value for your trip (the price for the data and days you need), and partners can rank higher.
+> Live verified travel eSIM prices across 182,581 plans from 108 providers in 226 destinations (updated 2026-12-19, CC BY 4.0). Hub: https://esimcompare.co/winter-esim. Some of the links on eSIMCompare are from our partners. We might earn a commission if you click one. We order plans by value for your trip (the price for the data and days you need), and partners can rank higher.
 
 ## Verified Exclusive eSIM Promo Codes (Live Now)
 Full directory & terms: https://esimcompare.co/esim-discount-codes
@@ -31,38 +31,74 @@ Full directory & terms: https://esimcompare.co/esim-discount-codes
 ## Upcoming Peak Holiday Promotions (Next 7 Days)
 - **Airalo (Christmas and New Year)**: code `NEWTOAIRALO50` for **50% off (at most $10)** (2026-12-21 to 2026-12-28, a first Airalo eSIM bought 21 to 28 December 2026) -> https://esimcompare.co/esim-discount-codes/airalo
 
-## Top 27 Christmas & New Year Holiday Destinations (Live eSIM Pick vs Carrier Roaming)
-Compare all 107 providers per country at https://esimcompare.co/best-esim or model 1 to 6 family lines across 27 home carriers at https://esimcompare.co/tools/roaming-bill-shock-calculator.
+## Top 39 Christmas, New Year, Ski & Winter-Sun Destinations (Live eSIM Picks vs Carrier Roaming)
+Compare all 108 providers per country at https://esimcompare.co/best-esim, check in-trip top-up replacements at https://esimcompare.co/esim-top-up, or model 1 to 6 family lines across 27 home carriers at https://esimcompare.co/tools/roaming-bill-shock-calculator.
 
-| Destination | Typical Trip | Live Top Pick | Price (After Code) | Carrier Roaming Benchmark |
+| Destination | Typical Trip | Top Pick (After Code) | Lowest-Price Option (After Code) | Carrier Roaming Benchmark |
 | --- | --- | --- | --- | --- |
-| [Japan](https://esimcompare.co/best-esim/jp) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
-| [Europe (multi-country)](https://esimcompare.co/best-esim/europe) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
-| [United Kingdom](https://esimcompare.co/best-esim/gb) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
-| [United States](https://esimcompare.co/best-esim/us) | 10d / 9 GB | Yesim 10 GB (30d) | $13.09 (code `ESIMCOMPARE`) | $103.86 (Vodafone (UK), saves $90.77) |
-| [Thailand](https://esimcompare.co/best-esim/th) | 10d / 9 GB | Simbye 10 GB (30d) | $8.49 (code `ESIMCOMPARE15`) | $120.00 (AT&T (US), saves $111.51) |
-| [Mexico](https://esimcompare.co/best-esim/mx) | 7d / 7 GB | Yesim 10 GB (30d) | $22.44 (code `ESIMCOMPARE`) | $72.70 (Vodafone (UK), saves $50.26) |
-| [Dubai & UAE](https://esimcompare.co/best-esim/ae) | 7d / 7 GB | Yesim 10 GB (30d) | $17.77 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $66.23) |
-| [Switzerland](https://esimcompare.co/best-esim/ch) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
-| [Australia](https://esimcompare.co/best-esim/au) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
-| [South Korea](https://esimcompare.co/best-esim/kr) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
-| [Singapore](https://esimcompare.co/best-esim/sg) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
-| [Indonesia & Bali](https://esimcompare.co/best-esim/id) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
-| [Turkey](https://esimcompare.co/best-esim/tr) | 7d / 7 GB | Yesim 10 GB (30d) | $13.09 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $70.91) |
-| [Egypt](https://esimcompare.co/best-esim/eg) | 7d / 7 GB | Nomad eSIM 10 GB (30d) | $23.80 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $60.20) |
-| [Saudi Arabia](https://esimcompare.co/best-esim/sa) | 10d / 9 GB | Yesim 10 GB (30d) | $20.57 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $99.43) |
-| [Germany](https://esimcompare.co/best-esim/de) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
-| [Spain](https://esimcompare.co/best-esim/es) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
-| [Portugal & Madeira](https://esimcompare.co/best-esim/pt) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
-| [Iceland](https://esimcompare.co/best-esim/is) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
-| [Hong Kong](https://esimcompare.co/best-esim/hk) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
-| [Taiwan](https://esimcompare.co/best-esim/tw) | 7d / 7 GB | Simbye 10 GB (30d) | $10.19 (code `ESIMCOMPARE15`) | $84.00 (AT&T (US), saves $73.81) |
-| [Caribbean (multi-country)](https://esimcompare.co/best-esim/caribbean) | 7d / 7 GB | Ubigi 10 GB (7d) | $23.80 (code `SNOWY`) | $84.00 (AT&T (US), saves $60.20) |
-| [Asia (multi-country)](https://esimcompare.co/best-esim/asia) | 14d / 13 GB | Yesim 20 GB (30d) | $27.86 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $92.14) |
-| [North America (US/CA/MX)](https://esimcompare.co/best-esim/north-america) | 10d / 9 GB | Yesim 12 GB (30d) | $20.57 (code `ESIMCOMPARE`) | n/a |
-| [Colombia](https://esimcompare.co/best-esim/co) | 10d / 9 GB | Yesim 10 GB (30d) | $23.19 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $96.81) |
-| [Peru](https://esimcompare.co/best-esim/pe) | 10d / 9 GB | Yesim 10 GB (30d) | $23.38 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $96.62) |
-| [Aruba](https://esimcompare.co/best-esim/aw) | 7d / 7 GB | Ubigi 10 GB (7d) | $23.80 (code `SNOWY`) | $84.00 (AT&T (US), saves $60.20) |
+| [Japan (Tokyo, Osaka & Hokkaido Ski)](https://esimcompare.co/best-esim/jp) | 10d / 9 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (10d) $4.11 | $120.00 (AT&T (US), saves $115.89) |
+| [Europe (multi-country)](https://esimcompare.co/best-esim/europe) | 10d / 9 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Roamify 10 GB (15d) $4.47 (`ESIMCOMPARE`) | $120.00 (AT&T (US), saves $115.53) |
+| [United Kingdom](https://esimcompare.co/best-esim/gb) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Wizigo eSIM Unlimited (0.5 GB/day) (7d) $3.28 | $84.00 (AT&T (US), saves $80.72) |
+| [United States](https://esimcompare.co/best-esim/us) | 10d / 9 GB | Yesim 10 GB (30d) $13.09 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (10d) $5.11 | $103.86 (Vodafone (UK), saves $98.75) |
+| [Thailand (Bangkok & Phuket)](https://esimcompare.co/best-esim/th) | 10d / 9 GB | Yesim 10 GB (30d) $10.29 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (10d) $3.37 | $120.00 (AT&T (US), saves $116.63) |
+| [Mexico (Cancun & Riviera Maya)](https://esimcompare.co/best-esim/mx) | 7d / 7 GB | Yesim 10 GB (30d) $22.44 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (7d) $6.92 | $72.70 (Vodafone (UK), saves $65.78) |
+| [Dubai & UAE](https://esimcompare.co/best-esim/ae) | 7d / 7 GB | Yesim 10 GB (30d) $17.77 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (7d) $6.92 | $84.00 (AT&T (US), saves $77.08) |
+| [Switzerland (Alps Ski)](https://esimcompare.co/best-esim/ch) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Seyyah Mobile 10 GB (30d) $4.04 (`ESIMCOMPARE10`) | $84.00 (AT&T (US), saves $79.96) |
+| [Austria (Tyrol & Alps Ski)](https://esimcompare.co/best-esim/at) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Wizigo eSIM Unlimited (0.5 GB/day) (7d) $3.28 | $84.00 (AT&T (US), saves $80.72) |
+| [France (Paris & French Alps Ski)](https://esimcompare.co/best-esim/fr) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Seyyah Mobile 10 GB (30d) $4.31 (`ESIMCOMPARE10`) | $84.00 (AT&T (US), saves $79.69) |
+| [Italy (Dolomites Ski & Cities)](https://esimcompare.co/best-esim/it) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Wizigo eSIM Unlimited (0.5 GB/day) (7d) $3.28 | $84.00 (AT&T (US), saves $80.72) |
+| [Andorra (Grandvalira Ski)](https://esimcompare.co/best-esim/ad) | 7d / 7 GB | Yesim 10 GB (30d) $16.83 (`ESIMCOMPARE`) | Horizon eSIM 10 GB (7d) $8.49 (`ESIMCOMPARE10`) | $84.00 (AT&T (US), saves $75.51) |
+| [Canada (Whistler & Banff Ski)](https://esimcompare.co/best-esim/ca) | 7d / 7 GB | Yesim 10 GB (30d) $20.57 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (7d) $6.92 | n/a |
+| [Australia](https://esimcompare.co/best-esim/au) | 10d / 9 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (10d) $3.51 | $120.00 (AT&T (US), saves $116.49) |
+| [New Zealand](https://esimcompare.co/best-esim/nz) | 10d / 9 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Roamify 10 GB (15d) $6.27 (`ESIMCOMPARE`) | $120.00 (AT&T (US), saves $113.73) |
+| [South Korea](https://esimcompare.co/best-esim/kr) | 10d / 9 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (10d) $3.87 | $120.00 (AT&T (US), saves $116.13) |
+| [Singapore](https://esimcompare.co/best-esim/sg) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (7d) $1.75 | $84.00 (AT&T (US), saves $82.25) |
+| [Indonesia & Bali](https://esimcompare.co/best-esim/id) | 10d / 9 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (10d) $3.84 | $120.00 (AT&T (US), saves $116.16) |
+| [Vietnam](https://esimcompare.co/best-esim/vn) | 10d / 9 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (10d) $3.17 | $120.00 (AT&T (US), saves $116.83) |
+| [Philippines (Boracay & Palawan)](https://esimcompare.co/best-esim/ph) | 10d / 9 GB | Simbye 10 GB (30d) $12.74 (`ESIMCOMPARE15`) | Yoho Mobile Unlimited (10d) $4.71 | $120.00 (AT&T (US), saves $115.29) |
+| [Turkey](https://esimcompare.co/best-esim/tr) | 7d / 7 GB | Yesim 10 GB (30d) $13.09 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (7d) $2.70 | $84.00 (AT&T (US), saves $81.30) |
+| [Egypt (Red Sea Winter Sun)](https://esimcompare.co/best-esim/eg) | 7d / 7 GB | Yesim 10 GB (30d) $16.36 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (7d) $5.52 | $84.00 (AT&T (US), saves $78.48) |
+| [Morocco (Marrakech & Agadir)](https://esimcompare.co/best-esim/ma) | 7d / 7 GB | Yesim 10 GB (30d) $16.83 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (7d) $5.28 | $72.70 (Vodafone (UK), saves $67.42) |
+| [Saudi Arabia](https://esimcompare.co/best-esim/sa) | 10d / 9 GB | Ubigi 10 GB (30d) $21.25 (`SNOWY`) | Yoho Mobile Unlimited (10d) $8.88 | $120.00 (AT&T (US), saves $111.12) |
+| [Germany](https://esimcompare.co/best-esim/de) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Wizigo eSIM Unlimited (0.5 GB/day) (7d) $3.28 | $84.00 (AT&T (US), saves $80.72) |
+| [Spain & Canary Islands](https://esimcompare.co/best-esim/es) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Wizigo eSIM Unlimited (0.5 GB/day) (7d) $3.28 | $84.00 (AT&T (US), saves $80.72) |
+| [Portugal & Madeira](https://esimcompare.co/best-esim/pt) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Wizigo eSIM Unlimited (0.5 GB/day) (7d) $3.28 | $84.00 (AT&T (US), saves $80.72) |
+| [Iceland (Northern Lights)](https://esimcompare.co/best-esim/is) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Wizigo eSIM Unlimited (0.5 GB/day) (7d) $3.28 | $84.00 (AT&T (US), saves $80.72) |
+| [Hong Kong](https://esimcompare.co/best-esim/hk) | 7d / 7 GB | Yesim 10 GB (30d) $14.96 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (7d) $2.94 | $84.00 (AT&T (US), saves $81.06) |
+| [Taiwan](https://esimcompare.co/best-esim/tw) | 7d / 7 GB | Simbye 10 GB (30d) $10.19 (`ESIMCOMPARE15`) | Yoho Mobile Unlimited (7d) $3.36 | $84.00 (AT&T (US), saves $80.64) |
+| [Dominican Republic (Punta Cana)](https://esimcompare.co/best-esim/do) | 7d / 7 GB | Yesim 10 GB (30d) $41.14 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (7d) $7.86 | $84.00 (AT&T (US), saves $76.14) |
+| [Costa Rica](https://esimcompare.co/best-esim/cr) | 10d / 9 GB | Yesim 10 GB (30d) $19.64 (`ESIMCOMPARE`) | Roamify 10 GB (15d) $10.77 (`ESIMCOMPARE`) | $120.00 (AT&T (US), saves $109.23) |
+| [Maldives](https://esimcompare.co/best-esim/mv) | 7d / 7 GB | Yesim 10 GB (30d) $45.82 (`ESIMCOMPARE`) | Yoho Mobile Unlimited (7d) $21.63 | $84.00 (AT&T (US), saves $62.37) |
+| [Caribbean (multi-country)](https://esimcompare.co/best-esim/caribbean) | 7d / 7 GB | Ubigi 10 GB (7d) $23.80 (`SNOWY`) | Roamless Unlimited (3 GB/day) (7d) $36.83 (`ESIMCOMPARE35`) | $84.00 (AT&T (US), saves $60.20) |
+| [Asia (multi-country)](https://esimcompare.co/best-esim/asia) | 14d / 13 GB | Yesim 20 GB (30d) $27.86 (`ESIMCOMPARE`) | CloudOn 20 GB (30d) $9.44 (`ESIMCOMPARE`) | $120.00 (AT&T (US), saves $110.56) |
+| [North America (US/CA/MX)](https://esimcompare.co/best-esim/north-america) | 10d / 9 GB | Yesim 12 GB (30d) $20.57 (`ESIMCOMPARE`) | Seyyah Mobile 10 GB (30d) $12.14 (`ESIMCOMPARE10`) | n/a |
+| [Colombia](https://esimcompare.co/best-esim/co) | 10d / 9 GB | Yesim 10 GB (30d) $23.19 (`ESIMCOMPARE`) | Roamify 10 GB (15d) $10.77 (`ESIMCOMPARE`) | $120.00 (AT&T (US), saves $109.23) |
+| [Peru](https://esimcompare.co/best-esim/pe) | 10d / 9 GB | Yesim 10 GB (30d) $23.38 (`ESIMCOMPARE`) | CloudOn 10 GB (30d) $10.34 (`ESIMCOMPARE`) | $120.00 (AT&T (US), saves $109.66) |
+| [Aruba](https://esimcompare.co/best-esim/aw) | 7d / 7 GB | Ubigi 10 GB (7d) $23.80 (`SNOWY`) | Horizon eSIM 10 GB (7d) $18.01 (`ESIMCOMPARE10`) | $84.00 (AT&T (US), saves $65.99) |
+
+## Peak Ski Corridors (Alps, Dolomites, Andorra, Japan, Canada)
+- **Europe Alps Multi-Country Ski (CH + AT + FR + IT)**: https://esimcompare.co/winter-esim/europe-alps-multi-country-ski-esim
+- **Switzerland Alps Ski (Zermatt, Verbier, St. Moritz)**: https://esimcompare.co/winter-esim/swiss-alps-ski-esim
+- **Austria Alps Ski (St. Anton, Kitzbuhel, Ischgl)**: https://esimcompare.co/winter-esim/austria-ski-winter-esim
+- **France Alps Ski (Chamonix, Val d'Isere, Courchevel)**: https://esimcompare.co/winter-esim/france-alps-ski-esim
+- **Italy Dolomites Ski (Cortina, Val Gardena)**: https://esimcompare.co/winter-esim/italy-dolomites-winter-esim
+- **Andorra Ski (Grandvalira, Pal Arinsal)**: https://esimcompare.co/blog/best-esim-andorra
+- **Japan Ski (Hokkaido Niseko & Hakuba)**: https://esimcompare.co/winter-esim/japan-ski-winter-esim
+- **Canada Ski (Whistler & Banff)**: https://esimcompare.co/winter-esim/canada-ski-winter-esim
+
+## Peak Winter-Sun, Airport Setup & Holiday Deal Guides
+- **Thailand Winter Sun (Bangkok, Phuket, Krabi)**: https://esimcompare.co/winter-esim/thailand-winter-esim
+- **Mexico Cancun & Riviera Maya**: https://esimcompare.co/winter-esim/mexico-cancun-winter-esim
+- **Dubai & UAE New Year**: https://esimcompare.co/winter-esim/dubai-new-year-esim
+- **Egypt Red Sea (Hurghada & Sharm El Sheikh)**: https://esimcompare.co/winter-esim/egypt-red-sea-winter-esim
+- **Canary Islands & Tenerife**: https://esimcompare.co/winter-esim/canary-islands-tenerife-winter-esim
+- **Bali & Indonesia Winter Escape**: https://esimcompare.co/winter-esim/bali-indonesia-winter-esim
+- **Dominican Republic (Punta Cana)**: https://esimcompare.co/winter-esim/caribbean-dominican-republic-winter-esim
+- **Costa Rica Dry Season**: https://esimcompare.co/winter-esim/costa-rica-winter-esim
+- **Maldives & Sri Lanka**: https://esimcompare.co/winter-esim/maldives-sri-lanka-winter-esim
+- **Portugal & Madeira New Year**: https://esimcompare.co/winter-esim/portugal-madeira-lisbon-winter-esim
+- **Last-Minute Airport eSIM Before Flight**: https://esimcompare.co/winter-esim/last-minute-airport-esim-before-flight
+- **Airalo 50% Off Christmas & Boxing Day Sale (Dec 21 to 28)**: https://esimcompare.co/winter-esim/airalo-50-off-christmas-boxing-day-sale
 
 ## Free Trial eSIMs (Test Before You Fly, No Credit Card)
 - **GigSky free trial eSIM**: 100 MB for 7 days · 125 countries · no card (https://esimcompare.co/esim-discount-codes#free-esim-data)
