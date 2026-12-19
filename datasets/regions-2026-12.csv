@@ -1,0 +1,9 @@
+region,countries,median_week_5gb_usd,median_country,cheapest_country,cheapest_week_usd,most_expensive_country,most_expensive_week_usd
+Europe,50,2.86,Slovenia,Austria,2.49,Guernsey,5.4
+Asia,31,3.73,Kazakhstan,Singapore,1.96,Iran,24.47
+Middle East & Caucasus,16,5.71,Saudi Arabia,Türkiye,2.17,Yemen,78.35
+South America,13,7.45,Paraguay,French Guiana,3.73,Suriname,19.88
+North & Central America,12,7.6,Guatemala,United States,3.07,Belize,23.99
+Oceania,15,8.05,Vanuatu,Australia,2.88,Kiribati,162.99
+Africa,53,12.54,Lesotho,Réunion,3.23,Equatorial Guinea,834.65
+Caribbean,28,15.3,Jamaica,Martinique,2.49,Cuba,58.97
