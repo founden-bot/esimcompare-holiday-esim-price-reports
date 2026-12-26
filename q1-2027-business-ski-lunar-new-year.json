@@ -1,0 +1,532 @@
+{
+  "schema": "esimcompare.q1_2027_benchmark.v1",
+  "published_at": "2026-12-26",
+  "license": "CC BY 4.0",
+  "source": "https://esimcompare.co",
+  "live_api": "https://esimcompare.co/api/v1/q1-2027-travel",
+  "markdown_feed": "https://esimcompare.co/llms-q1-2027.txt",
+  "business_events": [
+    {
+      "slug": "ces",
+      "name": "CES 2027 (Las Vegas)",
+      "dates": "6 to 9 January 2027",
+      "city": "Las Vegas, United States",
+      "roaming_7d_usd": 84,
+      "pick_20gb": {
+        "provider": "onesim",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 8.1,
+        "code": "ESIMCOMPARE"
+      },
+      "alt_20gb": {
+        "provider": "Simbye",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 17.84
+      },
+      "pick_50gb": {
+        "provider": "Nomad eSIM",
+        "data": "50 GB",
+        "days": 30,
+        "price_usd": 20.4
+      },
+      "url": "https://esimcompare.co/esim-for-conferences?event=ces&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "slug": "nrf",
+      "name": "NRF 2027: Retail's Big Show (New York)",
+      "dates": "10 to 12 January 2027",
+      "city": "New York City, United States",
+      "roaming_7d_usd": 84,
+      "pick_20gb": {
+        "provider": "onesim",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 8.1,
+        "code": "ESIMCOMPARE"
+      },
+      "alt_20gb": {
+        "provider": "Simbye",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 17.84
+      },
+      "pick_50gb": {
+        "provider": "Nomad eSIM",
+        "data": "50 GB",
+        "days": 30,
+        "price_usd": 20.4
+      },
+      "url": "https://esimcompare.co/esim-for-conferences?event=nrf&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "slug": "davos",
+      "name": "World Economic Forum Annual Meeting 2027 (Davos)",
+      "dates": "18 to 22 January 2027",
+      "city": "Davos-Klosters, Switzerland",
+      "roaming_7d_usd": 84,
+      "pick_20gb": {
+        "provider": "Horizon eSIM",
+        "data": "20 GB",
+        "days": 60,
+        "price_usd": 9.96,
+        "code": "ESIMCOMPARE10"
+      },
+      "alt_20gb": {
+        "provider": "Roamify",
+        "data": "20 GB",
+        "days": 15,
+        "price_usd": 7.62
+      },
+      "pick_50gb": {
+        "provider": "GigSky",
+        "data": "50 GB",
+        "days": 180,
+        "price_usd": 20.16
+      },
+      "url": "https://esimcompare.co/esim-for-conferences?event=davos&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "slug": "ice-barcelona",
+      "name": "ICE Barcelona 2027",
+      "dates": "18 to 20 January 2027",
+      "city": "Barcelona, Spain",
+      "roaming_7d_usd": 84,
+      "pick_20gb": {
+        "provider": "Horizon eSIM",
+        "data": "20 GB",
+        "days": 60,
+        "price_usd": 9.69,
+        "code": "ESIMCOMPARE10"
+      },
+      "alt_20gb": {
+        "provider": "Roamify",
+        "data": "20 GB",
+        "days": 15,
+        "price_usd": 7.62
+      },
+      "pick_50gb": {
+        "provider": "GigSky",
+        "data": "50 GB",
+        "days": 180,
+        "price_usd": 20.16
+      },
+      "url": "https://esimcompare.co/esim-for-conferences?event=ice-barcelona&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "slug": "mwc-barcelona",
+      "name": "MWC Barcelona 2027",
+      "dates": "1 to 4 March 2027",
+      "city": "Barcelona, Spain",
+      "roaming_7d_usd": 84,
+      "pick_20gb": {
+        "provider": "Horizon eSIM",
+        "data": "20 GB",
+        "days": 60,
+        "price_usd": 9.69,
+        "code": "ESIMCOMPARE10"
+      },
+      "alt_20gb": {
+        "provider": "Roamify",
+        "data": "20 GB",
+        "days": 15,
+        "price_usd": 7.62
+      },
+      "pick_50gb": {
+        "provider": "GigSky",
+        "data": "50 GB",
+        "days": 180,
+        "price_usd": 20.16
+      },
+      "url": "https://esimcompare.co/esim-for-conferences?event=mwc-barcelona&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "slug": "global-executive",
+      "name": "Q1 2027 Multi-Show Executive (US + Davos + UK + EU)",
+      "dates": "January to March 2027",
+      "city": "US, Switzerland, UK & Europe",
+      "roaming_7d_usd": 84,
+      "pick_20gb": {
+        "provider": "Roamify",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 24.72,
+        "code": "ESIMCOMPARE"
+      },
+      "alt_20gb": {
+        "provider": "Yesim",
+        "data": "20 GB",
+        "days": 90,
+        "price_usd": 36.46
+      },
+      "pick_50gb": {
+        "provider": "Horizon eSIM",
+        "data": "50 GB",
+        "days": 180,
+        "price_usd": 51.75
+      },
+      "url": "https://esimcompare.co/esim-for-conferences?event=global-executive&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    }
+  ],
+  "european_ski_circuits": [
+    {
+      "slug": "alps-cross-border",
+      "name": "Alps Cross-Border Circuit (Switzerland + France + Austria + Italy)",
+      "resorts": "Portes du Soleil (Avoriaz/Champery), Zermatt-Cervinia, Ischgl-Samnaun, Chamonix via Geneva",
+      "roaming_8d_usd": 96,
+      "pick_20gb": {
+        "provider": "Seyyah Mobile",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 9.62,
+        "code": "ESIMCOMPARE10"
+      },
+      "alt_20gb": {
+        "provider": "Roamify",
+        "data": "20 GB",
+        "days": 15,
+        "price_usd": 7.62
+      },
+      "pick_10gb": {
+        "provider": "CloudOn",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 6.74
+      },
+      "url": "https://esimcompare.co/ski-esim?circuit=alps-cross-border&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "slug": "swiss-alps",
+      "name": "Swiss Alps (Zermatt, Verbier, St. Moritz, Davos, Grindelwald)",
+      "resorts": "Zermatt, Verbier, St. Moritz, Davos-Klosters, Grindelwald, Saas-Fee, Crans-Montana",
+      "roaming_8d_usd": 96,
+      "pick_20gb": {
+        "provider": "Voyafi",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 10.2,
+        "code": "ESIMCOMPARE"
+      },
+      "alt_20gb": {
+        "provider": "Seyyah Mobile",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 6.56
+      },
+      "pick_10gb": {
+        "provider": "Voyafi",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 5.61
+      },
+      "url": "https://esimcompare.co/ski-esim?circuit=swiss-alps&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "slug": "french-alps",
+      "name": "French Alps (Chamonix, Trois Vallees, Tignes, Val d'Isere, Avoriaz)",
+      "resorts": "Chamonix, Val Thorens, Courchevel, Meribel, Tignes, Val d'Isere, Les Deux Alpes, Avoriaz",
+      "roaming_8d_usd": 96,
+      "pick_20gb": {
+        "provider": "Voyafi",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 9.78,
+        "code": "ESIMCOMPARE"
+      },
+      "alt_20gb": {
+        "provider": "Seyyah Mobile",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 6.74
+      },
+      "pick_10gb": {
+        "provider": "Voyafi",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 7.96
+      },
+      "url": "https://esimcompare.co/ski-esim?circuit=french-alps&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "slug": "austrian-alps",
+      "name": "Austrian Alps (St. Anton, Ischgl, Kitzbuhel, Solden, Zillertal)",
+      "resorts": "St. Anton am Arlberg, Lech, Ischgl, Kitzbuhel, Solden, Mayrhofen, Saalbach-Hinterglemm",
+      "roaming_8d_usd": 96,
+      "pick_20gb": {
+        "provider": "Voyafi",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 10.2,
+        "code": "ESIMCOMPARE"
+      },
+      "alt_20gb": {
+        "provider": "CloudOn",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 6.29
+      },
+      "pick_10gb": {
+        "provider": "Voyafi",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 5.61
+      },
+      "url": "https://esimcompare.co/ski-esim?circuit=austrian-alps&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "slug": "italian-dolomites",
+      "name": "Italian Dolomites & Aosta Valley (Cortina, Cervinia, Livigno, Madonna di Campiglio)",
+      "resorts": "Cortina d'Ampezzo, Selva Val Gardena, Madonna di Campiglio, Livigno, Breuil-Cervinia, Courmayeur",
+      "roaming_8d_usd": 96,
+      "pick_20gb": {
+        "provider": "Voyafi",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 9.61,
+        "code": "ESIMCOMPARE"
+      },
+      "alt_20gb": {
+        "provider": "Seyyah Mobile",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 6.74
+      },
+      "pick_10gb": {
+        "provider": "Voyafi",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 6.58
+      },
+      "url": "https://esimcompare.co/ski-esim?circuit=italian-dolomites&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "slug": "andorra-pyrenees",
+      "name": "Andorra Pyrenees (Grandvalira, Pas de la Casa, Soldeu, Pal Arinsal)",
+      "resorts": "Grandvalira (Soldeu, El Tarter, Pas de la Casa, Grau Roig), Ordino Arcalis, Pal Arinsal",
+      "roaming_8d_usd": 80,
+      "pick_20gb": {
+        "provider": "Yesim",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 20.57,
+        "code": "ESIMCOMPARE"
+      },
+      "alt_20gb": {
+        "provider": "Roamify",
+        "data": "20 GB",
+        "days": 15,
+        "price_usd": 16.62
+      },
+      "pick_10gb": {
+        "provider": "Ubigi",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 11.9
+      },
+      "url": "https://esimcompare.co/ski-esim?circuit=andorra-pyrenees&utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    }
+  ],
+  "lunar_new_year_2027": [
+    {
+      "dest": "cn",
+      "name": "Mainland China (firewall-free roaming)",
+      "roaming_10d_usd": 120,
+      "pick_10gb": {
+        "provider": "CloudOn",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 6.83,
+        "code": "ESIMCOMPARE"
+      },
+      "pick_20gb": {
+        "provider": "onesim",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 7.2,
+        "code": "ESIMCOMPARE"
+      },
+      "url": "https://esimcompare.co/best-esim/cn?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "dest": "hk",
+      "name": "Hong Kong",
+      "roaming_10d_usd": 120,
+      "pick_10gb": {
+        "provider": "Voyafi",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 6.09,
+        "code": "ESIMCOMPARE"
+      },
+      "pick_20gb": {
+        "provider": "Voyafi",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 10.2,
+        "code": "ESIMCOMPARE"
+      },
+      "url": "https://esimcompare.co/best-esim/hk?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "dest": "tw",
+      "name": "Taiwan",
+      "roaming_10d_usd": 120,
+      "pick_10gb": {
+        "provider": "Roamify",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 5.37,
+        "code": "ESIMCOMPARE"
+      },
+      "pick_20gb": {
+        "provider": "Roamify",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 9.87,
+        "code": "ESIMCOMPARE"
+      },
+      "url": "https://esimcompare.co/best-esim/tw?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "dest": "jp",
+      "name": "Japan (city & ski)",
+      "roaming_10d_usd": 120,
+      "pick_10gb": {
+        "provider": "Seyyah Mobile",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 6.02,
+        "code": "ESIMCOMPARE10"
+      },
+      "pick_20gb": {
+        "provider": "Voyafi",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 11.51,
+        "code": "ESIMCOMPARE"
+      },
+      "url": "https://esimcompare.co/best-esim/jp?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "dest": "kr",
+      "name": "South Korea (Seollal)",
+      "roaming_10d_usd": 120,
+      "pick_10gb": {
+        "provider": "Seyyah Mobile",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 5.66,
+        "code": "ESIMCOMPARE10"
+      },
+      "pick_20gb": {
+        "provider": "Seyyah Mobile",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 9.08,
+        "code": "ESIMCOMPARE10"
+      },
+      "url": "https://esimcompare.co/best-esim/kr?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "dest": "sg",
+      "name": "Singapore",
+      "roaming_10d_usd": 120,
+      "pick_10gb": {
+        "provider": "Voyafi",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 6.45,
+        "code": "ESIMCOMPARE"
+      },
+      "pick_20gb": {
+        "provider": "eSIM Army",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 5.99,
+        "code": null
+      },
+      "url": "https://esimcompare.co/best-esim/sg?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "dest": "th",
+      "name": "Thailand",
+      "roaming_10d_usd": 120,
+      "pick_10gb": {
+        "provider": "Voyafi",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 7.07,
+        "code": "ESIMCOMPARE"
+      },
+      "pick_20gb": {
+        "provider": "Voyafi",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 10.9,
+        "code": "ESIMCOMPARE"
+      },
+      "url": "https://esimcompare.co/best-esim/th?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "dest": "vn",
+      "name": "Vietnam (Tet)",
+      "roaming_10d_usd": 120,
+      "pick_10gb": {
+        "provider": "Voyafi",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 6.44,
+        "code": "ESIMCOMPARE"
+      },
+      "pick_20gb": {
+        "provider": "Roamify",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 6.27,
+        "code": "ESIMCOMPARE"
+      },
+      "url": "https://esimcompare.co/best-esim/vn?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "dest": "my",
+      "name": "Malaysia",
+      "roaming_10d_usd": 120,
+      "pick_10gb": {
+        "provider": "Voyafi",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 6.65,
+        "code": "ESIMCOMPARE"
+      },
+      "pick_20gb": {
+        "provider": "Roamify",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 6.27,
+        "code": "ESIMCOMPARE"
+      },
+      "url": "https://esimcompare.co/best-esim/my?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    },
+    {
+      "dest": "asia",
+      "name": "Asia Multi-Country",
+      "roaming_10d_usd": 120,
+      "pick_10gb": {
+        "provider": "CloudOn",
+        "data": "10 GB",
+        "days": 30,
+        "price_usd": 6.29,
+        "code": "ESIMCOMPARE"
+      },
+      "pick_20gb": {
+        "provider": "CloudOn",
+        "data": "20 GB",
+        "days": 30,
+        "price_usd": 9.44,
+        "code": "ESIMCOMPARE"
+      },
+      "url": "https://esimcompare.co/best-esim/asia?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-benchmark"
+    }
+  ]
+}
