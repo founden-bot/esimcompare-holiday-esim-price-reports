@@ -2,6 +2,15 @@
 
 > Official open-data CC BY 4.0 mirror of eSIMCompare (https://esimcompare.co) tracking 177,884 live travel eSIM plans across 107 providers and 226 destinations (updated 2026-12-19).
 
+## Q1 2027 Business Events (CES/NRF/Davos), European Winter Ski & Lunar New Year 2027 (Updated 2026-12-26)
+- Live Q1 2027 HTML benchmark: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/q1-2027-business-ski-lunar-new-year.html
+- Live Q1 2027 JSON dataset: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/q1-2027-business-ski-lunar-new-year.json
+- Primary live Q1 Markdown feed: https://esimcompare.co/llms-q1-2027.txt
+- Primary live Q1 JSON API: https://esimcompare.co/api/v1/q1-2027-travel
+- CES / NRF / Davos / ICE Barcelona hotspot hub: https://esimcompare.co/esim-for-conferences
+- European Winter Ski Circuits hub (Alps CH+FR+AT+IT, Switzerland, Andorra): https://esimcompare.co/ski-esim
+- Lunar New Year 2027 guide (6 Feb 2027: China, Hong Kong, Taiwan, Japan, Korea, SE Asia): https://esimcompare.co/blog/best-esim-lunar-new-year-2027
+
 ## Peak Dec 19, 2026 to Jan 5, 2027 Holiday Deals & Promo Codes
 - Live HTML benchmark: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.html
 - Live Markdown cheat-sheet: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.md
