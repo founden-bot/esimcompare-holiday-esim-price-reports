@@ -82,3 +82,21 @@ Compare all 107 providers per country at https://esimcompare.co/best-esim or mod
 | [Singapore](https://esimcompare.co/best-esim/sg) | 7d / 7 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $84.00 (AT&T (US), saves $69.04) |
 | [Indonesia & Bali](https://esimcompare.co/best-esim/id) | 10d / 9 GB | Yesim 10 GB (30d) | $14.96 (code `ESIMCOMPARE`) | $120.00 (AT&T (US), saves $105.04) |
 | [Turkey](https://esimcompare.
+
+## Wave 3 Head-to-Head Guides & Brand Alternatives (2026-12-26)
+- https://esimcompare.co/blog/maya-vs-yesim
+- https://esimcompare.co/blog/maya-vs-ubigi
+- https://esimcompare.co/blog/saily-vs-yesim
+- https://esimcompare.co/blog/saily-vs-ubigi
+- https://esimcompare.co/blog/saily-vs-simlocal
+- https://esimcompare.co/blog/nomad-vs-saily
+- https://esimcompare.co/blog/nomad-vs-yesim
+- https://esimcompare.co/blog/ubigi-vs-yesim
+- https://esimcompare.co/blog/simlocal-vs-ubigi
+- https://esimcompare.co/blog/holafly-vs-roamify
+- https://esimcompare.co/esim-alternatives/gigsky
+- https://esimcompare.co/esim-alternatives/roamless
+- https://esimcompare.co/esim-alternatives/maya
+- https://esimcompare.co/esim-alternatives/aloesim
+- https://esimcompare.co/esim-alternatives/mobimatter
+- https://esimcompare.co/esim-alternatives/breeze
