@@ -1,3 +1,9 @@
+## Dec 27, 2026 to Jan 15, 2027 Peak New Year, Winter Ski & CES 2027 Benchmark (239,121 plans, 133 providers, MCP v1.10.0)
+- Live Dec 27 to Jan 15 HTML benchmark: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/dec27-jan15-new-year-ski-ces-2027-esim-prices.html
+- Live Dec 27 to Jan 15 Markdown: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/dec27-jan15-new-year-ski-ces-2027-esim-prices.md
+- Live Dec 27 to Jan 15 JSON & CSV: https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/dec27-jan15-new-year-ski-ces-2027-esim-prices.json · https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/dec27-jan15-new-year-ski-ces-2027-esim-prices.csv
+- January 2027 Verified Promo Codes CSV (valid past Dec 28 expiry): https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2027-universal-esim-promo-codes.csv
+- Primary Live Feeds (no API key): https://esimcompare.co/llms-q1-2027.txt · https://esimcompare.co/llms-holiday.txt · https://esimcompare.co/llms.txt · https://esimcompare.co/mcp (v1.10.0) · https://esimcompare.co/.well-known/agent.json
 
 ## Q1 2027 Live Hubs: Business Events, Ski, Lunar New Year, 15 Languages & Provider Comparisons (Updated 2026-12-26, 124 Providers)
 - Q1 2027 Machine-Readable Feed: https://esimcompare.co/llms-q1-2027.txt (JSON: https://esimcompare.co/q1-2027-esim-prices.json)
