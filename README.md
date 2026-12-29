@@ -1,5 +1,12 @@
 # eSIMCompare Holiday & New Year Travel eSIM Price Reports (Dec 2026 - Jan 2027)
 
+## New Year and CES 2027
+
+[Compare 10 GB and 20 GB across 16 destinations](2026-12-29-new-year-10gb-vs-20gb.md) · [Download the data](2026-12-29-new-year-10gb-vs-20gb.csv)
+
+In the US, 20 GB cost $4.05 more than 10 GB for a 30-day plan on December 28. Check [Las Vegas eSIMs for CES](https://esimcompare.co/blog/best-esim-ces-las-vegas?utm_source=github&utm_medium=reference&utm_campaign=new_year_data_gap_2027) and [laptop hotspot allowances](https://esimcompare.co/esim-for-conferences?utm_source=github&utm_medium=reference&utm_campaign=new_year_data_gap_2027) for your dates.
+
+
 ## Live Dec 19, 2026 to Jan 5, 2027 Peak Holiday Update (182,604 Plans, 108 Providers)
 
 - **Christmas & New Year Live Benchmark & Verified Promo Codes (HTML):** [https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.html](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/peak-dec19-jan5-christmas-nye-esim-deals.html)

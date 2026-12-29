@@ -1,6 +1,6 @@
 # Dec 27, 2026 to Jan 15, 2027 Travel eSIM Prices: New Year, Winter Ski & CES 2027
 
-Live verified travel eSIM benchmark across 239,121 plans from 133 providers in 229 destinations, plus 20 verified January 2027 reader promo codes that stay active past the December 28 year-end promo expiry. Published by [eSIMCompare](https://esimcompare.co) (CC BY 4.0, updated 2026-12-27).
+Live verified travel eSIM benchmark across 239,121 plans from 133 providers in 229 destinations, plus 20 January 2027 reader offers that stay active past the December 28 year-end promo expiry. Published by [eSIMCompare](https://esimcompare.co) (CC BY 4.0, updated 2026-12-27).
 
 ## 1. Peak Dec 27 to Jan 15 Corridor Prices vs Carrier Roaming
 
@@ -38,7 +38,7 @@ Live verified travel eSIM benchmark across 239,121 plans from 133 providers in 2
 
 | Provider | Code | Discount | How Applied | Valid Until | Details |
 |---|---|---|---|---|---|
-| Maya Mobile | `ESIMCOMPARE` | 10% off | Enter at checkout | Ongoing | [Code page](https://esimcompare.co/esim-discount-codes/maya) |
+| Maya Mobile | See offer | 10% off | Open the linked offer before checkout | Ongoing | [Code page](https://esimcompare.co/esim-discount-codes/maya) |
 | Simbye | `ESIMCOMPARE15` | 15% off | Applied automatically via link | Ongoing | [Code page](https://esimcompare.co/esim-discount-codes/simbye) |
 | Sim Local | `ESIMCOMPARE25` | 25% off | Applied automatically via link | Ongoing | [Code page](https://esimcompare.co/esim-discount-codes/simlocal) |
 | onesim | `ESIMCOMPARE` | 10% off | Applied automatically via link | Ongoing | [Code page](https://esimcompare.co/esim-discount-codes/onesim) |

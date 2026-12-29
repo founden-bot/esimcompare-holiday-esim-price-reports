@@ -400,9 +400,9 @@
     {
       "provider": "Maya Mobile",
       "slug": "maya",
-      "code": "ESIMCOMPARE",
+      "code": null,
       "discount": "10% off",
-      "how_applied": "Enter at checkout",
+      "how_applied": "See the linked offer before checkout",
       "valid_until": "Ongoing",
       "url": "https://esimcompare.co/esim-discount-codes/maya"
     },
