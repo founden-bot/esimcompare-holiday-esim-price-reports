@@ -1,0 +1,224 @@
+category,corridor_or_event,tier,provider,data_gb,validity_days,list_price_usd,effective_price_usd,price_checked,source_url
+business_event,CES 2027 (Las Vegas),tier_10gb,Horizon eSIM,10,90,8.27,7.45,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,CES 2027 (Las Vegas),tier_10gb,onesim,10,30,4.99,4.5,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,CES 2027 (Las Vegas),tier_10gb,Telcomia,10,7,7.5,7.13,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,CES 2027 (Las Vegas),tier_20gb,onesim,20,30,9.49,8.55,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,CES 2027 (Las Vegas),tier_20gb,Telcomia,20,7,13,12.35,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,CES 2027 (Las Vegas),tier_20gb,Horizon eSIM,20,90,14.48,13.04,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,CES 2027 (Las Vegas),tier_unlimited,Roamify,-1,7,11.47,10.32,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,CES 2027 (Las Vegas),tier_unlimited,Roam2Go,-1,7,14.99,13.49,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,CES 2027 (Las Vegas),tier_unlimited,esimbloom,-1,7,12.99,11.69,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,NRF 2027: Retail's Big Show (New York),tier_10gb,Horizon eSIM,10,90,8.27,7.45,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,NRF 2027: Retail's Big Show (New York),tier_10gb,onesim,10,30,4.99,4.5,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,NRF 2027: Retail's Big Show (New York),tier_10gb,Telcomia,10,7,7.5,7.13,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,NRF 2027: Retail's Big Show (New York),tier_20gb,onesim,20,30,9.49,8.55,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,NRF 2027: Retail's Big Show (New York),tier_20gb,Telcomia,20,7,13,12.35,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,NRF 2027: Retail's Big Show (New York),tier_20gb,Horizon eSIM,20,90,14.48,13.04,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,NRF 2027: Retail's Big Show (New York),tier_unlimited,Roamify,-1,7,11.47,10.32,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,NRF 2027: Retail's Big Show (New York),tier_unlimited,Roam2Go,-1,7,14.99,13.49,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,NRF 2027: Retail's Big Show (New York),tier_unlimited,esimbloom,-1,7,12.99,11.69,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,World Economic Forum Annual Meeting 2027 (Davos),tier_10gb,Horizon eSIM,10,30,5.65,5.08,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,World Economic Forum Annual Meeting 2027 (Davos),tier_10gb,Roamify,10,15,4.97,4.47,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,World Economic Forum Annual Meeting 2027 (Davos),tier_10gb,Telcomia,10,7,8,7.6,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,World Economic Forum Annual Meeting 2027 (Davos),tier_20gb,Horizon eSIM,20,30,11.06,9.96,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,World Economic Forum Annual Meeting 2027 (Davos),tier_20gb,Roamify,20,15,8.47,7.62,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,World Economic Forum Annual Meeting 2027 (Davos),tier_20gb,Simvoy,20,30,11.9,11.31,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,World Economic Forum Annual Meeting 2027 (Davos),tier_unlimited,Roamify,-1,7,9.97,8.97,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,World Economic Forum Annual Meeting 2027 (Davos),tier_unlimited,esimbloom,-1,7,11.99,10.79,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,World Economic Forum Annual Meeting 2027 (Davos),tier_unlimited,Simvoy,-1,7,12.9,12.26,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,ICE Barcelona 2027,tier_10gb,Horizon eSIM,10,30,5.47,4.93,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,ICE Barcelona 2027,tier_10gb,Roamify,10,15,4.97,4.47,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,ICE Barcelona 2027,tier_10gb,Telcomia,10,7,6,5.7,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,ICE Barcelona 2027,tier_20gb,Horizon eSIM,20,30,10.76,9.69,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,ICE Barcelona 2027,tier_20gb,Roamify,20,15,8.47,7.62,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,ICE Barcelona 2027,tier_20gb,Telcomia,20,30,11,10.45,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,ICE Barcelona 2027,tier_unlimited,Roamify,-1,7,9.97,8.97,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,ICE Barcelona 2027,tier_unlimited,eSIMCenter,-1,7,12.49,12.49,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,ICE Barcelona 2027,tier_unlimited,Roam2Go,-1,7,9.62,9.14,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,MWC Barcelona 2027,tier_10gb,Horizon eSIM,10,30,5.47,4.93,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,MWC Barcelona 2027,tier_10gb,Roamify,10,15,4.97,4.47,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,MWC Barcelona 2027,tier_10gb,Telcomia,10,7,6,5.7,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,MWC Barcelona 2027,tier_20gb,Horizon eSIM,20,30,10.76,9.69,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,MWC Barcelona 2027,tier_20gb,Roamify,20,15,8.47,7.62,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,MWC Barcelona 2027,tier_20gb,Telcomia,20,30,11,10.45,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,MWC Barcelona 2027,tier_unlimited,Roamify,-1,7,9.97,8.97,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,MWC Barcelona 2027,tier_unlimited,eSIMCenter,-1,7,12.49,12.49,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,MWC Barcelona 2027,tier_unlimited,Roam2Go,-1,7,9.62,9.14,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Multi-Show Executive (US + Davos + UK + EU),tier_10gb,Roamify,10,30,13.97,12.57,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Multi-Show Executive (US + Davos + UK + EU),tier_10gb,Airalo,10,30,25,22,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Multi-Show Executive (US + Davos + UK + EU),tier_10gb,MobiSIM,10,7,21.99,19.79,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Multi-Show Executive (US + Davos + UK + EU),tier_20gb,Roamify,20,30,27.47,24.72,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Multi-Show Executive (US + Davos + UK + EU),tier_20gb,Airalo,20,365,40,37,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Multi-Show Executive (US + Davos + UK + EU),tier_20gb,esimbloom,20,30,42.99,38.69,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Multi-Show Executive (US + Davos + UK + EU),tier_unlimited,Maya Mobile,-1,7,19.99,17.99,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Multi-Show Executive (US + Davos + UK + EU),tier_unlimited,Roamless,-1,7,29.82,19.82,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Multi-Show Executive (US + Davos + UK + EU),tier_unlimited,Roamify,-1,7,26.97,24.27,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Asia-Pacific Executive (Tokyo + Singapore + Seoul),tier_10gb,onesim,10,30,6.49,5.85,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Asia-Pacific Executive (Tokyo + Singapore + Seoul),tier_10gb,Maya Mobile,10,30,10.79,9.71,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Asia-Pacific Executive (Tokyo + Singapore + Seoul),tier_10gb,Roamify,10,15,7.97,7.17,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Asia-Pacific Executive (Tokyo + Singapore + Seoul),tier_20gb,onesim,20,30,12.99,11.7,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Asia-Pacific Executive (Tokyo + Singapore + Seoul),tier_20gb,Roamify,20,15,14.47,13.02,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Asia-Pacific Executive (Tokyo + Singapore + Seoul),tier_20gb,Nimbus Sim,20,30,14.49,14.49,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Asia-Pacific Executive (Tokyo + Singapore + Seoul),tier_unlimited,Roamless,-1,7,23.52,15.29,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Asia-Pacific Executive (Tokyo + Singapore + Seoul),tier_unlimited,Nimbus Sim,-1,7,12.99,12.99,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Q1 2027 Asia-Pacific Executive (Tokyo + Singapore + Seoul),tier_unlimited,Nomad eSIM,-1,7,22,22,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Japan Business & Tech Travel (Tokyo & Osaka),tier_10gb,onesim,10,30,4.49,4.05,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Japan Business & Tech Travel (Tokyo & Osaka),tier_10gb,Telcomia,10,7,6.5,6.18,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Japan Business & Tech Travel (Tokyo & Osaka),tier_10gb,MobiSIM,10,7,7.99,7.19,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Japan Business & Tech Travel (Tokyo & Osaka),tier_20gb,onesim,20,30,8.99,8.1,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Japan Business & Tech Travel (Tokyo & Osaka),tier_20gb,Telcomia,20,7,11.5,10.93,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Japan Business & Tech Travel (Tokyo & Osaka),tier_20gb,Roamify,21,7,12,10.8,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Japan Business & Tech Travel (Tokyo & Osaka),tier_unlimited,Sim Local,-1,7,19,14.25,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Japan Business & Tech Travel (Tokyo & Osaka),tier_unlimited,eSIMCenter,-1,7,10.49,10.49,2027-01-01,https://esimcompare.co/esim-for-conferences
+business_event,Japan Business & Tech Travel (Tokyo & Osaka),tier_unlimited,Roamify,-1,7,12.5,11.25,2027-01-01,https://esimcompare.co/esim-for-conferences
+ski_circuit,Alps Cross-Border Circuit (Switzerland + France + Austria + Italy),tier_10gb,Horizon eSIM,10,120,8.36,7.53,2027-01-01,https://esimcompare.co/ski-esim
+ski_circuit,Alps Cross-Border Circuit (Switzerland + France + Austria + Italy),tier_10gb,Roamify,10,15,4.97,4.47,2027-01-01,https://esimcompare.co/ski-esim
+ski_circuit,Alps Cross-Border Circuit (Switzerland + France + Austria + Italy),tier_20gb,Roamify,20,15,8.47,7.62,2027-01-01,https://esimcompare.co/ski-esim
+ski_circuit,Alps Cross-Border Circuit (Switzerland + France + Austria + Italy),tier_20gb,Yoho Mobile,20,10,11.01,11.01,2027-01-01,https://esimcompare.co/ski-esim
+ski_circuit,Alps Cross-Border Circuit (Switzerland + France + Austria + Italy),tier_50gb,Roamify,50,15,17.97,16.17,2027-01-01,https://esimcompare.co/ski-esim
+ski_circuit,Alps Cross-Border Circuit (Switzerland + France + Austria + Italy),tier_50gb,Simvito,50,30,17.95,17.95,2027-01-01,https://esimcompare.co/ski-esim
+ski_circuit,Alps Cross-Border Circuit (Switzerland + France + Austria + Italy),tier_unlimited,Billion Connect,-1,8,13.21,9.91,2027-01-01,https://esimcompare.co/ski-esim
+ski_circuit,Alps Cross-Border Circuit (Switzerland + France + Austria + Italy),tier_unlimited,RedteaGO,-1,10,7,6.65,2027-01-01,https://esimcompare.co/ski-esim
+ski_circuit,"Swiss Alps (Zermatt, Verbier, St. Moritz, Davos, Grindelwald)",tier_10gb,Horizon eSIM,10,30,5.65,5.08,2027-01-01,https://esimcompare.co/ski-esim?circuit=swiss-alps
+ski_circuit,"Swiss Alps (Zermatt, Verbier, St. Moritz, Davos, Grindelwald)",tier_10gb,Corelinx,10,30,4.15,3.94,2027-01-01,https://esimcompare.co/ski-esim?circuit=swiss-alps
+ski_circuit,"Swiss Alps (Zermatt, Verbier, St. Moritz, Davos, Grindelwald)",tier_20gb,Horizon eSIM,20,30,11.06,9.96,2027-01-01,https://esimcompare.co/ski-esim?circuit=swiss-alps
+ski_circuit,"Swiss Alps (Zermatt, Verbier, St. Moritz, Davos, Grindelwald)",tier_20gb,Seyyah Mobile,20,30,7.29,6.56,2027-01-01,https://esimcompare.co/ski-esim?circuit=swiss-alps
+ski_circuit,"Swiss Alps (Zermatt, Verbier, St. Moritz, Davos, Grindelwald)",tier_50gb,Voyafi,50,30,19.85,17.87,2027-01-01,https://esimcompare.co/ski-esim?circuit=swiss-alps
+ski_circuit,"Swiss Alps (Zermatt, Verbier, St. Moritz, Davos, Grindelwald)",tier_50gb,Simvito,50,15,15.05,15.05,2027-01-01,https://esimcompare.co/ski-esim?circuit=swiss-alps
+ski_circuit,"Swiss Alps (Zermatt, Verbier, St. Moritz, Davos, Grindelwald)",tier_unlimited,CloudOn,-1,10,8.99,8.09,2027-01-01,https://esimcompare.co/ski-esim?circuit=swiss-alps
+ski_circuit,"Swiss Alps (Zermatt, Verbier, St. Moritz, Davos, Grindelwald)",tier_unlimited,Simvito,-1,8,6.15,6.15,2027-01-01,https://esimcompare.co/ski-esim?circuit=swiss-alps
+ski_circuit,"French Alps (Chamonix, Trois Vallees, Tignes, Val d'Isere, Avoriaz)",tier_10gb,Horizon eSIM,10,30,4.82,4.35,2027-01-01,https://esimcompare.co/ski-esim?circuit=french-alps
+ski_circuit,"French Alps (Chamonix, Trois Vallees, Tignes, Val d'Isere, Avoriaz)",tier_10gb,CloudOn,10,30,6.49,5.84,2027-01-01,https://esimcompare.co/ski-esim?circuit=french-alps
+ski_circuit,"French Alps (Chamonix, Trois Vallees, Tignes, Val d'Isere, Avoriaz)",tier_20gb,Horizon eSIM,20,30,9.84,8.87,2027-01-01,https://esimcompare.co/ski-esim?circuit=french-alps
+ski_circuit,"French Alps (Chamonix, Trois Vallees, Tignes, Val d'Isere, Avoriaz)",tier_20gb,Simvito,20,30,6.36,6.36,2027-01-01,https://esimcompare.co/ski-esim?circuit=french-alps
+ski_circuit,"French Alps (Chamonix, Trois Vallees, Tignes, Val d'Isere, Avoriaz)",tier_50gb,Rewild,50,30,17.82,17.82,2027-01-01,https://esimcompare.co/ski-esim?circuit=french-alps
+ski_circuit,"French Alps (Chamonix, Trois Vallees, Tignes, Val d'Isere, Avoriaz)",tier_50gb,Simvito,50,15,14.45,14.45,2027-01-01,https://esimcompare.co/ski-esim?circuit=french-alps
+ski_circuit,"French Alps (Chamonix, Trois Vallees, Tignes, Val d'Isere, Avoriaz)",tier_unlimited,Simvito,-1,8,6.15,6.15,2027-01-01,https://esimcompare.co/ski-esim?circuit=french-alps
+ski_circuit,"French Alps (Chamonix, Trois Vallees, Tignes, Val d'Isere, Avoriaz)",tier_unlimited,RedteaGO,-1,10,7,6.65,2027-01-01,https://esimcompare.co/ski-esim?circuit=french-alps
+ski_circuit,"Austrian Alps (St. Anton, Ischgl, Kitzbuhel, Solden, Zillertal)",tier_10gb,Horizon eSIM,10,30,6.45,5.81,2027-01-01,https://esimcompare.co/ski-esim?circuit=austrian-alps
+ski_circuit,"Austrian Alps (St. Anton, Ischgl, Kitzbuhel, Solden, Zillertal)",tier_10gb,Simvito,10,30,4.13,4.13,2027-01-01,https://esimcompare.co/ski-esim?circuit=austrian-alps
+ski_circuit,"Austrian Alps (St. Anton, Ischgl, Kitzbuhel, Solden, Zillertal)",tier_20gb,Sim Local,20,30,12,9,2027-01-01,https://esimcompare.co/ski-esim?circuit=austrian-alps
+ski_circuit,"Austrian Alps (St. Anton, Ischgl, Kitzbuhel, Solden, Zillertal)",tier_20gb,CloudOn,20,30,6.99,6.29,2027-01-01,https://esimcompare.co/ski-esim?circuit=austrian-alps
+ski_circuit,"Austrian Alps (St. Anton, Ischgl, Kitzbuhel, Solden, Zillertal)",tier_50gb,Roamify,50,15,17.97,16.17,2027-01-01,https://esimcompare.co/ski-esim?circuit=austrian-alps
+ski_circuit,"Austrian Alps (St. Anton, Ischgl, Kitzbuhel, Solden, Zillertal)",tier_50gb,Roamless,50,30,28.95,18.95,2027-01-01,https://esimcompare.co/ski-esim?circuit=austrian-alps
+ski_circuit,"Austrian Alps (St. Anton, Ischgl, Kitzbuhel, Solden, Zillertal)",tier_unlimited,CloudOn,-1,10,6.99,6.29,2027-01-01,https://esimcompare.co/ski-esim?circuit=austrian-alps
+ski_circuit,"Austrian Alps (St. Anton, Ischgl, Kitzbuhel, Solden, Zillertal)",tier_unlimited,Simvito,-1,8,6.15,6.15,2027-01-01,https://esimcompare.co/ski-esim?circuit=austrian-alps
+ski_circuit,"Italian Dolomites & Aosta Valley (Cortina, Cervinia, Livigno, Madonna di Campiglio)",tier_10gb,Horizon eSIM,10,30,5.07,4.57,2027-01-01,https://esimcompare.co/ski-esim?circuit=italian-dolomites
+ski_circuit,"Italian Dolomites & Aosta Valley (Cortina, Cervinia, Livigno, Madonna di Campiglio)",tier_10gb,Corelinx,10,20,4.7,4.47,2027-01-01,https://esimcompare.co/ski-esim?circuit=italian-dolomites
+ski_circuit,"Italian Dolomites & Aosta Valley (Cortina, Cervinia, Livigno, Madonna di Campiglio)",tier_20gb,Horizon eSIM,20,30,9.84,8.87,2027-01-01,https://esimcompare.co/ski-esim?circuit=italian-dolomites
+ski_circuit,"Italian Dolomites & Aosta Valley (Cortina, Cervinia, Livigno, Madonna di Campiglio)",tier_20gb,Simvito,20,30,6.25,6.25,2027-01-01,https://esimcompare.co/ski-esim?circuit=italian-dolomites
+ski_circuit,"Italian Dolomites & Aosta Valley (Cortina, Cervinia, Livigno, Madonna di Campiglio)",tier_50gb,Rewild,50,30,17.82,17.82,2027-01-01,https://esimcompare.co/ski-esim?circuit=italian-dolomites
+ski_circuit,"Italian Dolomites & Aosta Valley (Cortina, Cervinia, Livigno, Madonna di Campiglio)",tier_50gb,Simvito,50,30,14.95,14.95,2027-01-01,https://esimcompare.co/ski-esim?circuit=italian-dolomites
+ski_circuit,"Italian Dolomites & Aosta Valley (Cortina, Cervinia, Livigno, Madonna di Campiglio)",tier_unlimited,Corelinx,-1,10,6.73,6.39,2027-01-01,https://esimcompare.co/ski-esim?circuit=italian-dolomites
+ski_circuit,"Italian Dolomites & Aosta Valley (Cortina, Cervinia, Livigno, Madonna di Campiglio)",tier_unlimited,Simvito,-1,8,6.15,6.15,2027-01-01,https://esimcompare.co/ski-esim?circuit=italian-dolomites
+ski_circuit,"Andorra Pyrenees (Grandvalira, Pas de la Casa, Soldeu, Pal Arinsal)",tier_10gb,Horizon eSIM,10,30,10.91,9.83,2027-01-01,https://esimcompare.co/ski-esim?circuit=andorra-pyrenees
+ski_circuit,"Andorra Pyrenees (Grandvalira, Pas de la Casa, Soldeu, Pal Arinsal)",tier_10gb,Simvito,10,15,7.6,7.6,2027-01-01,https://esimcompare.co/ski-esim?circuit=andorra-pyrenees
+ski_circuit,"Andorra Pyrenees (Grandvalira, Pas de la Casa, Soldeu, Pal Arinsal)",tier_20gb,Roamify,20,15,18.47,16.62,2027-01-01,https://esimcompare.co/ski-esim?circuit=andorra-pyrenees
+ski_circuit,"Andorra Pyrenees (Grandvalira, Pas de la Casa, Soldeu, Pal Arinsal)",tier_20gb,Simvito,20,30,13.99,13.99,2027-01-01,https://esimcompare.co/ski-esim?circuit=andorra-pyrenees
+ski_circuit,"Andorra Pyrenees (Grandvalira, Pas de la Casa, Soldeu, Pal Arinsal)",tier_50gb,Simvito,50,15,26.75,26.75,2027-01-01,https://esimcompare.co/ski-esim?circuit=andorra-pyrenees
+ski_circuit,"Andorra Pyrenees (Grandvalira, Pas de la Casa, Soldeu, Pal Arinsal)",tier_50gb,Telcomia,50,30,46,43.7,2027-01-01,https://esimcompare.co/ski-esim?circuit=andorra-pyrenees
+ski_circuit,"Andorra Pyrenees (Grandvalira, Pas de la Casa, Soldeu, Pal Arinsal)",tier_unlimited,Simvito,-1,8,11.2,11.2,2027-01-01,https://esimcompare.co/ski-esim?circuit=andorra-pyrenees
+ski_circuit,"Andorra Pyrenees (Grandvalira, Pas de la Casa, Soldeu, Pal Arinsal)",tier_unlimited,CloudOn,-1,10,25.49,22.94,2027-01-01,https://esimcompare.co/ski-esim?circuit=andorra-pyrenees
+ski_circuit,"Japan Powder Ski (Niseko, Hakuba, Furano, Nozawa Onsen)",tier_10gb,onesim,10,30,4.49,4.05,2027-01-01,https://esimcompare.co/ski-esim?circuit=japan-ski
+ski_circuit,"Japan Powder Ski (Niseko, Hakuba, Furano, Nozawa Onsen)",tier_10gb,Voyafi,10,30,7.12,6.41,2027-01-01,https://esimcompare.co/ski-esim?circuit=japan-ski
+ski_circuit,"Japan Powder Ski (Niseko, Hakuba, Furano, Nozawa Onsen)",tier_20gb,onesim,20,30,8.99,8.1,2027-01-01,https://esimcompare.co/ski-esim?circuit=japan-ski
+ski_circuit,"Japan Powder Ski (Niseko, Hakuba, Furano, Nozawa Onsen)",tier_20gb,CloudOn,20,30,11.49,10.34,2027-01-01,https://esimcompare.co/ski-esim?circuit=japan-ski
+ski_circuit,"Japan Powder Ski (Niseko, Hakuba, Furano, Nozawa Onsen)",tier_50gb,Rewild,50,30,20.08,20.08,2027-01-01,https://esimcompare.co/ski-esim?circuit=japan-ski
+ski_circuit,"Japan Powder Ski (Niseko, Hakuba, Furano, Nozawa Onsen)",tier_50gb,Tutu eSIM,50,30,24.09,21.95,2027-01-01,https://esimcompare.co/ski-esim?circuit=japan-ski
+ski_circuit,"Japan Powder Ski (Niseko, Hakuba, Furano, Nozawa Onsen)",tier_unlimited,Yoho Mobile,-1,10,4.11,4.11,2027-01-01,https://esimcompare.co/ski-esim?circuit=japan-ski
+ski_circuit,"Japan Powder Ski (Niseko, Hakuba, Furano, Nozawa Onsen)",tier_unlimited,Billion Connect,-1,8,8.42,6.32,2027-01-01,https://esimcompare.co/ski-esim?circuit=japan-ski
+ski_circuit,"Canada Rockies & Whistler (Whistler Blackcomb, Banff, Revelstoke)",tier_10gb,Horizon eSIM,10,30,16.08,14.48,2027-01-01,https://esimcompare.co/ski-esim?circuit=canada-ski
+ski_circuit,"Canada Rockies & Whistler (Whistler Blackcomb, Banff, Revelstoke)",tier_10gb,Simvito,10,30,11.4,11.4,2027-01-01,https://esimcompare.co/ski-esim?circuit=canada-ski
+ski_circuit,"Canada Rockies & Whistler (Whistler Blackcomb, Banff, Revelstoke)",tier_20gb,Rewild,20,30,18.55,18.55,2027-01-01,https://esimcompare.co/ski-esim?circuit=canada-ski
+ski_circuit,"Canada Rockies & Whistler (Whistler Blackcomb, Banff, Revelstoke)",tier_20gb,Telcomia,20,30,24,22.8,2027-01-01,https://esimcompare.co/ski-esim?circuit=canada-ski
+ski_circuit,"Canada Rockies & Whistler (Whistler Blackcomb, Banff, Revelstoke)",tier_50gb,Rewild,50,30,30.5,30.5,2027-01-01,https://esimcompare.co/ski-esim?circuit=canada-ski
+ski_circuit,"Canada Rockies & Whistler (Whistler Blackcomb, Banff, Revelstoke)",tier_50gb,Tutu eSIM,50,30,43.29,36.8,2027-01-01,https://esimcompare.co/ski-esim?circuit=canada-ski
+ski_circuit,"Canada Rockies & Whistler (Whistler Blackcomb, Banff, Revelstoke)",tier_unlimited,Yoho Mobile,-1,10,9.58,9.58,2027-01-01,https://esimcompare.co/ski-esim?circuit=canada-ski
+ski_circuit,"Canada Rockies & Whistler (Whistler Blackcomb, Banff, Revelstoke)",tier_unlimited,SongWiFi,-1,10,17.21,15.49,2027-01-01,https://esimcompare.co/ski-esim?circuit=canada-ski
+winter_sun,Thailand,recommended_5gb_7d,Horizon eSIM,5,30,4.06,3.66,2027-01-01,https://esimcompare.co/best-esim/th
+winter_sun,Thailand,recommended_10gb_10d,Horizon eSIM,10,30,7.92,7.14,2027-01-01,https://esimcompare.co/best-esim/th
+winter_sun,Thailand,recommended_20gb_14d,onesim,20,30,8.99,8.1,2027-01-01,https://esimcompare.co/best-esim/th
+winter_sun,Egypt,recommended_5gb_7d,Simbye,5,30,6.99,5.94,2027-01-01,https://esimcompare.co/best-esim/eg
+winter_sun,Egypt,recommended_10gb_10d,Simbye,10,30,11.99,10.19,2027-01-01,https://esimcompare.co/best-esim/eg
+winter_sun,Egypt,recommended_20gb_14d,Horizon eSIM,20,30,18.09,16.28,2027-01-01,https://esimcompare.co/best-esim/eg
+winter_sun,United Arab Emirates,recommended_5gb_7d,Horizon eSIM,5,30,8.04,7.25,2027-01-01,https://esimcompare.co/best-esim/ae
+winter_sun,United Arab Emirates,recommended_10gb_10d,onesim,10,30,9.49,8.55,2027-01-01,https://esimcompare.co/best-esim/ae
+winter_sun,United Arab Emirates,recommended_20gb_14d,onesim,20,30,17.99,16.2,2027-01-01,https://esimcompare.co/best-esim/ae
+winter_sun,Saudi Arabia,recommended_5gb_7d,Horizon eSIM,5,7,8.61,7.76,2027-01-01,https://esimcompare.co/best-esim/sa
+winter_sun,Saudi Arabia,recommended_10gb_10d,Horizon eSIM,10,60,19.65,17.7,2027-01-01,https://esimcompare.co/best-esim/sa
+winter_sun,Saudi Arabia,recommended_20gb_14d,Horizon eSIM,20,60,37.94,34.16,2027-01-01,https://esimcompare.co/best-esim/sa
+winter_sun,Morocco,recommended_5gb_7d,Horizon eSIM,5,30,6.6,5.95,2027-01-01,https://esimcompare.co/best-esim/ma
+winter_sun,Morocco,recommended_10gb_10d,Horizon eSIM,10,30,12.04,10.84,2027-01-01,https://esimcompare.co/best-esim/ma
+winter_sun,Morocco,recommended_20gb_14d,Horizon eSIM,20,60,28.05,25.25,2027-01-01,https://esimcompare.co/best-esim/ma
+winter_sun,Kenya,recommended_5gb_7d,Simbye,5,30,16.99,14.44,2027-01-01,https://esimcompare.co/best-esim/ke
+winter_sun,Kenya,recommended_10gb_10d,Horizon eSIM,10,60,34.72,31.26,2027-01-01,https://esimcompare.co/best-esim/ke
+winter_sun,Kenya,recommended_20gb_14d,Rewild,20,30,31.89,31.89,2027-01-01,https://esimcompare.co/best-esim/ke
+winter_sun,Mexico,recommended_5gb_7d,Simbye,5,30,10.99,9.34,2027-01-01,https://esimcompare.co/best-esim/mx
+winter_sun,Mexico,recommended_10gb_10d,Sim Local,10,30,18.75,14.06,2027-01-01,https://esimcompare.co/best-esim/mx
+winter_sun,Mexico,recommended_20gb_14d,Sim Local,20,30,29.75,22.31,2027-01-01,https://esimcompare.co/best-esim/mx
+winter_sun,Spain,recommended_5gb_7d,Horizon eSIM,5,30,2.85,2.58,2027-01-01,https://esimcompare.co/best-esim/es
+winter_sun,Spain,recommended_10gb_10d,Horizon eSIM,10,30,5.47,4.93,2027-01-01,https://esimcompare.co/best-esim/es
+winter_sun,Spain,recommended_20gb_14d,Horizon eSIM,20,30,10.76,9.69,2027-01-01,https://esimcompare.co/best-esim/es
+winter_sun,Australia,recommended_5gb_7d,Horizon eSIM,5,30,4.23,3.82,2027-01-01,https://esimcompare.co/best-esim/au
+winter_sun,Australia,recommended_10gb_10d,Horizon eSIM,10,30,8.27,7.45,2027-01-01,https://esimcompare.co/best-esim/au
+winter_sun,Australia,recommended_20gb_14d,Maya Mobile,20,15,12.49,11.24,2027-01-01,https://esimcompare.co/best-esim/au
+winter_sun,Brazil,recommended_5gb_7d,Horizon eSIM,5,30,9.59,8.64,2027-01-01,https://esimcompare.co/best-esim/br
+winter_sun,Brazil,recommended_10gb_10d,Horizon eSIM,10,60,17.58,15.84,2027-01-01,https://esimcompare.co/best-esim/br
+winter_sun,Brazil,recommended_20gb_14d,Sim Local,20,30,26.25,19.69,2027-01-01,https://esimcompare.co/best-esim/br
+winter_sun,Argentina,recommended_5gb_7d,Horizon eSIM,5,30,9.76,8.8,2027-01-01,https://esimcompare.co/best-esim/ar
+winter_sun,Argentina,recommended_10gb_10d,Horizon eSIM,10,60,21.38,19.25,2027-01-01,https://esimcompare.co/best-esim/ar
+winter_sun,Argentina,recommended_20gb_14d,Rewild,20,30,24.17,24.17,2027-01-01,https://esimcompare.co/best-esim/ar
+winter_sun,New Zealand,recommended_5gb_7d,Simbye,5,30,6.99,5.94,2027-01-01,https://esimcompare.co/best-esim/nz
+winter_sun,New Zealand,recommended_10gb_10d,Horizon eSIM,10,30,8.11,7.3,2027-01-01,https://esimcompare.co/best-esim/nz
+winter_sun,New Zealand,recommended_20gb_14d,Horizon eSIM,20,60,17.7,15.94,2027-01-01,https://esimcompare.co/best-esim/nz
+winter_sun,Oman,recommended_5gb_7d,Horizon eSIM,5,30,7.85,7.07,2027-01-01,https://esimcompare.co/best-esim/om
+winter_sun,Oman,recommended_10gb_10d,Horizon eSIM,10,60,17.12,15.42,2027-01-01,https://esimcompare.co/best-esim/om
+winter_sun,Oman,recommended_20gb_14d,Horizon eSIM,20,60,33.91,30.53,2027-01-01,https://esimcompare.co/best-esim/om
+winter_sun,Dominican Republic,recommended_5gb_7d,Sim Local,5,30,11.5,8.63,2027-01-01,https://esimcompare.co/best-esim/do
+winter_sun,Dominican Republic,recommended_10gb_10d,Sim Local,10,30,16.5,12.38,2027-01-01,https://esimcompare.co/best-esim/do
+winter_sun,Dominican Republic,recommended_20gb_14d,Maya Mobile,20,15,26.79,24.11,2027-01-01,https://esimcompare.co/best-esim/do
+winter_sun,Maldives,recommended_5gb_7d,CloudOn,5,30,27.99,25.19,2027-01-01,https://esimcompare.co/best-esim/mv
+winter_sun,Maldives,recommended_10gb_10d,Airalo,20,30,40,37,2027-01-01,https://esimcompare.co/best-esim/mv
+winter_sun,Maldives,recommended_20gb_14d,Airalo,20,30,40,37,2027-01-01,https://esimcompare.co/best-esim/mv
+winter_sun,Colombia,recommended_5gb_7d,Sim Local,5,30,13,9.75,2027-01-01,https://esimcompare.co/best-esim/co
+winter_sun,Colombia,recommended_10gb_10d,Sim Local,18,30,26.25,19.69,2027-01-01,https://esimcompare.co/best-esim/co
+winter_sun,Colombia,recommended_20gb_14d,Rewild,20,30,24.17,24.17,2027-01-01,https://esimcompare.co/best-esim/co
+winter_sun,Costa Rica,recommended_5gb_7d,Horizon eSIM,5,30,10.21,9.2,2027-01-01,https://esimcompare.co/best-esim/cr
+winter_sun,Costa Rica,recommended_10gb_10d,Sim Local,18,30,26.25,19.69,2027-01-01,https://esimcompare.co/best-esim/cr
+winter_sun,Costa Rica,recommended_20gb_14d,Nomad eSIM,20,30,26,22.1,2027-01-01,https://esimcompare.co/best-esim/cr
+winter_sun,Jamaica,recommended_5gb_7d,onesim,5,30,9.99,9,2027-01-01,https://esimcompare.co/best-esim/jm
+winter_sun,Jamaica,recommended_10gb_10d,Sim Local,10,30,26.25,19.69,2027-01-01,https://esimcompare.co/best-esim/jm
+winter_sun,Jamaica,recommended_20gb_14d,Sim Local,20,30,46.25,34.69,2027-01-01,https://esimcompare.co/best-esim/jm
+winter_sun,Tanzania,recommended_5gb_7d,CloudOn,5,30,10.49,9.44,2027-01-01,https://esimcompare.co/best-esim/tz
+winter_sun,Tanzania,recommended_10gb_10d,Sim Local,10,31,32.75,24.56,2027-01-01,https://esimcompare.co/best-esim/tz
+winter_sun,Tanzania,recommended_20gb_14d,Rewild,20,30,31.14,31.14,2027-01-01,https://esimcompare.co/best-esim/tz
+winter_sun,Puerto Rico,recommended_5gb_7d,CloudOn,5,30,4.99,4.49,2027-01-01,https://esimcompare.co/best-esim/pr
+winter_sun,Puerto Rico,recommended_10gb_10d,CloudOn,10,30,8.99,8.09,2027-01-01,https://esimcompare.co/best-esim/pr
+winter_sun,Puerto Rico,recommended_20gb_14d,CloudOn,20,30,15.99,14.39,2027-01-01,https://esimcompare.co/best-esim/pr
+winter_sun,Seychelles,recommended_5gb_7d,onesim,5,30,13.99,12.6,2027-01-01,https://esimcompare.co/best-esim/sc
+winter_sun,Seychelles,recommended_10gb_10d,CloudOn,10,30,20.99,18.89,2027-01-01,https://esimcompare.co/best-esim/sc
+winter_sun,Seychelles,recommended_20gb_14d,Rewild,20,30,34.33,34.33,2027-01-01,https://esimcompare.co/best-esim/sc
+winter_sun,Curacao,recommended_5gb_7d,onesim,5,30,9.99,9,2027-01-01,https://esimcompare.co/best-esim/cw
+winter_sun,Curacao,recommended_10gb_10d,onesim,10,30,19.99,18,2027-01-01,https://esimcompare.co/best-esim/cw
+winter_sun,Curacao,recommended_20gb_14d,SimFuse,20,30,41.59,37.43,2027-01-01,https://esimcompare.co/best-esim/cw
+winter_sun,Aruba,recommended_5gb_7d,Horizon eSIM,10,7,20,18.01,2027-01-01,https://esimcompare.co/best-esim/aw
+winter_sun,Aruba,recommended_10gb_10d,Horizon eSIM,10,30,26.44,23.81,2027-01-01,https://esimcompare.co/best-esim/aw
+winter_sun,Aruba,recommended_20gb_14d,Sim Local,20,30,73.25,54.94,2027-01-01,https://esimcompare.co/best-esim/aw
+winter_sun,Barbados,recommended_5gb_7d,onesim,5,30,12.49,11.25,2027-01-01,https://esimcompare.co/best-esim/bb
+winter_sun,Barbados,recommended_10gb_10d,Maya Mobile,10,15,24.29,21.86,2027-01-01,https://esimcompare.co/best-esim/bb
+winter_sun,Barbados,recommended_20gb_14d,Maya Mobile,20,15,33.79,30.41,2027-01-01,https://esimcompare.co/best-esim/bb
+winter_sun,Indonesia,recommended_5gb_7d,Horizon eSIM,5,30,3.78,3.42,2027-01-01,https://esimcompare.co/best-esim/id
+winter_sun,Indonesia,recommended_10gb_10d,Horizon eSIM,10,30,7.37,6.64,2027-01-01,https://esimcompare.co/best-esim/id
+winter_sun,Indonesia,recommended_20gb_14d,onesim,20,30,7.99,7.2,2027-01-01,https://esimcompare.co/best-esim/id
+winter_sun,Sri Lanka,recommended_5gb_7d,Simbye,5,30,7.99,6.79,2027-01-01,https://esimcompare.co/best-esim/lk
+winter_sun,Sri Lanka,recommended_10gb_10d,Horizon eSIM,10,30,10.44,9.41,2027-01-01,https://esimcompare.co/best-esim/lk
+winter_sun,Sri Lanka,recommended_20gb_14d,Horizon eSIM,20,60,22.76,20.49,2027-01-01,https://esimcompare.co/best-esim/lk
+winter_sun,South Africa,recommended_5gb_7d,Horizon eSIM,5,30,7.95,7.15,2027-01-01,https://esimcompare.co/best-esim/za
+winter_sun,South Africa,recommended_10gb_10d,Horizon eSIM,10,60,15.69,14.12,2027-01-01,https://esimcompare.co/best-esim/za
+winter_sun,South Africa,recommended_20gb_14d,Horizon eSIM,20,60,30.52,27.47,2027-01-01,https://esimcompare.co/best-esim/za
+winter_sun,Tunisia,recommended_5gb_7d,Simbye,5,30,6.99,5.94,2027-01-01,https://esimcompare.co/best-esim/tn
+winter_sun,Tunisia,recommended_10gb_10d,Horizon eSIM,10,60,12.64,11.39,2027-01-01,https://esimcompare.co/best-esim/tn
+winter_sun,Tunisia,recommended_20gb_14d,CloudOn,20,30,9.99,8.99,2027-01-01,https://esimcompare.co/best-esim/tn
+winter_sun,Qatar,recommended_5gb_7d,Horizon eSIM,5,30,7.75,6.98,2027-01-01,https://esimcompare.co/best-esim/qa
+winter_sun,Qatar,recommended_10gb_10d,Horizon eSIM,10,60,15,13.5,2027-01-01,https://esimcompare.co/best-esim/qa
+winter_sun,Qatar,recommended_20gb_14d,Horizon eSIM,20,60,28.97,26.08,2027-01-01,https://esimcompare.co/best-esim/qa
