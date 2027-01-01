@@ -21,7 +21,7 @@ Many European carrier plans and budget EU regional eSIMs exclude **Switzerland**
 - **Switzerland (WEF Davos, verified hotspot):** 10 GB Roamify **$4.47** (15d) / Horizon eSIM **$5.08** (30d); 20 GB Roamify **$7.62** (15d) / Horizon eSIM **$9.96** (30d); 7d Unlimited Roamify **$8.97**
 - **Alps Cross-Border (Switzerland + France + Austria + Italy on one eSIM):** 10 GB Horizon eSIM **$7.53** (120 days, 46 countries), 20 GB Roamify **$7.62** (15 days), 50 GB Roamify **$16.17** (15 days), 8d Unlimited (3 GB/day) Billion Connect **$9.91**
 
-Live Alps and ski corridor picker: [esimcompare.co/esim-for-skiing](https://esimcompare.co/esim-for-skiing)
+Live Alps and ski corridor picker: [esimcompare.co/esim-for-skiing](https://esimcompare.co/ski-esim)
 
 ## 3. ICE & MWC Barcelona, Multi-Show Executive & APAC Corridors
 
