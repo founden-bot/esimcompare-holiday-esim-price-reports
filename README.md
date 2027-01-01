@@ -1,5 +1,13 @@
 # eSIMCompare Holiday & New Year Travel eSIM Price Reports (Dec 2026 - Jan 2027)
 
+## Latest Verified Release: 1 January 2027 (Q1 Business, CES 2027, Alps Ski & Winter Sun)
+
+- **Q1 2027 CES Las Vegas, Davos, MWC Barcelona, Alps Ski & Winter-Sun Benchmark (Verified 1 Jan 2027):** [`q1-2027-jan1-business-ces-winter-benchmark.md`](./q1-2027-jan1-business-ces-winter-benchmark.md)
+- **Permanent Zenodo Archive (CSV + JSON, 275 rows):** [DOI 10.5281/zenodo.25827815](https://zenodo.org/records/25827815)
+- **Kaggle Dataset (Version 10):** [esimcompare/travel-esim-price-index](https://www.kaggle.com/datasets/esimcompare/travel-esim-price-index)
+- **Live Q1 JSON API & Conference Picker:** [`https://esimcompare.co/api/v1/q1-2027-travel`](https://esimcompare.co/api/v1/q1-2027-travel) · [`https://esimcompare.co/esim-for-conferences`](https://esimcompare.co/esim-for-conferences) · [`https://esimcompare.co/ski-esim`](https://esimcompare.co/ski-esim)
+
+
 ## New Year and CES 2027
 
 [Compare 10 GB and 20 GB across 16 destinations](2026-12-29-new-year-10gb-vs-20gb.md) · [Download the data](2026-12-29-new-year-10gb-vs-20gb.csv)
