@@ -1,0 +1,10 @@
+site_name: eSIMCompare Travel eSIM Price Benchmarks & AI API Docs
+site_url: https://esimcompare.co
+site_description: Live checkout-verified USD travel eSIM price benchmarks for CES 2027 Las Vegas, January 2027 winter-sun corridors, and open MCP/A2A/CC BY 4.0 data feeds.
+theme:
+  name: material
+nav:
+  - Overview: index.md
+  - CES 2027 Las Vegas (US 5G): ces-2027-las-vegas.md
+  - January 2027 Winter-Sun Corridors: january-winter-sun.md
+  - Open API, MCP & A2A Discovery: api-and-mcp.md
