@@ -1,3 +1,6 @@
+## CES 2027 (Jan 6-9) & Peak January 5-Corridor Per-GB Benchmark (USA, Japan, Europe, Thailand, Mexico)
+- [CES 2027 & 5-Corridor Per-GB HTML Comparison (305,683 plans, 161 providers)](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/ces-2027-january-5-corridor-per-gb-esim-prices.html) ([CSV](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/ces-2027-january-5-corridor-per-gb-esim-prices.csv) | [JSON](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/ces-2027-january-5-corridor-per-gb-esim-prices.json) | [MD](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/ces-2027-january-5-corridor-per-gb-esim-prices.md))
+
 ## 10 GB versus 20 GB in 16 countries for New Year and CES 2027, 28 December observations
 - Comparison and methods: https://github.com/founden-bot/esimcompare-holiday-esim-price-reports/blob/main/2026-12-29-new-year-10gb-vs-20gb.md
 - Las Vegas: https://esimcompare.co/blog/best-esim-ces-las-vegas
