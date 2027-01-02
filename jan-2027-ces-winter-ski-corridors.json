@@ -1,0 +1,1645 @@
+{
+  "title": "January 2, 2027 High-ARPU Travel eSIM Corridor Benchmark (CES Las Vegas, Winter Ski Japan/Alps/Canada, Europe & North America)",
+  "snapshotDate": "2027-01-02",
+  "source": "https://esimcompare.co",
+  "methodology": "https://esimcompare.co/methodology",
+  "license": "CC BY 4.0",
+  "catalogStats": {
+    "totalPlans": 296755,
+    "totalProviders": 159,
+    "totalDestinations": 228,
+    "payingPartnersTracked": 147,
+    "newlyVerifiedJan2Providers": {
+      "lempartFlex": {
+        "plans": 3034,
+        "note": "210 countries + 8 regions, VAT/sales tax included, daily cap and post-cap speed verified, no voucher codes"
+      },
+      "finchRoam": {
+        "plans": 34,
+        "note": "22 countries + Europe/Global, verified code ESIMCOMPARE10 (10% off)"
+      }
+    }
+  },
+  "corridors": [
+    {
+      "id": "ces-2027-us",
+      "destSlug": "us",
+      "label": "CES 2027 Las Vegas (United States, Jan 6-9)",
+      "roamingBaseline": "UK/EU/JP/KR/CA carrier roaming: $70-$112 for 7 days (AT&T/Verizon/Vodafone/EE/SKT/SoftBank/Rogers)",
+      "esimcompareUrl": "https://esimcompare.co/esim-for-conferences",
+      "destUrl": "https://esimcompare.co/best-esim/us",
+      "buckets": {
+        "10gb": {
+          "label": "10 GB Fixed (7-30 days)",
+          "plans": [
+            {
+              "provider": "onesim",
+              "providerSlug": "onesim",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 4.99,
+              "effectiveUsd": 4.5,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/onesim"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "10 GB",
+              "validityDays": 15,
+              "listUsd": 4.81,
+              "effectiveUsd": 4.81,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "10 GB",
+              "validityDays": 15,
+              "listUsd": 7.2,
+              "effectiveUsd": 5.4,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "StayOn",
+              "providerSlug": "stayon",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 5.71,
+              "effectiveUsd": 5.42,
+              "discountNote": "ESIMCOMPARE (5% off)",
+              "throttledAfter": "",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/stayon"
+            },
+            {
+              "provider": "Corelinx",
+              "providerSlug": "corelinx",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 6.29,
+              "effectiveUsd": 5.98,
+              "discountNote": "YUMAHEYM98 (5% off)",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/corelinx"
+            }
+          ]
+        },
+        "20gb": {
+          "label": "20 GB Fixed (15-30 days)",
+          "plans": [
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 8.12,
+              "effectiveUsd": 8.12,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "onesim",
+              "providerSlug": "onesim",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 9.49,
+              "effectiveUsd": 8.55,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/onesim"
+            },
+            {
+              "provider": "Seyyah Mobile",
+              "providerSlug": "seyyah",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 9.79,
+              "effectiveUsd": 8.81,
+              "discountNote": "ESIMCOMPARE10 (10% off, through 2027-12-31)",
+              "throttledAfter": "",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/seyyah"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 11.44,
+              "effectiveUsd": 10.3,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            },
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 14,
+              "effectiveUsd": 10.5,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            }
+          ]
+        },
+        "unlim7": {
+          "label": "Unlimited 7-10 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 7.09,
+              "effectiveUsd": 5.32,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "2 GB/day at full speed, then 384 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 8.74,
+              "effectiveUsd": 8.74,
+              "discountNote": "",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "3 GB/day",
+              "validityDays": 7,
+              "listUsd": 9.78,
+              "effectiveUsd": 8.8,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            },
+            {
+              "provider": "eSIMX",
+              "providerSlug": "esimx",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 8.9,
+              "effectiveUsd": 8.9,
+              "discountNote": "",
+              "throttledAfter": "2 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/esimx"
+            },
+            {
+              "provider": "shibaSIM",
+              "providerSlug": "shibasim",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 9.79,
+              "effectiveUsd": 9.3,
+              "discountNote": "ESIMCOMPARE5 (5% off)",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/shibasim"
+            }
+          ]
+        },
+        "unlim14": {
+          "label": "Unlimited 14-15 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "Unlimited",
+              "validityDays": 14,
+              "listUsd": 13.94,
+              "effectiveUsd": 10.46,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "2 GB/day at full speed, then 384 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 17.02,
+              "effectiveUsd": 17.02,
+              "discountNote": "",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "esimbloom",
+              "providerSlug": "esimbloom",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 18.99,
+              "effectiveUsd": 17.09,
+              "discountNote": "ESIMCOMPARE (10% off (at most $10), through 2027-03-31)",
+              "throttledAfter": "1 GB/day at full speed, then slower speed until the next day",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/esimbloom"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "3 GB/day",
+              "validityDays": 15,
+              "listUsd": 20.24,
+              "effectiveUsd": 18.22,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            },
+            {
+              "provider": "eSIMX",
+              "providerSlug": "esimx",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 18.3,
+              "effectiveUsd": 18.3,
+              "discountNote": "",
+              "throttledAfter": "2 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/esimx"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "japan-winter-ski",
+      "destSlug": "jp",
+      "label": "Japan Winter Ski & January Travel (Niseko, Hakuba, Tokyo)",
+      "roamingBaseline": "US/EU/AU carrier roaming: $70-$168 for 7-14 days",
+      "esimcompareUrl": "https://esimcompare.co/ski-esim",
+      "destUrl": "https://esimcompare.co/best-esim/jp",
+      "buckets": {
+        "10gb": {
+          "label": "10 GB Fixed (7-30 days)",
+          "plans": [
+            {
+              "provider": "onesim",
+              "providerSlug": "onesim",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 4.49,
+              "effectiveUsd": 4.05,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/onesim"
+            },
+            {
+              "provider": "StayOn",
+              "providerSlug": "stayon",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 5.2,
+              "effectiveUsd": 4.94,
+              "discountNote": "ESIMCOMPARE (5% off)",
+              "throttledAfter": "",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/stayon"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 5.08,
+              "effectiveUsd": 5.08,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Corelinx",
+              "providerSlug": "corelinx",
+              "dataAmount": "10 GB",
+              "validityDays": 10,
+              "listUsd": 5.77,
+              "effectiveUsd": 5.48,
+              "discountNote": "YUMAHEYM98 (5% off)",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/corelinx"
+            },
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "10 GB",
+              "validityDays": 15,
+              "listUsd": 7.5,
+              "effectiveUsd": 5.63,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            }
+          ]
+        },
+        "20gb": {
+          "label": "20 GB Fixed (15-30 days)",
+          "plans": [
+            {
+              "provider": "onesim",
+              "providerSlug": "onesim",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 8.99,
+              "effectiveUsd": 8.1,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/onesim"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 8.9,
+              "effectiveUsd": 8.9,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 10.12,
+              "effectiveUsd": 9.11,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            },
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 12.5,
+              "effectiveUsd": 9.38,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "shibaSIM",
+              "providerSlug": "shibasim",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 10.69,
+              "effectiveUsd": 10.16,
+              "discountNote": "ESIMCOMPARE5 (5% off)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/shibasim"
+            }
+          ]
+        },
+        "unlim7": {
+          "label": "Unlimited 7-10 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 7.48,
+              "effectiveUsd": 5.61,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "2 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "Corelinx",
+              "providerSlug": "corelinx",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 7.07,
+              "effectiveUsd": 6.72,
+              "discountNote": "YUMAHEYM98 (5% off)",
+              "throttledAfter": "2 GB/day at full speed, then 128 kbps",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/corelinx"
+            },
+            {
+              "provider": "shibaSIM",
+              "providerSlug": "shibasim",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 7.19,
+              "effectiveUsd": 6.83,
+              "discountNote": "ESIMCOMPARE5 (5% off)",
+              "throttledAfter": "3 GB/day at full speed, then 200 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/shibasim"
+            },
+            {
+              "provider": "eSIM Army",
+              "providerSlug": "esimarmy",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 7.99,
+              "effectiveUsd": 7.99,
+              "discountNote": "",
+              "throttledAfter": "3 GB/day at full speed, then 200 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/esimarmy"
+            },
+            {
+              "provider": "eSIMX",
+              "providerSlug": "esimx",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 8.1,
+              "effectiveUsd": 8.1,
+              "discountNote": "",
+              "throttledAfter": "2 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/esimx"
+            }
+          ]
+        },
+        "unlim14": {
+          "label": "Unlimited 14-15 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "Unlimited",
+              "validityDays": 14,
+              "listUsd": 14.05,
+              "effectiveUsd": 10.54,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "2 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "Corelinx",
+              "providerSlug": "corelinx",
+              "dataAmount": "Unlimited",
+              "validityDays": 14,
+              "listUsd": 13.31,
+              "effectiveUsd": 12.64,
+              "discountNote": "YUMAHEYM98 (5% off)",
+              "throttledAfter": "2 GB/day at full speed, then 128 kbps",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/corelinx"
+            },
+            {
+              "provider": "Roamtell",
+              "providerSlug": "roamtell",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 12.9,
+              "effectiveUsd": 12.9,
+              "discountNote": "",
+              "throttledAfter": "1 GB/day at full speed, then 200 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/roamtell"
+            },
+            {
+              "provider": "shibaSIM",
+              "providerSlug": "shibasim",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 14.39,
+              "effectiveUsd": 13.67,
+              "discountNote": "ESIMCOMPARE5 (5% off)",
+              "throttledAfter": "3 GB/day at full speed, then 200 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/shibasim"
+            },
+            {
+              "provider": "eSIM Army",
+              "providerSlug": "esimarmy",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 15.49,
+              "effectiveUsd": 15.49,
+              "discountNote": "",
+              "throttledAfter": "3 GB/day at full speed, then 200 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/esimarmy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "europe-alps-ski",
+      "destSlug": "europe",
+      "label": "European Alps Ski Multi-Country (France, Switzerland, Austria, Italy)",
+      "roamingBaseline": "US/UK/non-EU roaming + Swiss non-EU roaming surcharges: $70-$140 for 7-14 days",
+      "esimcompareUrl": "https://esimcompare.co/regional-esim",
+      "destUrl": "https://esimcompare.co/best-esim/europe",
+      "buckets": {
+        "10gb": {
+          "label": "10 GB Fixed (7-30 days)",
+          "plans": [
+            {
+              "provider": "Roamify",
+              "providerSlug": "roamify",
+              "dataAmount": "10 GB",
+              "validityDays": 15,
+              "listUsd": 4.97,
+              "effectiveUsd": 4.47,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/roamify"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 4.66,
+              "effectiveUsd": 4.66,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "4S eSIM",
+              "providerSlug": "4sesim",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 5.13,
+              "effectiveUsd": 5.13,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/4sesim"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 5.82,
+              "effectiveUsd": 5.24,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            },
+            {
+              "provider": "TripoSIM",
+              "providerSlug": "triposim",
+              "dataAmount": "10 GB",
+              "validityDays": 10,
+              "listUsd": 5.7,
+              "effectiveUsd": 5.7,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/triposim"
+            }
+          ]
+        },
+        "20gb": {
+          "label": "20 GB Fixed (15-30 days)",
+          "plans": [
+            {
+              "provider": "Roamify",
+              "providerSlug": "roamify",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 8.47,
+              "effectiveUsd": 7.62,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/roamify"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 8.54,
+              "effectiveUsd": 7.69,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 7.73,
+              "effectiveUsd": 7.73,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "4S eSIM",
+              "providerSlug": "4sesim",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 9.6,
+              "effectiveUsd": 9.6,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/4sesim"
+            },
+            {
+              "provider": "Seyyah Mobile",
+              "providerSlug": "seyyah",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 10.69,
+              "effectiveUsd": 9.62,
+              "discountNote": "ESIMCOMPARE10 (10% off, through 2027-12-31)",
+              "throttledAfter": "",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/seyyah"
+            }
+          ]
+        },
+        "unlim7": {
+          "label": "Unlimited 7-10 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 7.15,
+              "effectiveUsd": 7.15,
+              "discountNote": "",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Yatelo",
+              "providerSlug": "yatelo",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 7.94,
+              "effectiveUsd": 7.15,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "2 GB/day at full speed, then 512 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/yatelo"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "3 GB/day",
+              "validityDays": 7,
+              "listUsd": 8.26,
+              "effectiveUsd": 7.43,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            },
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 11.71,
+              "effectiveUsd": 8.78,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "Roamify",
+              "providerSlug": "roamify",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 9.97,
+              "effectiveUsd": 8.97,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "1 GB/day at full speed, then 5 Mbps",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/roamify"
+            }
+          ]
+        },
+        "unlim14": {
+          "label": "Unlimited 14-15 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "Unlimited",
+              "validityDays": 14,
+              "listUsd": 11.47,
+              "effectiveUsd": 11.47,
+              "discountNote": "",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "3 GB/day",
+              "validityDays": 15,
+              "listUsd": 15.63,
+              "effectiveUsd": 14.07,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            },
+            {
+              "provider": "Yatelo",
+              "providerSlug": "yatelo",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 16.42,
+              "effectiveUsd": 14.78,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "2 GB/day at full speed, then 512 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/yatelo"
+            },
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "Unlimited",
+              "validityDays": 14,
+              "listUsd": 22.64,
+              "effectiveUsd": 16.98,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "Roamify",
+              "providerSlug": "roamify",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 20.97,
+              "effectiveUsd": 18.87,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "1 GB/day at full speed, then 5 Mbps",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/roamify"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "switzerland-ski",
+      "destSlug": "ch",
+      "label": "Switzerland Standalone (Non-EU Alps Ski Roaming Trap)",
+      "roamingBaseline": "EU & UK carriers frequently exclude Switzerland from EU Roam Like at Home ($5-$12/day or $10+/MB)",
+      "esimcompareUrl": "https://esimcompare.co/winter-esim/ski-trips",
+      "destUrl": "https://esimcompare.co/best-esim/ch",
+      "buckets": {
+        "10gb": {
+          "label": "10 GB Fixed (7-30 days)",
+          "plans": [
+            {
+              "provider": "Corelinx",
+              "providerSlug": "corelinx",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 4.16,
+              "effectiveUsd": 3.95,
+              "discountNote": "YUMAHEYM98 (5% off)",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/corelinx"
+            },
+            {
+              "provider": "Voyafi",
+              "providerSlug": "voyafi",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 4.39,
+              "effectiveUsd": 3.95,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/voyafi"
+            },
+            {
+              "provider": "Seyyah Mobile",
+              "providerSlug": "seyyah",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 4.49,
+              "effectiveUsd": 4.04,
+              "discountNote": "ESIMCOMPARE10 (10% off, through 2027-12-31)",
+              "throttledAfter": "",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/seyyah"
+            },
+            {
+              "provider": "Yatelo",
+              "providerSlug": "yatelo",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 4.49,
+              "effectiveUsd": 4.05,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/yatelo"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 4.2,
+              "effectiveUsd": 4.2,
+              "discountNote": "",
+              "throttledAfter": "10 GB at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            }
+          ]
+        },
+        "20gb": {
+          "label": "20 GB Fixed (15-30 days)",
+          "plans": [
+            {
+              "provider": "Seyyah Mobile",
+              "providerSlug": "seyyah",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 7.29,
+              "effectiveUsd": 6.56,
+              "discountNote": "ESIMCOMPARE10 (10% off, through 2027-12-31)",
+              "throttledAfter": "",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/seyyah"
+            },
+            {
+              "provider": "Voyafi",
+              "providerSlug": "voyafi",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 7.66,
+              "effectiveUsd": 6.89,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/voyafi"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 7.25,
+              "effectiveUsd": 7.25,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Roamify",
+              "providerSlug": "roamify",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 8.47,
+              "effectiveUsd": 7.62,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/roamify"
+            },
+            {
+              "provider": "Corelinx",
+              "providerSlug": "corelinx",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 8.49,
+              "effectiveUsd": 8.07,
+              "discountNote": "YUMAHEYM98 (5% off)",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/corelinx"
+            }
+          ]
+        },
+        "unlim7": {
+          "label": "Unlimited 7-10 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "Corelinx",
+              "providerSlug": "corelinx",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 4.83,
+              "effectiveUsd": 4.59,
+              "discountNote": "YUMAHEYM98 (5% off)",
+              "throttledAfter": "1 GB/day at full speed, then 512 kbps",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/corelinx"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 5.6,
+              "effectiveUsd": 5.6,
+              "discountNote": "",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Seyyah Mobile",
+              "providerSlug": "seyyah",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 6.49,
+              "effectiveUsd": 5.84,
+              "discountNote": "ESIMCOMPARE10 (10% off, through 2027-12-31)",
+              "throttledAfter": "2 GB/day at full speed, then 512 kbps",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/seyyah"
+            },
+            {
+              "provider": "eSIMX",
+              "providerSlug": "esimx",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 6.1,
+              "effectiveUsd": 6.1,
+              "discountNote": "",
+              "throttledAfter": "2 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/esimx"
+            },
+            {
+              "provider": "CloudOn",
+              "providerSlug": "cloudon",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 7.49,
+              "effectiveUsd": 6.74,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "3 GB/day at full speed, then 1 Mbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/cloudon"
+            }
+          ]
+        },
+        "unlim14": {
+          "label": "Unlimited 14-15 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 9.9,
+              "effectiveUsd": 9.9,
+              "discountNote": "",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Seyyah Mobile",
+              "providerSlug": "seyyah",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 11.99,
+              "effectiveUsd": 10.79,
+              "discountNote": "ESIMCOMPARE10 (10% off, through 2027-12-31)",
+              "throttledAfter": "2 GB/day at full speed, then 512 kbps",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/seyyah"
+            },
+            {
+              "provider": "TripoSIM",
+              "providerSlug": "triposim",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 10.98,
+              "effectiveUsd": 10.98,
+              "discountNote": "",
+              "throttledAfter": "2 GB/day at full speed, then 512 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/triposim"
+            },
+            {
+              "provider": "Corelinx",
+              "providerSlug": "corelinx",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 12,
+              "effectiveUsd": 11.4,
+              "discountNote": "YUMAHEYM98 (5% off)",
+              "throttledAfter": "2 GB/day at full speed, then 512 kbps",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/corelinx"
+            },
+            {
+              "provider": "eSIMX",
+              "providerSlug": "esimx",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 12.6,
+              "effectiveUsd": 12.6,
+              "discountNote": "",
+              "throttledAfter": "2 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/esimx"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "canada-ski",
+      "destSlug": "ca",
+      "label": "Canada Winter Ski (Whistler, Banff, Revelstoke)",
+      "roamingBaseline": "EU/UK/AU/JP carrier roaming: $70-$120 for 7-14 days",
+      "esimcompareUrl": "https://esimcompare.co/winter-esim/ski-trips",
+      "destUrl": "https://esimcompare.co/best-esim/ca",
+      "buckets": {
+        "10gb": {
+          "label": "10 GB Fixed (7-30 days)",
+          "plans": [
+            {
+              "provider": "shibaSIM",
+              "providerSlug": "shibasim",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 11.29,
+              "effectiveUsd": 10.73,
+              "discountNote": "ESIMCOMPARE5 (5% off)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/shibasim"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 11.4,
+              "effectiveUsd": 11.4,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 12.72,
+              "effectiveUsd": 11.45,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            },
+            {
+              "provider": "Roam2Go",
+              "providerSlug": "roam2go",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 13.72,
+              "effectiveUsd": 12.35,
+              "discountNote": "ESIMCOMPARECO (10% off)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/roam2go"
+            },
+            {
+              "provider": "Ubigi",
+              "providerSlug": "ubigi",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 15,
+              "effectiveUsd": 12.6,
+              "discountNote": "ESIMCOMP16SN (16% off, through 2027-01-04)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/ubigi"
+            }
+          ]
+        },
+        "20gb": {
+          "label": "20 GB Fixed (15-30 days)",
+          "plans": [
+            {
+              "provider": "Rewild",
+              "providerSlug": "rewild",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 18.54,
+              "effectiveUsd": 18.54,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/rewild"
+            },
+            {
+              "provider": "GigSky",
+              "providerSlug": "gigsky",
+              "dataAmount": "20 GB",
+              "validityDays": 180,
+              "listUsd": 20.99,
+              "effectiveUsd": 20.99,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/gigsky"
+            },
+            {
+              "provider": "Simvito",
+              "providerSlug": "simvito",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 21.75,
+              "effectiveUsd": 21.75,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/simvito"
+            },
+            {
+              "provider": "Yatelo",
+              "providerSlug": "yatelo",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 24.49,
+              "effectiveUsd": 22.05,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/yatelo"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "20 GB",
+              "validityDays": 15,
+              "listUsd": 24.64,
+              "effectiveUsd": 22.18,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            }
+          ]
+        },
+        "unlim7": {
+          "label": "Unlimited 7-10 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "SongWiFi",
+              "providerSlug": "songwifi",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 12.37,
+              "effectiveUsd": 11.13,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "1 GB/day at full speed, then 128 kbps",
+              "hotspot": "ask",
+              "reviewUrl": "https://esimcompare.co/reviews/songwifi"
+            },
+            {
+              "provider": "GigSky",
+              "providerSlug": "gigsky",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 14.34,
+              "effectiveUsd": 14.34,
+              "discountNote": "",
+              "throttledAfter": "3.5 GB/day at full speed, then 500 kbps",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/gigsky"
+            },
+            {
+              "provider": "Roamtell",
+              "providerSlug": "roamtell",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 15.9,
+              "effectiveUsd": 15.9,
+              "discountNote": "",
+              "throttledAfter": "1 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/roamtell"
+            },
+            {
+              "provider": "OpenSim",
+              "providerSlug": "opensim",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 17.77,
+              "effectiveUsd": 15.99,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "1 GB/day at full speed, then 0.5 Mbps",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/opensim"
+            },
+            {
+              "provider": "Wizigo eSIM",
+              "providerSlug": "wizigo",
+              "dataAmount": "3 GB/day",
+              "validityDays": 7,
+              "listUsd": 18.98,
+              "effectiveUsd": 17.08,
+              "discountNote": "ESIMCOMPARE10 (10% off)",
+              "throttledAfter": "3 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/wizigo"
+            }
+          ]
+        },
+        "unlim14": {
+          "label": "Unlimited 14-15 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "SongWiFi",
+              "providerSlug": "songwifi",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 23.2,
+              "effectiveUsd": 20.88,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "1 GB/day at full speed, then 128 kbps",
+              "hotspot": "ask",
+              "reviewUrl": "https://esimcompare.co/reviews/songwifi"
+            },
+            {
+              "provider": "GigSky",
+              "providerSlug": "gigsky",
+              "dataAmount": "Unlimited",
+              "validityDays": 14,
+              "listUsd": 22.39,
+              "effectiveUsd": 22.39,
+              "discountNote": "",
+              "throttledAfter": "3.5 GB/day at full speed, then 500 kbps",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/gigsky"
+            },
+            {
+              "provider": "Roamtell",
+              "providerSlug": "roamtell",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 24.9,
+              "effectiveUsd": 24.9,
+              "discountNote": "",
+              "throttledAfter": "1 GB/day at full speed, then 128 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/roamtell"
+            },
+            {
+              "provider": "Maya Mobile",
+              "providerSlug": "maya",
+              "dataAmount": "Unlimited",
+              "validityDays": 14,
+              "listUsd": 27.99,
+              "effectiveUsd": 25.19,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "5 GB/day at full speed, then 3 Mbps",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/maya"
+            },
+            {
+              "provider": "esimbloom",
+              "providerSlug": "esimbloom",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 33.99,
+              "effectiveUsd": 30.59,
+              "discountNote": "ESIMCOMPARE (10% off (at most $10), through 2027-03-31)",
+              "throttledAfter": "1 GB/day at full speed, then slower speed until the next day",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/esimbloom"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "north-america-multi",
+      "destSlug": "north-america",
+      "label": "North America Multi-Country (US + Canada + Mexico)",
+      "roamingBaseline": "Cross-border international roaming across US/CA/MX: $84-$168 for 7-14 days",
+      "esimcompareUrl": "https://esimcompare.co/regional-esim",
+      "destUrl": "https://esimcompare.co/best-esim/north-america",
+      "buckets": {
+        "10gb": {
+          "label": "10 GB Fixed (7-30 days)",
+          "plans": [
+            {
+              "provider": "Seyyah Mobile",
+              "providerSlug": "seyyah",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 13.49,
+              "effectiveUsd": 12.14,
+              "discountNote": "ESIMCOMPARE10 (10% off, through 2027-12-31)",
+              "throttledAfter": "",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/seyyah"
+            },
+            {
+              "provider": "Ubigi",
+              "providerSlug": "ubigi",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 16,
+              "effectiveUsd": 13.44,
+              "discountNote": "ESIMCOMP16SN (16% off, through 2027-01-04)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/ubigi"
+            },
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "10 GB",
+              "validityDays": 15,
+              "listUsd": 19,
+              "effectiveUsd": 14.25,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "4S eSIM",
+              "providerSlug": "4sesim",
+              "dataAmount": "10 GB",
+              "validityDays": 7,
+              "listUsd": 14.61,
+              "effectiveUsd": 14.61,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/4sesim"
+            },
+            {
+              "provider": "GigSky",
+              "providerSlug": "gigsky",
+              "dataAmount": "10 GB",
+              "validityDays": 30,
+              "listUsd": 15.39,
+              "effectiveUsd": 15.39,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/gigsky"
+            }
+          ]
+        },
+        "20gb": {
+          "label": "20 GB Fixed (15-30 days)",
+          "plans": [
+            {
+              "provider": "GigSky",
+              "providerSlug": "gigsky",
+              "dataAmount": "20 GB",
+              "validityDays": 180,
+              "listUsd": 20.99,
+              "effectiveUsd": 20.99,
+              "discountNote": "",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/gigsky"
+            },
+            {
+              "provider": "Seyyah Mobile",
+              "providerSlug": "seyyah",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 26.29,
+              "effectiveUsd": 23.66,
+              "discountNote": "ESIMCOMPARE10 (10% off, through 2027-12-31)",
+              "throttledAfter": "",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/seyyah"
+            },
+            {
+              "provider": "SimOwl",
+              "providerSlug": "simowl",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 30.49,
+              "effectiveUsd": 27.44,
+              "discountNote": "ESIMCOMPARE (10% off, through 2027-02-23)",
+              "throttledAfter": "",
+              "hotspot": "ask",
+              "reviewUrl": "https://esimcompare.co/reviews/simowl"
+            },
+            {
+              "provider": "LimitSIM",
+              "providerSlug": "limitsim",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 32.31,
+              "effectiveUsd": 27.46,
+              "discountNote": "ESIMCOMPARE (15% off)",
+              "throttledAfter": "",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/limitsim"
+            },
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "20 GB",
+              "validityDays": 30,
+              "listUsd": 37.9,
+              "effectiveUsd": 28.42,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            }
+          ]
+        },
+        "unlim7": {
+          "label": "Unlimited 7-10 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "GigSky",
+              "providerSlug": "gigsky",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 14.34,
+              "effectiveUsd": 14.34,
+              "discountNote": "",
+              "throttledAfter": "3.5 GB/day at full speed, then 500 kbps",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/gigsky"
+            },
+            {
+              "provider": "Seyyah Mobile",
+              "providerSlug": "seyyah",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 17.99,
+              "effectiveUsd": 16.19,
+              "discountNote": "ESIMCOMPARE10 (10% off, through 2027-12-31)",
+              "throttledAfter": "2 GB/day at full speed, then 512 kbps",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/seyyah"
+            },
+            {
+              "provider": "Roamless",
+              "providerSlug": "roamless",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 25.62,
+              "effectiveUsd": 16.65,
+              "discountNote": "ESIMCOMPARE35 (35% off (at most $10), through 2027-01-15)",
+              "throttledAfter": "3 GB/day at full speed, then 1 Mbps",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/roamless"
+            },
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 22.61,
+              "effectiveUsd": 16.96,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "3 GB/day at full speed, then 384 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "OpenSim",
+              "providerSlug": "opensim",
+              "dataAmount": "Unlimited",
+              "validityDays": 7,
+              "listUsd": 24.09,
+              "effectiveUsd": 21.68,
+              "discountNote": "ESIMCOMPARE (10% off)",
+              "throttledAfter": "1 GB/day at full speed, then 0.5 Mbps",
+              "hotspot": "unverified",
+              "reviewUrl": "https://esimcompare.co/reviews/opensim"
+            }
+          ]
+        },
+        "unlim14": {
+          "label": "Unlimited 14-15 days (>=1 GB/day full speed)",
+          "plans": [
+            {
+              "provider": "GigSky",
+              "providerSlug": "gigsky",
+              "dataAmount": "Unlimited",
+              "validityDays": 14,
+              "listUsd": 22.39,
+              "effectiveUsd": 22.39,
+              "discountNote": "",
+              "throttledAfter": "3.5 GB/day at full speed, then 500 kbps",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/gigsky"
+            },
+            {
+              "provider": "Billion Connect",
+              "providerSlug": "billionconnect",
+              "dataAmount": "Unlimited",
+              "validityDays": 14,
+              "listUsd": 43.5,
+              "effectiveUsd": 32.63,
+              "discountNote": "XMAS2U (25% off, through 2027-01-15)",
+              "throttledAfter": "3 GB/day at full speed, then 384 kbps",
+              "hotspot": "most",
+              "reviewUrl": "https://esimcompare.co/reviews/billionconnect"
+            },
+            {
+              "provider": "Seyyah Mobile",
+              "providerSlug": "seyyah",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 36.99,
+              "effectiveUsd": 33.29,
+              "discountNote": "ESIMCOMPARE10 (10% off, through 2027-12-31)",
+              "throttledAfter": "2 GB/day at full speed, then 512 kbps",
+              "hotspot": "capped",
+              "reviewUrl": "https://esimcompare.co/reviews/seyyah"
+            },
+            {
+              "provider": "Roamless",
+              "providerSlug": "roamless",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 44.1,
+              "effectiveUsd": 34.1,
+              "discountNote": "ESIMCOMPARE35 (35% off (at most $10), through 2027-01-15)",
+              "throttledAfter": "3 GB/day at full speed, then 1 Mbps",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/roamless"
+            },
+            {
+              "provider": "Yesim",
+              "providerSlug": "yesim",
+              "dataAmount": "Unlimited",
+              "validityDays": 15,
+              "listUsd": 46.2,
+              "effectiveUsd": 39.27,
+              "discountNote": "ESIMCOMPARE (15% off)",
+              "throttledAfter": "",
+              "hotspot": "all",
+              "reviewUrl": "https://esimcompare.co/reviews/yesim"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
