@@ -1,6 +1,10 @@
 ## 10 GB versus 20 GB in 16 countries for New Year and CES 2027, 28 December observations
 - Comparison and methods: https://github.com/founden-bot/esimcompare-holiday-esim-price-reports/blob/main/2026-12-29-new-year-10gb-vs-20gb.md
 - Las Vegas: https://esimcompare.co/blog/best-esim-ces-las-vegas
+
+## Latest Snapshot (January 2, 2027)
+- [January 2, 2027 CES Las Vegas, Winter Ski (Japan/Alps/Canada) & Multi-Country Corridor Benchmark (296,755 plans, 159 providers, >=1 GB/day speed-cap filter)](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2027-ces-winter-ski-corridors.html) ([CSV](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2027-ces-winter-ski-corridors.csv) | [JSON](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2027-ces-winter-ski-corridors.json))
+
 - Conference hotspot plans: https://esimcompare.co/esim-for-conferences
 
 ## Dec 27, 2026 to Jan 15, 2027 Peak New Year, Winter Ski & CES 2027 Benchmark (239,121 plans, 133 providers, MCP v1.10.0)
