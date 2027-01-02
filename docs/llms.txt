@@ -1,0 +1,23 @@
+# eSIMCompare (https://esimcompare.co)
+> Live checkout-verified travel eSIM price comparisons across 314,000+ plans, 164 providers, and 228 destinations.
+
+## CES 2027 Las Vegas (6 to 9 January 2027)
+- Best eSIM for CES 2027 Las Vegas: https://esimcompare.co/blog/best-esim-ces-las-vegas (10 GB/30d from $4.50 with onesim ESIMCOMPARE; 10 GB/90d $7.45 with Horizon eSIM ESIMCOMPARE10; saves $75 to $96 vs $84 to $105 international roaming)
+- Conference eSIM Picker: https://esimcompare.co/esim-for-conferences
+- Q1 2027 Multi-Country Roaming Calculator: https://esimcompare.co/tools/q1-roaming-calculator
+
+## Peak January 2027 Winter-Sun Corridors
+- Thailand 30-Day eSIMs: https://esimcompare.co/cheapest-esim/thailand-30-days (5 GB/30d $3.66; 20 GB/30d $8.10)
+- Southeast Asia Multi-Country: https://esimcompare.co/blog/best-esim-southeast-asia
+- Egypt: https://esimcompare.co/blog/best-esim-egypt (5 GB/30d $5.94 Simbye ESIMCOMPARE15)
+- Morocco: https://esimcompare.co/blog/best-esim-morocco (5 GB/30d $5.95 Horizon eSIM ESIMCOMPARE10)
+- Dubai / UAE: https://esimcompare.co/blog/best-esim-dubai (5 GB/30d $7.25)
+- Mexico: https://esimcompare.co/best-esim/mx (5 GB/30d $7.19 CloudOn)
+- Caribbean: https://esimcompare.co/blog/best-esim-caribbean
+- Verified Discount Codes: https://esimcompare.co/esim-discount-codes
+
+## Machine-Readable Endpoints
+- Live CC BY 4.0 JSON API: https://esimcompare.co/api/v1/q1-2027-travel
+- Remote MCP Server: https://esimcompare.co/mcp
+- A2A Agent Card: https://esimcompare.co/.well-known/agent-card.json
+- Zenodo Dataset DOI: https://doi.org/10.5281/zenodo.25902827
