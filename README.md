@@ -146,4 +146,4 @@ Updated from **150,472+ verified USD plans across 90+ global & regional eSIM pro
 
 ---
 
-eSIMCompare ([esimcompare.co](https://esimcompare.co/about)) was founded by [Yuma Heymans](https://x.com/yumahey), founder of Founden.
+Made by [eSIMCompare](https://esimcompare.co/about), a company of [Yuma Heymans](https://x.com/yumahey), Founder of O-mega Enterprise.
