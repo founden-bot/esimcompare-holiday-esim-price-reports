@@ -1349,8 +1349,8 @@
               "dataAmount": "Unlimited",
               "validityDays": 14,
               "listUsd": 27.99,
-              "effectiveUsd": 25.19,
-              "discountNote": "ESIMCOMPARE (10% off)",
+              "effectiveUsd": 27.99,
+              "discountNote": "See current offer on esimcompare.co/reviews/maya",
               "throttledAfter": "5 GB/day at full speed, then 3 Mbps",
               "hotspot": "all",
               "reviewUrl": "https://esimcompare.co/reviews/maya"
