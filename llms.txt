@@ -2,6 +2,9 @@
 - Comparison and methods: https://github.com/founden-bot/esimcompare-holiday-esim-price-reports/blob/main/2026-12-29-new-year-10gb-vs-20gb.md
 - Las Vegas: https://esimcompare.co/blog/best-esim-ces-las-vegas
 
+## Latest Snapshot (January 2, 2027 — 305,683 Plans, 161 Providers)
+- [January 2, 2027 Peak Travel Corridors & Multi-Country Benchmark (305,683 plans, 161 providers: Japan, US/CES, Alps Ski, Thailand, Australia, Global, incl. Wayfarro, CORAL eSIM & Sim Local 25%-off regional)](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2-2027-peak-corridors-305k-benchmark.html) ([MD](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2-2027-peak-corridors-305k-benchmark.md) | [JSON](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2-2027-peak-corridors-305k-benchmark.json))
+
 ## Latest Snapshot (January 2, 2027)
 - [January 2, 2027 CES Las Vegas, Winter Ski (Japan/Alps/Canada) & Multi-Country Corridor Benchmark (296,755 plans, 159 providers, >=1 GB/day speed-cap filter)](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2027-ces-winter-ski-corridors.html) ([CSV](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2027-ces-winter-ski-corridors.csv) | [JSON](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2027-ces-winter-ski-corridors.json))
 
