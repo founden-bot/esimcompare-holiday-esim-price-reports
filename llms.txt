@@ -144,3 +144,4 @@ Compare all 107 providers per country at https://esimcompare.co/best-esim or mod
 - https://esimcompare.co/blog/roamless-vs-saily
 - https://esimcompare.co/blog/roamless-vs-ubigi
 - https://esimcompare.co/blog/roamless-vs-yesim
+- [Q1 2027 Multi-Country Roaming Savings & Travel eSIM Calculator Benchmark (HTML)](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/q1-2027-multi-country-roaming-savings-calculator.html) | Interactive tool: https://esimcompare.co/tools/q1-roaming-calculator
