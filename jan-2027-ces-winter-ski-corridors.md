@@ -211,7 +211,7 @@ Verified **January 2, 2027** from **296,755 live eSIM plans** across **159 provi
 | [SongWiFi](https://esimcompare.co/reviews/songwifi?utm_source=github&utm_medium=referral&utm_campaign=jan2_2027_corridors) | Unlimited / 15d | $23.20 | **$20.88** | ESIMCOMPARE (10% off) | 1 GB/day at full speed, then 128 kbps | ask |
 | [GigSky](https://esimcompare.co/reviews/gigsky?utm_source=github&utm_medium=referral&utm_campaign=jan2_2027_corridors) | Unlimited / 14d | $22.39 | **$22.39** | List price | 3.5 GB/day at full speed, then 500 kbps | all |
 | [Roamtell](https://esimcompare.co/reviews/roamtell?utm_source=github&utm_medium=referral&utm_campaign=jan2_2027_corridors) | Unlimited / 15d | $24.90 | **$24.90** | List price | 1 GB/day at full speed, then 128 kbps | most |
-| [Maya Mobile](https://esimcompare.co/reviews/maya?utm_source=github&utm_medium=referral&utm_campaign=jan2_2027_corridors) | Unlimited / 14d | $27.99 | **$25.19** | ESIMCOMPARE (10% off) | 5 GB/day at full speed, then 3 Mbps | all |
+| [Maya Mobile](https://esimcompare.co/reviews/maya?utm_source=github&utm_medium=referral&utm_campaign=jan2_2027_corridors) | Unlimited / 14d | $27.99 | **$27.99** | See current offer on esimcompare.co/reviews/maya | 5 GB/day at full speed, then 3 Mbps | all |
 
 ## North America Multi-Country (US + Canada + Mexico)
 
