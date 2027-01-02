@@ -3,7 +3,7 @@
 - **Observed date:** 2027-01-02 UTC
 - **Live catalog:** 305,683 verified travel eSIM plans across 161 providers on [eSIMCompare](https://esimcompare.co)
 - **New January 2 additions verified live:** Wayfarro OU (2,963 USD plans across 125 countries + 6 regions), CORAL eSIM (3,867 plans across 196 countries + 5 regions), and Sim Local multi-country regional plans (38 plans across 7 regions, eligible for 25% off via `ESIMCOMPARE25` through Jan 10, 2027 UTC).
-- **Interactive tools & machine feeds:** [Live Plan Comparison](https://esimcompare.co/plans) | [Q1 2027 AI Summary (`/llms-q1-2027.txt`)](https://esimcompare.co/llms-q1-2027.txt) | [Q1 2027 JSON Feed](https://esimcompare.co/q1-2027-esim-prices.json) | [Public API](https://esimcompare.co/api/v1/q1-2027-travel)
+- **Interactive tools & machine feeds:** [Live Plan Comparison](https://esimcompare.co/programs) | [Q1 2027 AI Summary (`/llms-q1-2027.txt`)](https://esimcompare.co/llms-q1-2027.txt) | [Q1 2027 JSON Feed](https://esimcompare.co/q1-2027-esim-prices.json) | [Public API](https://esimcompare.co/api/v1/q1-2027-travel)
 
 ## Peak January 2027 Corridor Verified Prices (USD)
 
